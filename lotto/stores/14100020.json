@@ -1,7 +1,7 @@
 {
   "store_id": "14100020",
   "name": "노다지복권방",
-  "address": "경기 성남시 분당구 성남대로916번길 20 110호  ",
+  "address": "경기 성남시 분당구 성남대로916번길 20 110호",
   "province": "경기",
   "city": "성남시",
   "phone": "031-744-4010",
@@ -12,9 +12,10 @@
   ],
   "latitude": 37.41016,
   "longitude": 127.129763,
-  "updated_at": "2026-03-06T00:01:05.433682",
+  "updated_at": "2026-11-28T20:19:39.662967",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1205,
     1173,
     1146,
@@ -23,5 +24,5 @@
     494
   ],
   "first_prize_count": 0,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

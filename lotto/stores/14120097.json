@@ -1,7 +1,7 @@
 {
   "store_id": "14120097",
   "name": "신봉행운스토아",
-  "address": "경기 용인시 수지구  신봉1로 84 신봉종합상가226호",
+  "address": "경기 용인시 수지구 신봉1로 84 신봉종합상가226호",
   "province": "경기",
   "city": "용인시",
   "phone": "031-265-4567",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.323746,
-  "longitude": 127.076436,
-  "updated_at": "2026-03-05T23:57:18.896483",
+  "latitude": 37.323675,
+  "longitude": 127.07646,
+  "updated_at": "2026-11-28T20:19:39.661183",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1141,
     1109,
     1037,
@@ -27,5 +28,5 @@
     654
   ],
   "first_prize_count": 0,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }

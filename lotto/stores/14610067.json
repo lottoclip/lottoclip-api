@@ -1,19 +1,21 @@
 {
   "store_id": "14610067",
   "name": "24그린마트",
-  "address": "전남 신안군 봉리길 10 24그린마트  ",
+  "address": "전남광주 신안군 봉리길 10 24그린마트",
   "province": "전남",
   "city": "신안군",
   "phone": "061-275-5386",
   "lottery_types": [
     "lotto645",
+    "pension720",
     "speetto"
   ],
   "latitude": 35.060022,
   "longitude": 126.211204,
-  "updated_at": "2026-03-06T00:01:19.567384",
+  "updated_at": "2026-11-28T20:19:39.668739",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1210,
     1067,
     1043,
@@ -27,5 +29,5 @@
     272
   ],
   "first_prize_count": 0,
-  "second_prize_count": 11
+  "second_prize_count": 12
 }

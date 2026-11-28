@@ -1,7 +1,7 @@
 {
   "store_id": "14800100",
   "name": "산호 복권방",
-  "address": "경남 창원시 마산합포구  합포로 126-1 1층",
+  "address": "경남 창원시 마산합포구 합포로 126-1 1층",
   "province": "경남",
   "city": "창원시",
   "phone": null,
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.209356,
-  "longitude": 128.583054,
-  "updated_at": "2026-03-05T23:57:13.653587",
+  "latitude": 35.209319,
+  "longitude": 128.58306,
+  "updated_at": "2026-11-28T20:19:39.670204",
   "first_prize_draws": [
     1066,
     679,
     477
   ],
   "second_prize_draws": [
+    1252,
     1139,
     1077,
     1057,
@@ -27,5 +28,5 @@
     362
   ],
   "first_prize_count": 3,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

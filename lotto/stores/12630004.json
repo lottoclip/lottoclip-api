@@ -1,7 +1,7 @@
 {
   "store_id": "12630004",
   "name": "제이지컴퍼니(JGC)",
-  "address": "부산 부산진구  연수로 43 1층",
+  "address": "부산 부산진구 연수로 43 1층",
   "province": "부산",
   "city": "부산진구",
   "phone": "070-7551-6615",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.174891,
-  "longitude": 129.075755,
-  "updated_at": "2026-03-05T23:58:36.606633",
+  "latitude": 35.174866,
+  "longitude": 129.07573,
+  "updated_at": "2026-11-28T20:19:39.657001",
   "first_prize_draws": [
     779
   ],
   "second_prize_draws": [
+    1252,
     1158,
     1152,
     943,
@@ -24,5 +25,5 @@
     746
   ],
   "first_prize_count": 1,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

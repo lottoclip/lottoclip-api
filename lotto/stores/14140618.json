@@ -1,7 +1,7 @@
 {
   "store_id": "14140618",
   "name": "돈벼락",
-  "address": "경기 군포시 금당로 112 101호(당동)  ",
+  "address": "경기 군포시 금당로 112 101호(당동)",
   "province": "경기",
   "city": "군포시",
   "phone": null,
@@ -12,15 +12,16 @@
   ],
   "latitude": 37.355865,
   "longitude": 126.94331,
-  "updated_at": "2026-06-13T15:23:11.454535",
+  "updated_at": "2026-11-28T20:19:39.664074",
   "first_prize_draws": [
     1228,
     1222
   ],
   "second_prize_draws": [
+    1252,
     997,
     940
   ],
   "first_prize_count": 2,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

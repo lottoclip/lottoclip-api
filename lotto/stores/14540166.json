@@ -1,7 +1,7 @@
 {
   "store_id": "14540166",
   "name": "명당복권",
-  "address": "전북 고창군  성산로 22 1층 명당복권",
+  "address": "전북 고창군 성산로 22 1층, 명당복권",
   "province": "전북",
   "city": "고창군",
   "phone": null,
@@ -11,13 +11,14 @@
     "speetto"
   ],
   "latitude": 35.437944,
-  "longitude": 126.694575,
-  "updated_at": "2026-03-06T00:00:02.636098",
+  "longitude": 126.69457,
+  "updated_at": "2026-11-28T20:19:39.667995",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1183,
     1085
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

@@ -1,23 +1,22 @@
 {
   "store_id": "14840401",
   "name": "정우네 맛있는 이야기",
-  "address": "경남 하동군  진교중앙길 13-18 ",
+  "address": "경남 하동군 진교중앙길 13-18",
   "province": "경남",
   "city": "하동군",
   "phone": null,
   "lottery_types": [
-    "lotto645",
-    "pension720",
-    "speetto"
+    "lotto645"
   ],
-  "latitude": 35.02779,
-  "longitude": 127.904174,
-  "updated_at": "2026-03-05T23:57:02.664775",
+  "latitude": 35.027695,
+  "longitude": 127.90407,
+  "updated_at": "2026-11-28T20:19:39.669652",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1135,
     1074
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

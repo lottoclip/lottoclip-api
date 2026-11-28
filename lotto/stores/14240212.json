@@ -1,7 +1,7 @@
 {
   "store_id": "14240212",
   "name": "공근로또",
-  "address": "강원 횡성군  학담시장1길 8 1층 CU",
+  "address": "강원 횡성군 학담시장1길 8 1층 CU",
   "province": "강원",
   "city": "횡성군",
   "phone": null,
@@ -9,14 +9,16 @@
     "lotto645",
     "pension720"
   ],
-  "latitude": 37.535357,
-  "longitude": 127.962572,
-  "updated_at": "2026-03-05T23:56:42.453803",
-  "first_prize_draws": [],
+  "latitude": 37.535388,
+  "longitude": 127.96255,
+  "updated_at": "2026-11-28T20:19:39.664550",
+  "first_prize_draws": [
+    1252
+  ],
   "second_prize_draws": [
     1128,
     1074
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 2
 }

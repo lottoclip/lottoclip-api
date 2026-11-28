@@ -1,7 +1,7 @@
 {
   "store_id": "11140869",
   "name": "한아름복권판매점",
-  "address": "서울 마포구  신수로 27 1층 우측호(현석동)",
+  "address": "서울 마포구 신수로 27 1층 우측호(현석동)",
   "province": "서울",
   "city": "마포구",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.544071,
-  "longitude": 126.933961,
-  "updated_at": "2026-03-05T23:54:44.630255",
+  "latitude": 37.544075,
+  "longitude": 126.93397,
+  "updated_at": "2026-11-28T20:19:39.654277",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1088
   ],
   "first_prize_count": 0,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

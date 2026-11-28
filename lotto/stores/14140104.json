@@ -1,7 +1,7 @@
 {
   "store_id": "14140104",
   "name": "돼지복권슈퍼",
-  "address": "경기 안산시 상록구  부곡로 116 102호",
+  "address": "경기 안산시 상록구 부곡로 116 102호",
   "province": "경기",
   "city": "안산시",
   "phone": null,
@@ -10,18 +10,19 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.332217,
-  "longitude": 126.863206,
-  "updated_at": "2026-03-05T23:55:53.730942",
+  "latitude": 37.332226,
+  "longitude": 126.86323,
+  "updated_at": "2026-11-28T20:19:39.662414",
   "first_prize_draws": [
     968
   ],
   "second_prize_draws": [
+    1252,
     1112,
     1111,
     1082,
     1032
   ],
   "first_prize_count": 1,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

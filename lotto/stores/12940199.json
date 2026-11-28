@@ -1,7 +1,7 @@
 {
   "store_id": "12940199",
   "name": "다이아복권",
-  "address": "광주 서구  운천로 129 1층",
+  "address": "전남광주 서구 운천로 129 1층",
   "province": "광주",
   "city": "서구",
   "phone": null,
@@ -11,12 +11,14 @@
     "speetto"
   ],
   "latitude": 35.144034,
-  "longitude": 126.857091,
-  "updated_at": "2026-03-06T00:00:56.475797",
-  "first_prize_draws": [],
+  "longitude": 126.85709,
+  "updated_at": "2026-11-28T20:19:39.659188",
+  "first_prize_draws": [
+    1252
+  ],
   "second_prize_draws": [
     1202
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 1
 }

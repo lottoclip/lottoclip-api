@@ -1,7 +1,7 @@
 {
   "store_id": "14240113",
   "name": "한성로또복권",
-  "address": "강원 정선군  고한9길 40 ",
+  "address": "강원 정선군 고한9길 40",
   "province": "강원",
   "city": "정선군",
   "phone": "033-592-3713",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.196898,
-  "longitude": 128.858186,
-  "updated_at": "2026-03-06T00:00:08.141647",
+  "latitude": 37.19686,
+  "longitude": 128.85838,
+  "updated_at": "2026-11-28T20:19:39.664902",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1185,
     1101,
     1083,
@@ -23,5 +24,5 @@
     1029
   ],
   "first_prize_count": 0,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

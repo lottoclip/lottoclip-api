@@ -1,7 +1,7 @@
 {
   "store_id": "11190018",
   "name": "대박복권마을",
-  "address": "서울 영등포구 당산로 140  ",
+  "address": "서울 영등포구 당산로 140",
   "province": "서울",
   "city": "영등포구",
   "phone": "02-2632-9780",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.527055,
-  "longitude": 126.89711,
-  "updated_at": "2026-03-21T14:15:33.584844",
+  "latitude": 37.527101,
+  "longitude": 126.89715,
+  "updated_at": "2026-11-28T20:19:39.648833",
   "first_prize_draws": [
     934
   ],
   "second_prize_draws": [
+    1252,
     1216,
     1189,
     942,
@@ -31,5 +32,5 @@
     386
   ],
   "first_prize_count": 1,
-  "second_prize_count": 12
+  "second_prize_count": 13
 }

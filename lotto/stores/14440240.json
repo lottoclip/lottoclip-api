@@ -1,7 +1,7 @@
 {
   "store_id": "14440240",
-  "name": "규암복권판매점",
-  "address": "충남 부여군  수북로 48-1 ",
+  "name": "씨유(CU)부여수북점",
+  "address": "충남 부여군 자온로 87",
   "province": "충남",
   "city": "부여군",
   "phone": "041-833-7178",
@@ -11,17 +11,18 @@
     "speetto"
   ],
   "latitude": 36.27379,
-  "longitude": 126.889409,
-  "updated_at": "2026-03-05T23:56:24.967989",
+  "longitude": 126.8894,
+  "updated_at": "2026-11-28T20:19:39.666679",
   "first_prize_draws": [
     1022,
     1011
   ],
   "second_prize_draws": [
+    1252,
     1122,
     1026,
     993
   ],
   "first_prize_count": 2,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

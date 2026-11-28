@@ -1,7 +1,7 @@
 {
   "store_id": "14100427",
   "name": "L-마트",
-  "address": "경기 부천시  삼작로 22 부천테크노파크100-103",
+  "address": "경기 부천시 오정구 삼작로 22 부천테크노파크100-103",
   "province": "경기",
   "city": "부천시",
   "phone": "032-621-1140",
@@ -12,13 +12,14 @@
   ],
   "latitude": 37.519613,
   "longitude": 126.76327,
-  "updated_at": "2026-03-06T00:00:56.726044",
+  "updated_at": "2026-11-28T20:19:39.663152",
   "first_prize_draws": [
     744,
     432,
     348
   ],
   "second_prize_draws": [
+    1252,
     1202,
     1197,
     1182,
@@ -42,5 +43,5 @@
     364
   ],
   "first_prize_count": 3,
-  "second_prize_count": 21
+  "second_prize_count": 22
 }

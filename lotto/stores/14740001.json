@@ -1,7 +1,7 @@
 {
   "store_id": "14740001",
   "name": "행운복권방",
-  "address": "경북 포항시 남구 원동로 28  ",
+  "address": "경북 포항시 남구 원동로 28",
   "province": "경북",
   "city": "포항시",
   "phone": null,
@@ -12,9 +12,10 @@
   ],
   "latitude": 35.965464,
   "longitude": 129.40321,
-  "updated_at": "2026-06-20T15:26:26.090134",
+  "updated_at": "2026-11-28T20:19:39.669457",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1229,
     1170,
     1091,
@@ -27,5 +28,5 @@
     855
   ],
   "first_prize_count": 0,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }

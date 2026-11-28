@@ -1,7 +1,7 @@
 {
   "store_id": "14400019",
   "name": "운수대통복권방",
-  "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구  ",
+  "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구",
   "province": "충남",
   "city": "천안시",
   "phone": "041-554-1259",
@@ -12,7 +12,7 @@
   ],
   "latitude": 36.800488,
   "longitude": 127.14928,
-  "updated_at": "2026-08-01T14:49:57.878435",
+  "updated_at": "2026-11-28T20:19:39.666186",
   "first_prize_draws": [
     1205,
     1132,
@@ -22,6 +22,7 @@
     617
   ],
   "second_prize_draws": [
+    1252,
     1235,
     1217,
     1198,
@@ -56,5 +57,5 @@
     368
   ],
   "first_prize_count": 6,
-  "second_prize_count": 32
+  "second_prize_count": 33
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "12640407",
   "name": "이마트24 동래메가점",
-  "address": "부산 동래구  명륜로103번길 20 1층(명륜동)",
+  "address": "부산 동래구 명륜로103번길 20 1층(명륜동)",
   "province": "부산",
   "city": "동래구",
   "phone": null,
@@ -9,14 +9,15 @@
     "lotto645",
     "speetto"
   ],
-  "latitude": 35.203133,
-  "longitude": 129.082106,
-  "updated_at": "2026-03-06T00:00:34.687322",
+  "latitude": 35.203099,
+  "longitude": 129.08206,
+  "updated_at": "2026-11-28T20:19:39.657592",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1194,
     1180
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

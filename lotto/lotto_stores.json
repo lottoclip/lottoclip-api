@@ -206,7 +206,7 @@
   "14141377": {
     "store_id": "14141377",
     "name": "46중통 로또판매점",
-    "address": "경기 시흥시 중심상가로 39 106호  ",
+    "address": "경기 시흥시 중심상가로 39 106호",
     "province": "경기",
     "city": "시흥시",
     "phone": null,
@@ -216,19 +216,20 @@
       "speetto"
     ],
     "latitude": 37.352854,
-    "longitude": 126.722903,
-    "updated_at": "2026-03-06T00:01:10.960475",
+    "longitude": 126.7229,
+    "updated_at": "2026-11-28T20:19:39.662782",
     "first_prize_draws": [
       1161
     ],
     "second_prize_draws": [
+      1252,
       1207,
       1160,
       1157,
       1133
     ],
     "first_prize_count": 1,
-    "second_prize_count": 4
+    "second_prize_count": 5
   },
   "14190102": {
     "store_id": "14190102",
@@ -762,7 +763,7 @@
     ],
     "latitude": 35.243881,
     "longitude": 129.21651,
-    "updated_at": "2026-10-10T18:05:22.979786",
+    "updated_at": "2026-11-28T20:19:39.657958",
     "first_prize_draws": [
       1205,
       1171,
@@ -772,6 +773,7 @@
       264
     ],
     "second_prize_draws": [
+      1252,
       1245,
       1224,
       1186,
@@ -815,7 +817,7 @@
       359
     ],
     "first_prize_count": 6,
-    "second_prize_count": 41
+    "second_prize_count": 42
   },
   "12600057": {
     "store_id": "12600057",
@@ -1736,7 +1738,7 @@
     ],
     "latitude": 37.661671,
     "longitude": 127.05789,
-    "updated_at": "2026-11-07T18:21:57.541883",
+    "updated_at": "2026-11-28T20:19:39.654718",
     "first_prize_draws": [
       1249,
       1237,
@@ -1790,6 +1792,7 @@
       269
     ],
     "second_prize_draws": [
+      1252,
       1248,
       1238,
       1237,
@@ -2007,7 +2010,7 @@
       296
     ],
     "first_prize_count": 50,
-    "second_prize_count": 215
+    "second_prize_count": 216
   },
   "11101368": {
     "store_id": "11101368",
@@ -4267,7 +4270,7 @@
   "14190032": {
     "store_id": "14190032",
     "name": "삼성복권방",
-    "address": "경기 동두천시 어수로 100-1  ",
+    "address": "경기 동두천시 어수로 100-1",
     "province": "경기",
     "city": "동두천시",
     "phone": "031-868-1210",
@@ -4276,10 +4279,11 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.902187,
-    "longitude": 127.053619,
-    "updated_at": "2026-03-06T00:01:10.984731",
+    "latitude": 37.902219,
+    "longitude": 127.05367,
+    "updated_at": "2026-11-28T20:19:39.663362",
     "first_prize_draws": [
+      1252,
       1207,
       811,
       299,
@@ -4302,7 +4306,7 @@
       783,
       523
     ],
-    "first_prize_count": 4,
+    "first_prize_count": 5,
     "second_prize_count": 15
   },
   "14700048": {
@@ -7588,7 +7592,7 @@
     ],
     "latitude": 35.842204,
     "longitude": 128.53619,
-    "updated_at": "2026-10-10T18:05:22.980137",
+    "updated_at": "2026-11-28T20:19:39.658559",
     "first_prize_draws": [
       1237,
       1223,
@@ -7623,6 +7627,7 @@
       300
     ],
     "second_prize_draws": [
+      1252,
       1245,
       1240,
       1236,
@@ -7780,7 +7785,7 @@
       362
     ],
     "first_prize_count": 31,
-    "second_prize_count": 155
+    "second_prize_count": 156
   },
   "12710017": {
     "store_id": "12710017",
@@ -8643,7 +8648,7 @@
     ],
     "latitude": 37.514459,
     "longitude": 127.10058,
-    "updated_at": "2026-11-21T19:29:04.819239",
+    "updated_at": "2026-11-28T20:19:39.649033",
     "first_prize_draws": [
       1250,
       1240,
@@ -8669,6 +8674,7 @@
       304
     ],
     "second_prize_draws": [
+      1252,
       1251,
       1245,
       1243,
@@ -8781,7 +8787,7 @@
       333
     ],
     "first_prize_count": 22,
-    "second_prize_count": 110
+    "second_prize_count": 111
   },
   "11101458": {
     "store_id": "11101458",
@@ -11888,7 +11894,7 @@
   "12700079": {
     "store_id": "12700079",
     "name": "복권명당(서부점)",
-    "address": "대구 달서구 월배로 452  ",
+    "address": "대구 달서구 월배로 452",
     "province": "대구",
     "city": "달서구",
     "phone": "053-628-6450",
@@ -11899,7 +11905,7 @@
     ],
     "latitude": 35.833618,
     "longitude": 128.55478,
-    "updated_at": "2026-08-08T14:20:14.241937",
+    "updated_at": "2026-11-28T20:19:39.658833",
     "first_prize_draws": [
       1227,
       1218,
@@ -11915,6 +11921,7 @@
       319
     ],
     "second_prize_draws": [
+      1252,
       1236,
       1225,
       1192,
@@ -11985,7 +11992,7 @@
       294
     ],
     "first_prize_count": 12,
-    "second_prize_count": 68
+    "second_prize_count": 69
   },
   "12710139": {
     "store_id": "12710139",
@@ -13197,8 +13204,9 @@
     ],
     "latitude": 35.556361,
     "longitude": 129.30722,
-    "updated_at": "2026-09-26T17:26:30.856109",
+    "updated_at": "2026-11-28T20:19:39.659584",
     "first_prize_draws": [
+      1252,
       1165,
       1062,
       1047,
@@ -13223,7 +13231,7 @@
       523,
       522
     ],
-    "first_prize_count": 10,
+    "first_prize_count": 11,
     "second_prize_count": 11
   },
   "14610106": {
@@ -13653,7 +13661,7 @@
     ],
     "latitude": 37.135324,
     "longitude": 126.91056,
-    "updated_at": "2026-10-24T17:02:40.730352",
+    "updated_at": "2026-11-28T20:19:39.660195",
     "first_prize_draws": [
       1247,
       1209,
@@ -13669,6 +13677,7 @@
       327
     ],
     "second_prize_draws": [
+      1252,
       1214,
       1205,
       1196,
@@ -13736,7 +13745,7 @@
       294
     ],
     "first_prize_count": 12,
-    "second_prize_count": 65
+    "second_prize_count": 66
   },
   "14510001": {
     "store_id": "14510001",
@@ -14695,7 +14704,7 @@
     ],
     "latitude": 35.001748,
     "longitude": 128.05415,
-    "updated_at": "2026-11-21T19:29:04.838895",
+    "updated_at": "2026-11-28T20:19:39.670590",
     "first_prize_draws": [
       1238,
       1222,
@@ -14721,6 +14730,7 @@
       332
     ],
     "second_prize_draws": [
+      1252,
       1251,
       1249,
       1241,
@@ -14844,7 +14854,7 @@
       274
     ],
     "first_prize_count": 22,
-    "second_prize_count": 121
+    "second_prize_count": 122
   },
   "11100558": {
     "store_id": "11100558",
@@ -15383,7 +15393,7 @@
     ],
     "latitude": 36.877624,
     "longitude": 126.89693,
-    "updated_at": "2026-10-31T17:16:53.307955",
+    "updated_at": "2026-11-28T20:19:39.666407",
     "first_prize_draws": [
       1235,
       1206,
@@ -15421,6 +15431,7 @@
       334
     ],
     "second_prize_draws": [
+      1252,
       1248,
       1247,
       1245,
@@ -15556,7 +15567,7 @@
       369
     ],
     "first_prize_count": 34,
-    "second_prize_count": 133
+    "second_prize_count": 134
   },
   "14600060": {
     "store_id": "14600060",
@@ -17876,7 +17887,7 @@
   "14100427": {
     "store_id": "14100427",
     "name": "L-마트",
-    "address": "경기 부천시  삼작로 22 부천테크노파크100-103",
+    "address": "경기 부천시 오정구 삼작로 22 부천테크노파크100-103",
     "province": "경기",
     "city": "부천시",
     "phone": "032-621-1140",
@@ -17887,13 +17898,14 @@
     ],
     "latitude": 37.519613,
     "longitude": 126.76327,
-    "updated_at": "2026-03-06T00:00:56.726044",
+    "updated_at": "2026-11-28T20:19:39.663152",
     "first_prize_draws": [
       744,
       432,
       348
     ],
     "second_prize_draws": [
+      1252,
       1202,
       1197,
       1182,
@@ -17917,7 +17929,7 @@
       364
     ],
     "first_prize_count": 3,
-    "second_prize_count": 21
+    "second_prize_count": 22
   },
   "24120032": {
     "store_id": "24120032",
@@ -18400,7 +18412,7 @@
     ],
     "latitude": 37.571252,
     "longitude": 127.00283,
-    "updated_at": "2026-11-14T18:52:46.654405",
+    "updated_at": "2026-11-28T20:19:39.648100",
     "first_prize_draws": [
       1149,
       1143,
@@ -18420,6 +18432,7 @@
       351
     ],
     "second_prize_draws": [
+      1252,
       1250,
       1240,
       1236,
@@ -18534,7 +18547,7 @@
       287
     ],
     "first_prize_count": 16,
-    "second_prize_count": 112
+    "second_prize_count": 113
   },
   "13100021": {
     "store_id": "13100021",
@@ -18697,7 +18710,7 @@
     ],
     "latitude": 37.571222,
     "longitude": 127.00217,
-    "updated_at": "2026-10-31T17:16:53.288170",
+    "updated_at": "2026-11-28T20:19:39.648414",
     "first_prize_draws": [
       1173,
       948,
@@ -18709,6 +18722,7 @@
       352
     ],
     "second_prize_draws": [
+      1252,
       1248,
       1228,
       1223,
@@ -18749,7 +18763,7 @@
       466
     ],
     "first_prize_count": 8,
-    "second_prize_count": 38
+    "second_prize_count": 39
   },
   "13010068": {
     "store_id": "13010068",
@@ -19329,7 +19343,7 @@
     ],
     "latitude": 37.256442,
     "longitude": 127.10428,
-    "updated_at": "2026-11-14T18:52:46.668746",
+    "updated_at": "2026-11-28T20:19:39.661582",
     "first_prize_draws": [
       1209,
       1183,
@@ -19358,6 +19372,7 @@
       356
     ],
     "second_prize_draws": [
+      1252,
       1250,
       1242,
       1234,
@@ -19481,7 +19496,7 @@
       369
     ],
     "first_prize_count": 25,
-    "second_prize_count": 121
+    "second_prize_count": 122
   },
   "14110551": {
     "store_id": "14110551",
@@ -28363,7 +28378,7 @@
   "14110532": {
     "store_id": "14110532",
     "name": "다모아로또",
-    "address": "경기 안산시 상록구  예술광장1로 54 ",
+    "address": "경기 안산시 상록구 예술광장1로 54 108호",
     "province": "경기",
     "city": "안산시",
     "phone": "031-402-1566",
@@ -28373,17 +28388,18 @@
       "speetto"
     ],
     "latitude": 37.328854,
-    "longitude": 126.847902,
-    "updated_at": "2026-03-05T23:54:42.246304",
+    "longitude": 126.8479,
+    "updated_at": "2026-11-28T20:19:39.662601",
     "first_prize_draws": [
       418
     ],
     "second_prize_draws": [
+      1252,
       1087,
       1062
     ],
     "first_prize_count": 1,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "14100591": {
     "store_id": "14100591",
@@ -39296,7 +39312,7 @@
   "14800100": {
     "store_id": "14800100",
     "name": "산호 복권방",
-    "address": "경남 창원시 마산합포구  합포로 126-1 1층",
+    "address": "경남 창원시 마산합포구 합포로 126-1 1층",
     "province": "경남",
     "city": "창원시",
     "phone": null,
@@ -39305,15 +39321,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.209356,
-    "longitude": 128.583054,
-    "updated_at": "2026-03-05T23:57:13.653587",
+    "latitude": 35.209319,
+    "longitude": 128.58306,
+    "updated_at": "2026-11-28T20:19:39.670204",
     "first_prize_draws": [
       1066,
       679,
       477
     ],
     "second_prize_draws": [
+      1252,
       1139,
       1077,
       1057,
@@ -39322,7 +39339,7 @@
       362
     ],
     "first_prize_count": 3,
-    "second_prize_count": 6
+    "second_prize_count": 7
   },
   "11100351": {
     "store_id": "11100351",
@@ -39722,7 +39739,7 @@
   "12700235": {
     "store_id": "12700235",
     "name": "다사복권편의점",
-    "address": "대구 달성군  다사읍 대실역남로 8 102호",
+    "address": "대구 달성군 대실역남로 8 102호",
     "province": "대구",
     "city": "달성군",
     "phone": "053-588-9339",
@@ -39731,13 +39748,14 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.85713,
-    "longitude": 128.465117,
-    "updated_at": "2026-03-05T23:54:42.147713",
+    "latitude": 35.857003,
+    "longitude": 128.46482,
+    "updated_at": "2026-11-28T20:19:39.658361",
     "first_prize_draws": [
       481
     ],
     "second_prize_draws": [
+      1252,
       1087,
       1032,
       765,
@@ -39750,7 +39768,7 @@
       398
     ],
     "first_prize_count": 1,
-    "second_prize_count": 10
+    "second_prize_count": 11
   },
   "12790046": {
     "store_id": "12790046",
@@ -41885,7 +41903,7 @@
   "14200093": {
     "store_id": "14200093",
     "name": "세븐일레븐삼척삼원점",
-    "address": "강원 삼척시  중앙로 185 세븐일레븐삼척삼원점",
+    "address": "강원 삼척시 중앙로 185 세븐일레븐삼척삼원점",
     "province": "강원",
     "city": "삼척시",
     "phone": "033-572-6161",
@@ -41894,15 +41912,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.440215,
-    "longitude": 129.167512,
-    "updated_at": "2026-03-05T23:58:43.016094",
+    "latitude": 37.440025,
+    "longitude": 129.16736,
+    "updated_at": "2026-11-28T20:19:39.665097",
     "first_prize_draws": [
       872,
       757,
       494
     ],
     "second_prize_draws": [
+      1252,
       1160,
       1120,
       1027,
@@ -41913,7 +41932,7 @@
       426
     ],
     "first_prize_count": 3,
-    "second_prize_count": 8
+    "second_prize_count": 9
   },
   "14890036": {
     "store_id": "14890036",
@@ -52695,7 +52714,7 @@
   "14800011": {
     "store_id": "14800011",
     "name": "복권방",
-    "address": "경남 창원시 마산합포구  어시장7길 18 중앙상가 1호",
+    "address": "경남 창원시 마산합포구 동서북7길 55 1층",
     "province": "경남",
     "city": "창원시",
     "phone": "055-224-4234",
@@ -52703,12 +52722,13 @@
       "lotto645"
     ],
     "latitude": 35.204,
-    "longitude": 128.575839,
-    "updated_at": "2026-03-05T23:54:34.301112",
+    "longitude": 128.57583,
+    "updated_at": "2026-11-28T20:19:39.670018",
     "first_prize_draws": [
       568
     ],
     "second_prize_draws": [
+      1252,
       1084,
       1045,
       953,
@@ -52718,7 +52738,7 @@
       365
     ],
     "first_prize_count": 1,
-    "second_prize_count": 7
+    "second_prize_count": 8
   },
   "11110467": {
     "store_id": "11110467",
@@ -59584,8 +59604,9 @@
     ],
     "latitude": 35.195415,
     "longitude": 129.11856,
-    "updated_at": "2026-11-21T19:29:04.822753",
+    "updated_at": "2026-11-28T20:19:39.656379",
     "first_prize_draws": [
+      1252,
       902,
       783,
       615
@@ -59602,7 +59623,7 @@
       900,
       475
     ],
-    "first_prize_count": 3,
+    "first_prize_count": 4,
     "second_prize_count": 10
   },
   "12800048": {
@@ -59920,7 +59941,7 @@
   "14400019": {
     "store_id": "14400019",
     "name": "운수대통복권방",
-    "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구  ",
+    "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구",
     "province": "충남",
     "city": "천안시",
     "phone": "041-554-1259",
@@ -59931,7 +59952,7 @@
     ],
     "latitude": 36.800488,
     "longitude": 127.14928,
-    "updated_at": "2026-08-01T14:49:57.878435",
+    "updated_at": "2026-11-28T20:19:39.666186",
     "first_prize_draws": [
       1205,
       1132,
@@ -59941,6 +59962,7 @@
       617
     ],
     "second_prize_draws": [
+      1252,
       1235,
       1217,
       1198,
@@ -59975,7 +59997,7 @@
       368
     ],
     "first_prize_count": 6,
-    "second_prize_count": 32
+    "second_prize_count": 33
   },
   "14710091": {
     "store_id": "14710091",
@@ -60382,7 +60404,7 @@
   "14500103": {
     "store_id": "14500103",
     "name": "G(금정)마트휴게실",
-    "address": "전북 군산시  조촌로 66 ",
+    "address": "전북 군산시 조촌로 66",
     "province": "전북",
     "city": "군산시",
     "phone": null,
@@ -60391,15 +60413,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.969857,
-    "longitude": 126.738065,
-    "updated_at": "2026-03-05T23:56:39.621016",
+    "latitude": 35.969896,
+    "longitude": 126.73805,
+    "updated_at": "2026-11-28T20:19:39.667228",
     "first_prize_draws": [
       1060,
       968,
       620
     ],
     "second_prize_draws": [
+      1252,
       1127,
       1107,
       1101,
@@ -60416,7 +60439,7 @@
       522
     ],
     "first_prize_count": 3,
-    "second_prize_count": 14
+    "second_prize_count": 15
   },
   "14590033": {
     "store_id": "14590033",
@@ -62751,11 +62774,12 @@
     ],
     "latitude": 37.479813,
     "longitude": 126.980957,
-    "updated_at": "2026-11-14T18:52:46.658057",
+    "updated_at": "2026-11-28T20:19:39.654505",
     "first_prize_draws": [
       640
     ],
     "second_prize_draws": [
+      1252,
       1250,
       1212,
       1052,
@@ -62773,7 +62797,7 @@
       299
     ],
     "first_prize_count": 1,
-    "second_prize_count": 15
+    "second_prize_count": 16
   },
   "14320010": {
     "store_id": "14320010",
@@ -65143,12 +65167,13 @@
     ],
     "latitude": 37.0066,
     "longitude": 127.27375,
-    "updated_at": "2026-09-26T17:26:30.859211",
+    "updated_at": "2026-11-28T20:19:39.662209",
     "first_prize_draws": [
       877,
       659
     ],
     "second_prize_draws": [
+      1252,
       1243,
       1228,
       1221,
@@ -65164,7 +65189,7 @@
       266
     ],
     "first_prize_count": 2,
-    "second_prize_count": 13
+    "second_prize_count": 14
   },
   "14490006": {
     "store_id": "14490006",
@@ -79071,7 +79096,7 @@
     ],
     "latitude": 37.654082,
     "longitude": 127.24333,
-    "updated_at": "2026-11-14T18:52:46.671554",
+    "updated_at": "2026-11-28T20:19:39.663558",
     "first_prize_draws": [
       1154,
       1144,
@@ -79082,6 +79107,7 @@
       769
     ],
     "second_prize_draws": [
+      1252,
       1250,
       1249,
       1228,
@@ -79117,7 +79143,7 @@
       422
     ],
     "first_prize_count": 7,
-    "second_prize_count": 33
+    "second_prize_count": 34
   },
   "14120126": {
     "store_id": "14120126",
@@ -80547,7 +80573,7 @@
   "12630004": {
     "store_id": "12630004",
     "name": "제이지컴퍼니(JGC)",
-    "address": "부산 부산진구  연수로 43 1층",
+    "address": "부산 부산진구 연수로 43 1층",
     "province": "부산",
     "city": "부산진구",
     "phone": "070-7551-6615",
@@ -80556,13 +80582,14 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.174891,
-    "longitude": 129.075755,
-    "updated_at": "2026-03-05T23:58:36.606633",
+    "latitude": 35.174866,
+    "longitude": 129.07573,
+    "updated_at": "2026-11-28T20:19:39.657001",
     "first_prize_draws": [
       779
     ],
     "second_prize_draws": [
+      1252,
       1158,
       1152,
       943,
@@ -80570,7 +80597,7 @@
       746
     ],
     "first_prize_count": 1,
-    "second_prize_count": 5
+    "second_prize_count": 6
   },
   "12690065": {
     "store_id": "12690065",
@@ -87211,7 +87238,7 @@
   "12640023": {
     "store_id": "12640023",
     "name": "럭키",
-    "address": "부산 북구 시랑로 137  ",
+    "address": "부산 북구 시랑로 137",
     "province": "부산",
     "city": "북구",
     "phone": null,
@@ -87222,7 +87249,7 @@
     ],
     "latitude": 35.19547,
     "longitude": 129.01039,
-    "updated_at": "2026-05-09T14:41:00.370268",
+    "updated_at": "2026-11-28T20:19:39.656814",
     "first_prize_draws": [
       1223,
       1154,
@@ -87230,13 +87257,14 @@
       833
     ],
     "second_prize_draws": [
+      1252,
       1077,
       1074,
       1054,
       1014
     ],
     "first_prize_count": 4,
-    "second_prize_count": 4
+    "second_prize_count": 5
   },
   "21100183": {
     "store_id": "21100183",
@@ -87571,7 +87599,7 @@
   "14500011": {
     "store_id": "14500011",
     "name": "대박찬스",
-    "address": "전북 군산시 칠성로 164  ",
+    "address": "전북 군산시 칠성로 164",
     "province": "전북",
     "city": "군산시",
     "phone": "063-445-8714",
@@ -87582,12 +87610,13 @@
     ],
     "latitude": 35.969394,
     "longitude": 126.67932,
-    "updated_at": "2026-06-13T15:23:11.458653",
+    "updated_at": "2026-11-28T20:19:39.667437",
     "first_prize_draws": [
       1069,
       835
     ],
     "second_prize_draws": [
+      1252,
       1228,
       1217,
       1110,
@@ -87605,7 +87634,7 @@
       292
     ],
     "first_prize_count": 2,
-    "second_prize_count": 15
+    "second_prize_count": 16
   },
   "14610019": {
     "store_id": "14610019",
@@ -88523,7 +88552,7 @@
   "11190054": {
     "store_id": "11190054",
     "name": "서하네",
-    "address": "서울 구로구 개봉로20길 66  ",
+    "address": "서울 구로구 개봉로20길 66",
     "province": "서울",
     "city": "구로구",
     "phone": "02-2685-1135",
@@ -88534,12 +88563,13 @@
     ],
     "latitude": 37.493373,
     "longitude": 126.85803,
-    "updated_at": "2026-07-11T14:42:32.897010",
+    "updated_at": "2026-11-28T20:19:39.655309",
     "first_prize_draws": [
       1167,
       842
     ],
     "second_prize_draws": [
+      1252,
       1232,
       1145,
       1127,
@@ -88560,7 +88590,7 @@
       292
     ],
     "first_prize_count": 2,
-    "second_prize_count": 18
+    "second_prize_count": 19
   },
   "14140235": {
     "store_id": "14140235",
@@ -89539,8 +89569,9 @@
     ],
     "latitude": 37.482063,
     "longitude": 127.015788,
-    "updated_at": "2026-11-21T19:29:04.820490",
+    "updated_at": "2026-11-28T20:19:39.653792",
     "first_prize_draws": [
+      1252,
       1248,
       1245,
       1244,
@@ -89642,6 +89673,7 @@
       849
     ],
     "second_prize_draws": [
+      1252,
       1251,
       1250,
       1249,
@@ -89948,8 +89980,8 @@
       837,
       836
     ],
-    "first_prize_count": 99,
-    "second_prize_count": 305
+    "first_prize_count": 100,
+    "second_prize_count": 306
   },
   "13000082": {
     "store_id": "13000082",
@@ -95211,7 +95243,7 @@
   "11100644": {
     "store_id": "11100644",
     "name": "우성슈퍼",
-    "address": "서울 강동구  구천면로 371 ",
+    "address": "서울 강동구 구천면로 371",
     "province": "서울",
     "city": "강동구",
     "phone": "02-427-6715",
@@ -95220,10 +95252,11 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.550729,
-    "longitude": 127.139707,
-    "updated_at": "2026-03-05T23:56:27.819307",
+    "latitude": 37.550795,
+    "longitude": 127.13973,
+    "updated_at": "2026-11-28T20:19:39.655981",
     "first_prize_draws": [
+      1252,
       893
     ],
     "second_prize_draws": [
@@ -95232,7 +95265,7 @@
       983,
       564
     ],
-    "first_prize_count": 1,
+    "first_prize_count": 2,
     "second_prize_count": 4
   },
   "14290050": {
@@ -97876,7 +97909,7 @@
   "12990030": {
     "store_id": "12990030",
     "name": "토토죤",
-    "address": "광주 광산구  비아중앙로31번길 10 1층",
+    "address": "전남광주 광산구 비아중앙로31번길 10 1층",
     "province": "광주",
     "city": "광산구",
     "phone": "062-953-5656",
@@ -97885,13 +97918,14 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.221737,
-    "longitude": 126.824277,
-    "updated_at": "2026-03-06T00:00:28.412597",
+    "latitude": 35.221738,
+    "longitude": 126.82432,
+    "updated_at": "2026-11-28T20:19:39.659388",
     "first_prize_draws": [
       913
     ],
     "second_prize_draws": [
+      1252,
       1192,
       1159,
       1154,
@@ -97906,7 +97940,7 @@
       355
     ],
     "first_prize_count": 1,
-    "second_prize_count": 12
+    "second_prize_count": 13
   },
   "14140310": {
     "store_id": "14140310",
@@ -97971,7 +98005,7 @@
   "14100316": {
     "store_id": "14100316",
     "name": "리버스 편의점",
-    "address": "경기 하남시  미사대로 520 현대지식산업센터 한강미사2차 D동 125호",
+    "address": "경기 하남시 미사대로 520 현대지식산업센터 한강미사2차 D동 125호",
     "province": "경기",
     "city": "하남시",
     "phone": "031-794-6668",
@@ -97982,16 +98016,17 @@
     ],
     "latitude": 37.558866,
     "longitude": 127.20458,
-    "updated_at": "2026-03-06T00:00:25.443002",
+    "updated_at": "2026-11-28T20:19:39.660619",
     "first_prize_draws": [
       1191,
       913
     ],
     "second_prize_draws": [
+      1252,
       987
     ],
     "first_prize_count": 2,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "14190239": {
     "store_id": "14190239",
@@ -100135,7 +100170,7 @@
   "14630004": {
     "store_id": "14630004",
     "name": "이마트24 순천산단점",
-    "address": "전남광주 순천시 산단1길 6  ",
+    "address": "전남광주 순천시 산단1길 6",
     "province": "전남",
     "city": "순천시",
     "phone": "061-751-6498",
@@ -100146,7 +100181,7 @@
     ],
     "latitude": 34.987878,
     "longitude": 127.50851,
-    "updated_at": "2026-09-05T15:20:26.316170",
+    "updated_at": "2026-11-28T20:19:39.668945",
     "first_prize_draws": [
       1229,
       1150,
@@ -100159,6 +100194,7 @@
       931
     ],
     "second_prize_draws": [
+      1252,
       1240,
       1237,
       1233,
@@ -100192,7 +100228,7 @@
       751
     ],
     "first_prize_count": 9,
-    "second_prize_count": 31
+    "second_prize_count": 32
   },
   "14820013": {
     "store_id": "14820013",
@@ -100286,7 +100322,7 @@
   "11140159": {
     "store_id": "11140159",
     "name": "로또카페",
-    "address": "서울 강서구 강서로74길 3 1층 6호  ",
+    "address": "서울 강서구 강서로74길 3 1층 6호",
     "province": "서울",
     "city": "강서구",
     "phone": null,
@@ -100297,12 +100333,13 @@
     ],
     "latitude": 37.567894,
     "longitude": 126.84149,
-    "updated_at": "2026-05-09T14:41:00.369489",
+    "updated_at": "2026-11-28T20:19:39.655795",
     "first_prize_draws": [
       955,
       933
     ],
     "second_prize_draws": [
+      1252,
       1223,
       1157,
       1090,
@@ -100312,7 +100349,7 @@
       922
     ],
     "first_prize_count": 2,
-    "second_prize_count": 7
+    "second_prize_count": 8
   },
   "11100673": {
     "store_id": "11100673",
@@ -100451,7 +100488,7 @@
   "11190018": {
     "store_id": "11190018",
     "name": "대박복권마을",
-    "address": "서울 영등포구 당산로 140  ",
+    "address": "서울 영등포구 당산로 140",
     "province": "서울",
     "city": "영등포구",
     "phone": "02-2632-9780",
@@ -100460,13 +100497,14 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.527055,
-    "longitude": 126.89711,
-    "updated_at": "2026-03-21T14:15:33.584844",
+    "latitude": 37.527101,
+    "longitude": 126.89715,
+    "updated_at": "2026-11-28T20:19:39.648833",
     "first_prize_draws": [
       934
     ],
     "second_prize_draws": [
+      1252,
       1216,
       1189,
       942,
@@ -100481,7 +100519,7 @@
       386
     ],
     "first_prize_count": 1,
-    "second_prize_count": 12
+    "second_prize_count": 13
   },
   "11100968": {
     "store_id": "11100968",
@@ -105240,7 +105278,7 @@
   "14140104": {
     "store_id": "14140104",
     "name": "돼지복권슈퍼",
-    "address": "경기 안산시 상록구  부곡로 116 102호",
+    "address": "경기 안산시 상록구 부곡로 116 102호",
     "province": "경기",
     "city": "안산시",
     "phone": null,
@@ -105249,20 +105287,21 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.332217,
-    "longitude": 126.863206,
-    "updated_at": "2026-03-05T23:55:53.730942",
+    "latitude": 37.332226,
+    "longitude": 126.86323,
+    "updated_at": "2026-11-28T20:19:39.662414",
     "first_prize_draws": [
       968
     ],
     "second_prize_draws": [
+      1252,
       1112,
       1111,
       1082,
       1032
     ],
     "first_prize_count": 1,
-    "second_prize_count": 4
+    "second_prize_count": 5
   },
   "14120076": {
     "store_id": "14120076",
@@ -111096,8 +111135,8 @@
   },
   "14440240": {
     "store_id": "14440240",
-    "name": "규암복권판매점",
-    "address": "충남 부여군  수북로 48-1 ",
+    "name": "씨유(CU)부여수북점",
+    "address": "충남 부여군 자온로 87",
     "province": "충남",
     "city": "부여군",
     "phone": "041-833-7178",
@@ -111107,19 +111146,20 @@
       "speetto"
     ],
     "latitude": 36.27379,
-    "longitude": 126.889409,
-    "updated_at": "2026-03-05T23:56:24.967989",
+    "longitude": 126.8894,
+    "updated_at": "2026-11-28T20:19:39.666679",
     "first_prize_draws": [
       1022,
       1011
     ],
     "second_prize_draws": [
+      1252,
       1122,
       1026,
       993
     ],
     "first_prize_count": 2,
-    "second_prize_count": 3
+    "second_prize_count": 4
   },
   "14630011": {
     "store_id": "14630011",
@@ -112667,22 +112707,23 @@
   "14110459": {
     "store_id": "14110459",
     "name": "민속촌삼거리 행운복권방",
-    "address": "경기 용인시 기흥구  용구대로 1869 ",
+    "address": "경기 용인시 기흥구 용구대로 1869 1층",
     "province": "경기",
     "city": "용인시",
-    "phone": "031-274-1307",
+    "phone": null,
     "lottery_types": [
       "lotto645",
       "pension720",
       "speetto"
     ],
-    "latitude": 37.25497,
-    "longitude": 127.1047,
-    "updated_at": "2026-03-06T00:00:25.575578",
+    "latitude": 37.254974,
+    "longitude": 127.10475,
+    "updated_at": "2026-11-28T20:19:39.661387",
     "first_prize_draws": [
       1020
     ],
     "second_prize_draws": [
+      1252,
       1191,
       1168,
       1137,
@@ -112697,7 +112738,7 @@
       392
     ],
     "first_prize_count": 1,
-    "second_prize_count": 12
+    "second_prize_count": 13
   },
   "11100936": {
     "store_id": "11100936",
@@ -118347,7 +118388,7 @@
   "14100612": {
     "store_id": "14100612",
     "name": "복권",
-    "address": "경기 의정부시  태평로 75 ",
+    "address": "경기 의정부시 태평로 75 1층",
     "province": "경기",
     "city": "의정부시",
     "phone": null,
@@ -118356,15 +118397,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.739248,
-    "longitude": 127.051294,
-    "updated_at": "2026-03-06T00:00:08.024436",
+    "latitude": 37.739211,
+    "longitude": 127.051558,
+    "updated_at": "2026-11-28T20:19:39.660993",
     "first_prize_draws": [
       1153,
       1151,
       1061
     ],
     "second_prize_draws": [
+      1252,
       1185,
       1139,
       1126,
@@ -118378,7 +118420,7 @@
       630
     ],
     "first_prize_count": 3,
-    "second_prize_count": 11
+    "second_prize_count": 12
   },
   "14700098": {
     "store_id": "14700098",
@@ -118415,7 +118457,7 @@
   "12640133": {
     "store_id": "12640133",
     "name": "복권판매점",
-    "address": "부산 부산진구 신암로 108  ",
+    "address": "부산 부산진구 신암로 108",
     "province": "부산",
     "city": "부산진구",
     "phone": null,
@@ -118426,11 +118468,12 @@
     ],
     "latitude": 35.150597,
     "longitude": 129.05197,
-    "updated_at": "2026-05-02T14:39:19.124568",
+    "updated_at": "2026-11-28T20:19:39.657188",
     "first_prize_draws": [
       1062
     ],
     "second_prize_draws": [
+      1252,
       1222,
       1166,
       1151,
@@ -118439,7 +118482,7 @@
       1047
     ],
     "first_prize_count": 1,
-    "second_prize_count": 6
+    "second_prize_count": 7
   },
   "14110443": {
     "store_id": "14110443",
@@ -127476,20 +127519,23 @@
   "12690054": {
     "store_id": "12690054",
     "name": "행복복권 나드리마트",
-    "address": "부산 사상구  사상로 477 ",
+    "address": "부산 사상구 사상로 477",
     "province": "부산",
     "city": "사상구",
     "phone": "051-301-5153",
     "lottery_types": [
-      "lotto645"
+      "lotto645",
+      "pension720",
+      "speetto"
     ],
-    "latitude": 35.187272,
-    "longitude": 128.9873,
-    "updated_at": "2026-03-05T23:56:42.087798",
+    "latitude": 35.187248,
+    "longitude": 128.9872,
+    "updated_at": "2026-11-28T20:19:39.656625",
     "first_prize_draws": [
       1128
     ],
     "second_prize_draws": [
+      1252,
       980,
       951,
       828,
@@ -127499,7 +127545,7 @@
       573
     ],
     "first_prize_count": 1,
-    "second_prize_count": 7
+    "second_prize_count": 8
   },
   "12640177": {
     "store_id": "12640177",
@@ -127586,11 +127632,12 @@
     ],
     "latitude": 35.164076,
     "longitude": 129.16012,
-    "updated_at": "2026-11-07T18:21:57.543437",
+    "updated_at": "2026-11-28T20:19:39.656167",
     "first_prize_draws": [
       1128
     ],
     "second_prize_draws": [
+      1252,
       1249,
       1229,
       1216,
@@ -127610,7 +127657,7 @@
       386
     ],
     "first_prize_count": 1,
-    "second_prize_count": 17
+    "second_prize_count": 18
   },
   "12940123": {
     "store_id": "12940123",
@@ -133635,7 +133682,7 @@
   "14141448": {
     "store_id": "14141448",
     "name": "씨유 옥정인생역전점",
-    "address": "경기 양주시 화합로 1657 1층 108호(율정동)  ",
+    "address": "경기 양주시 화합로 1657 1층 108호(율정동)",
     "province": "경기",
     "city": "양주시",
     "phone": null,
@@ -133646,8 +133693,9 @@
     ],
     "latitude": 37.838893,
     "longitude": 127.09021,
-    "updated_at": "2026-08-01T14:49:57.873183",
+    "updated_at": "2026-11-28T20:19:39.661840",
     "first_prize_draws": [
+      1252,
       1170
     ],
     "second_prize_draws": [
@@ -133656,7 +133704,7 @@
       1192,
       1061
     ],
-    "first_prize_count": 1,
+    "first_prize_count": 2,
     "second_prize_count": 4
   },
   "14142246": {
@@ -134363,7 +134411,7 @@
   "13100032": {
     "store_id": "13100032",
     "name": "영24시",
-    "address": "울산 동구 월봉로 60  ",
+    "address": "울산 동구 월봉로 60",
     "province": "울산",
     "city": "동구",
     "phone": "052-235-9188",
@@ -134374,11 +134422,12 @@
     ],
     "latitude": 35.493961,
     "longitude": 129.42454,
-    "updated_at": "2026-08-22T14:08:49.509842",
+    "updated_at": "2026-11-28T20:19:39.659996",
     "first_prize_draws": [
       1174
     ],
     "second_prize_draws": [
+      1252,
       1238,
       1172,
       1053,
@@ -134388,7 +134437,7 @@
       579
     ],
     "first_prize_count": 1,
-    "second_prize_count": 7
+    "second_prize_count": 8
   },
   "14440402": {
     "store_id": "14440402",
@@ -137300,7 +137349,7 @@
   "14590009": {
     "store_id": "14590009",
     "name": "행운복권방",
-    "address": "전북 고창군 중앙로 200  ",
+    "address": "전북 고창군 중앙로 200",
     "province": "전북",
     "city": "고창군",
     "phone": "063-563-2183",
@@ -137311,11 +137360,12 @@
     ],
     "latitude": 35.434983,
     "longitude": 126.69745,
-    "updated_at": "2026-06-27T15:05:55.192789",
+    "updated_at": "2026-11-28T20:19:39.667628",
     "first_prize_draws": [
       1196
     ],
     "second_prize_draws": [
+      1252,
       1230,
       1060,
       1058,
@@ -137330,7 +137380,7 @@
       293
     ],
     "first_prize_count": 1,
-    "second_prize_count": 12
+    "second_prize_count": 13
   },
   "14740371": {
     "store_id": "14740371",
@@ -139963,7 +140013,7 @@
   "14640011": {
     "store_id": "14640011",
     "name": "대박복권",
-    "address": "전남 화순군  광덕로 127 고인돌공원 교차로 부근 1층 건물 현대자동차 옆",
+    "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
     "province": "전남",
     "city": "화순군",
     "phone": null,
@@ -139974,15 +140024,16 @@
     ],
     "latitude": 35.056041,
     "longitude": 126.992205,
-    "updated_at": "2026-03-05T23:53:15.362809",
+    "updated_at": "2026-11-28T20:19:39.668334",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1057,
       1000,
       868
     ],
     "first_prize_count": 0,
-    "second_prize_count": 3
+    "second_prize_count": 4
   },
   "14790001": {
     "store_id": "14790001",
@@ -143361,19 +143412,21 @@
   "14610067": {
     "store_id": "14610067",
     "name": "24그린마트",
-    "address": "전남 신안군 봉리길 10 24그린마트  ",
+    "address": "전남광주 신안군 봉리길 10 24그린마트",
     "province": "전남",
     "city": "신안군",
     "phone": "061-275-5386",
     "lottery_types": [
       "lotto645",
+      "pension720",
       "speetto"
     ],
     "latitude": 35.060022,
     "longitude": 126.211204,
-    "updated_at": "2026-03-06T00:01:19.567384",
+    "updated_at": "2026-11-28T20:19:39.668739",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1210,
       1067,
       1043,
@@ -143387,7 +143440,7 @@
       272
     ],
     "first_prize_count": 0,
-    "second_prize_count": 11
+    "second_prize_count": 12
   },
   "14710039": {
     "store_id": "14710039",
@@ -155989,9 +156042,10 @@
     ],
     "latitude": 34.741477,
     "longitude": 127.72814,
-    "updated_at": "2026-09-26T17:26:30.868752",
+    "updated_at": "2026-11-28T20:19:39.668541",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1243,
       1159,
       974,
@@ -156002,7 +156056,7 @@
       317
     ],
     "first_prize_count": 0,
-    "second_prize_count": 8
+    "second_prize_count": 9
   },
   "11101224": {
     "store_id": "11101224",
@@ -156483,7 +156537,7 @@
   "11100903": {
     "store_id": "11100903",
     "name": "남대문회현역가판15호",
-    "address": "서울 중구  퇴계로 45 15호 (남창동 종합가판점)",
+    "address": "서울 중구 퇴계로 45-2 가판",
     "province": "서울",
     "city": "중구",
     "phone": "02-319-3243",
@@ -156492,10 +156546,12 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.558242,
-    "longitude": 126.977542,
-    "updated_at": "2026-03-05T23:56:50.973024",
-    "first_prize_draws": [],
+    "latitude": 37.55818,
+    "longitude": 126.97767,
+    "updated_at": "2026-11-28T20:19:39.647690",
+    "first_prize_draws": [
+      1252
+    ],
     "second_prize_draws": [
       1131,
       1120,
@@ -156506,7 +156562,7 @@
       382,
       320
     ],
-    "first_prize_count": 0,
+    "first_prize_count": 1,
     "second_prize_count": 8
   },
   "12700209": {
@@ -162373,7 +162429,7 @@
   "14110264": {
     "store_id": "14110264",
     "name": "메이",
-    "address": "경기 안양시 동안구  경수대로 715 ",
+    "address": "경기 안양시 동안구 경수대로 715",
     "province": "경기",
     "city": "안양시",
     "phone": "031-456-8312",
@@ -162382,11 +162438,12 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.385478,
-    "longitude": 126.950744,
-    "updated_at": "2026-03-05T23:53:14.164443",
+    "latitude": 37.385492,
+    "longitude": 126.95078,
+    "updated_at": "2026-11-28T20:19:39.662026",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1057,
       931,
       838,
@@ -162394,7 +162451,7 @@
       347
     ],
     "first_prize_count": 0,
-    "second_prize_count": 5
+    "second_prize_count": 6
   },
   "14310069": {
     "store_id": "14310069",
@@ -175356,9 +175413,10 @@
     ],
     "latitude": 35.181964,
     "longitude": 128.15184,
-    "updated_at": "2026-10-24T17:02:40.739806",
+    "updated_at": "2026-11-28T20:19:39.670407",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1247,
       1074,
       954,
@@ -175367,7 +175425,7 @@
       418
     ],
     "first_prize_count": 0,
-    "second_prize_count": 6
+    "second_prize_count": 7
   },
   "11100649": {
     "store_id": "11100649",
@@ -179527,7 +179585,7 @@
   "14410058": {
     "store_id": "14410058",
     "name": "에스마트",
-    "address": "충남 천안시 서북구  봉서산샛길 64 CU편의점",
+    "address": "충남 천안시 서북구 봉서산샛길 64 CU편의점",
     "province": "충남",
     "city": "천안시",
     "phone": "041-571-0181",
@@ -179538,9 +179596,10 @@
     ],
     "latitude": 36.805396,
     "longitude": 127.119267,
-    "updated_at": "2026-03-06T00:00:02.560197",
+    "updated_at": "2026-11-28T20:19:39.665860",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1183,
       1175,
       1079,
@@ -179550,7 +179609,7 @@
       444
     ],
     "first_prize_count": 0,
-    "second_prize_count": 7
+    "second_prize_count": 8
   },
   "14700111": {
     "store_id": "14700111",
@@ -185239,7 +185298,7 @@
   "14100020": {
     "store_id": "14100020",
     "name": "노다지복권방",
-    "address": "경기 성남시 분당구 성남대로916번길 20 110호  ",
+    "address": "경기 성남시 분당구 성남대로916번길 20 110호",
     "province": "경기",
     "city": "성남시",
     "phone": "031-744-4010",
@@ -185250,9 +185309,10 @@
     ],
     "latitude": 37.41016,
     "longitude": 127.129763,
-    "updated_at": "2026-03-06T00:01:05.433682",
+    "updated_at": "2026-11-28T20:19:39.662967",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1205,
       1173,
       1146,
@@ -185261,7 +185321,7 @@
       494
     ],
     "first_prize_count": 0,
-    "second_prize_count": 6
+    "second_prize_count": 7
   },
   "14600098": {
     "store_id": "14600098",
@@ -189061,7 +189121,7 @@
   "12690070": {
     "store_id": "12690070",
     "name": "동해슈퍼",
-    "address": "부산 동래구 명륜동  533-79",
+    "address": "부산 동래구 충렬대로 175",
     "province": "부산",
     "city": "동래구",
     "phone": "051-552-3721",
@@ -189070,15 +189130,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.204113,
-    "longitude": 129.079345,
-    "updated_at": "2026-03-05T23:26:30.996458",
+    "latitude": 35.204057,
+    "longitude": 129.07932,
+    "updated_at": "2026-11-28T20:19:39.657776",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       530
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "24300015": {
     "store_id": "24300015",
@@ -190816,7 +190877,7 @@
   "14800096": {
     "store_id": "14800096",
     "name": "경남슈퍼",
-    "address": "경남 창원시 마산합포구  용마로 88-1 ",
+    "address": "경남 창원시 마산합포구 용마로 88-1",
     "province": "경남",
     "city": "창원시",
     "phone": "055-247-3188",
@@ -190825,17 +190886,19 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.22061,
-    "longitude": 128.583177,
-    "updated_at": "2026-03-05T23:52:08.934701",
-    "first_prize_draws": [],
+    "latitude": 35.220694,
+    "longitude": 128.58309,
+    "updated_at": "2026-11-28T20:19:39.669835",
+    "first_prize_draws": [
+      1252
+    ],
     "second_prize_draws": [
       1041,
       741,
       693,
       550
     ],
-    "first_prize_count": 0,
+    "first_prize_count": 1,
     "second_prize_count": 4
   },
   "11101127": {
@@ -198565,7 +198628,7 @@
   "14120097": {
     "store_id": "14120097",
     "name": "신봉행운스토아",
-    "address": "경기 용인시 수지구  신봉1로 84 신봉종합상가226호",
+    "address": "경기 용인시 수지구 신봉1로 84 신봉종합상가226호",
     "province": "경기",
     "city": "용인시",
     "phone": "031-265-4567",
@@ -198574,11 +198637,12 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.323746,
-    "longitude": 127.076436,
-    "updated_at": "2026-03-05T23:57:18.896483",
+    "latitude": 37.323675,
+    "longitude": 127.07646,
+    "updated_at": "2026-11-28T20:19:39.661183",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1141,
       1109,
       1037,
@@ -198591,7 +198655,7 @@
       654
     ],
     "first_prize_count": 0,
-    "second_prize_count": 10
+    "second_prize_count": 11
   },
   "14420023": {
     "store_id": "14420023",
@@ -210063,9 +210127,10 @@
     ],
     "latitude": 38.378575,
     "longitude": 128.47312,
-    "updated_at": "2026-09-19T16:51:00.748095",
+    "updated_at": "2026-11-28T20:19:39.665289",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1242,
       1228,
       1193,
@@ -210078,7 +210143,7 @@
       774
     ],
     "first_prize_count": 0,
-    "second_prize_count": 10
+    "second_prize_count": 11
   },
   "14640005": {
     "store_id": "14640005",
@@ -217396,7 +217461,7 @@
   "14740001": {
     "store_id": "14740001",
     "name": "행운복권방",
-    "address": "경북 포항시 남구 원동로 28  ",
+    "address": "경북 포항시 남구 원동로 28",
     "province": "경북",
     "city": "포항시",
     "phone": null,
@@ -217407,9 +217472,10 @@
     ],
     "latitude": 35.965464,
     "longitude": 129.40321,
-    "updated_at": "2026-06-20T15:26:26.090134",
+    "updated_at": "2026-11-28T20:19:39.669457",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1229,
       1170,
       1091,
@@ -217422,7 +217488,7 @@
       855
     ],
     "first_prize_count": 0,
-    "second_prize_count": 10
+    "second_prize_count": 11
   },
   "12930015": {
     "store_id": "12930015",
@@ -221903,9 +221969,10 @@
     ],
     "latitude": 37.042622,
     "longitude": 127.05291,
-    "updated_at": "2026-10-10T18:05:22.981477",
+    "updated_at": "2026-11-28T20:19:39.660804",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1245,
       1191,
       1112,
@@ -221918,7 +221985,7 @@
       918
     ],
     "first_prize_count": 0,
-    "second_prize_count": 10
+    "second_prize_count": 11
   },
   "14330023": {
     "store_id": "14330023",
@@ -224573,7 +224640,7 @@
   "14140618": {
     "store_id": "14140618",
     "name": "돈벼락",
-    "address": "경기 군포시 금당로 112 101호(당동)  ",
+    "address": "경기 군포시 금당로 112 101호(당동)",
     "province": "경기",
     "city": "군포시",
     "phone": null,
@@ -224584,17 +224651,18 @@
     ],
     "latitude": 37.355865,
     "longitude": 126.94331,
-    "updated_at": "2026-06-13T15:23:11.454535",
+    "updated_at": "2026-11-28T20:19:39.664074",
     "first_prize_draws": [
       1228,
       1222
     ],
     "second_prize_draws": [
+      1252,
       997,
       940
     ],
     "first_prize_count": 2,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "14740087": {
     "store_id": "14740087",
@@ -237260,8 +237328,8 @@
   },
   "14440233": {
     "store_id": "14440233",
-    "name": "세븐일레븐 대천머드로점",
-    "address": "충남 보령시  해수욕장9길 2-2 1층 세븐일레븐",
+    "name": "씨유 대천머드광장점",
+    "address": "충남 보령시 해수욕장9길 2-2 1층 세븐일레븐",
     "province": "충남",
     "city": "보령시",
     "phone": null,
@@ -237270,16 +237338,17 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 36.315748,
-    "longitude": 126.5116,
-    "updated_at": "2026-03-05T23:51:34.043096",
+    "latitude": 36.315803,
+    "longitude": 126.51159,
+    "updated_at": "2026-11-28T20:19:39.666864",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1030,
       1025
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "14840262": {
     "store_id": "14840262",
@@ -238084,9 +238153,10 @@
     ],
     "latitude": 35.296196,
     "longitude": 128.806589,
-    "updated_at": "2026-10-31T17:16:53.311169",
+    "updated_at": "2026-11-28T20:19:39.670849",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1248,
       1184,
       1067,
@@ -238094,7 +238164,7 @@
       1028
     ],
     "first_prize_count": 0,
-    "second_prize_count": 5
+    "second_prize_count": 6
   },
   "12840293": {
     "store_id": "12840293",
@@ -238188,7 +238258,7 @@
   "14240113": {
     "store_id": "14240113",
     "name": "한성로또복권",
-    "address": "강원 정선군  고한9길 40 ",
+    "address": "강원 정선군 고한9길 40",
     "province": "강원",
     "city": "정선군",
     "phone": "033-592-3713",
@@ -238197,11 +238267,12 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.196898,
-    "longitude": 128.858186,
-    "updated_at": "2026-03-06T00:00:08.141647",
+    "latitude": 37.19686,
+    "longitude": 128.85838,
+    "updated_at": "2026-11-28T20:19:39.664902",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1185,
       1101,
       1083,
@@ -238210,7 +238281,7 @@
       1029
     ],
     "first_prize_count": 0,
-    "second_prize_count": 6
+    "second_prize_count": 7
   },
   "14340202": {
     "store_id": "14340202",
@@ -246355,7 +246426,7 @@
   "11140998": {
     "store_id": "11140998",
     "name": "대박집",
-    "address": "서울 중구  퇴계로 407 1층 오른쪽 끝집",
+    "address": "서울 중구 퇴계로 407 1층 오른쪽 끝집",
     "province": "서울",
     "city": "중구",
     "phone": null,
@@ -246366,14 +246437,15 @@
     ],
     "latitude": 37.565584,
     "longitude": 127.01679,
-    "updated_at": "2026-03-06T00:00:34.555012",
+    "updated_at": "2026-11-28T20:19:39.647145",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1194,
       1066
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "12640129": {
     "store_id": "12640129",
@@ -247827,7 +247899,7 @@
   "14840268": {
     "store_id": "14840268",
     "name": "소망복권판매점",
-    "address": "경남 거제시 옥포대첩로7길 23 1층  ",
+    "address": "경남 거제시 옥포대첩로7길 23 1층",
     "province": "경남",
     "city": "거제시",
     "phone": null,
@@ -247838,9 +247910,10 @@
     ],
     "latitude": 34.895103,
     "longitude": 128.69368,
-    "updated_at": "2026-06-06T15:02:48.510295",
+    "updated_at": "2026-11-28T20:19:39.671032",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1227,
       1149,
       1119,
@@ -247848,7 +247921,7 @@
       1072
     ],
     "first_prize_count": 0,
-    "second_prize_count": 5
+    "second_prize_count": 6
   },
   "14840439": {
     "store_id": "14840439",
@@ -248107,7 +248180,7 @@
   "14240212": {
     "store_id": "14240212",
     "name": "공근로또",
-    "address": "강원 횡성군  학담시장1길 8 1층 CU",
+    "address": "강원 횡성군 학담시장1길 8 1층 CU",
     "province": "강원",
     "city": "횡성군",
     "phone": null,
@@ -248115,15 +248188,17 @@
       "lotto645",
       "pension720"
     ],
-    "latitude": 37.535357,
-    "longitude": 127.962572,
-    "updated_at": "2026-03-05T23:56:42.453803",
-    "first_prize_draws": [],
+    "latitude": 37.535388,
+    "longitude": 127.96255,
+    "updated_at": "2026-11-28T20:19:39.664550",
+    "first_prize_draws": [
+      1252
+    ],
     "second_prize_draws": [
       1128,
       1074
     ],
-    "first_prize_count": 0,
+    "first_prize_count": 1,
     "second_prize_count": 2
   },
   "14340132": {
@@ -248174,25 +248249,24 @@
   "14840401": {
     "store_id": "14840401",
     "name": "정우네 맛있는 이야기",
-    "address": "경남 하동군  진교중앙길 13-18 ",
+    "address": "경남 하동군 진교중앙길 13-18",
     "province": "경남",
     "city": "하동군",
     "phone": null,
     "lottery_types": [
-      "lotto645",
-      "pension720",
-      "speetto"
+      "lotto645"
     ],
-    "latitude": 35.02779,
-    "longitude": 127.904174,
-    "updated_at": "2026-03-05T23:57:02.664775",
+    "latitude": 35.027695,
+    "longitude": 127.90407,
+    "updated_at": "2026-11-28T20:19:39.669652",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1135,
       1074
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "11140802": {
     "store_id": "11140802",
@@ -250146,7 +250220,7 @@
   "14540166": {
     "store_id": "14540166",
     "name": "명당복권",
-    "address": "전북 고창군  성산로 22 1층 명당복권",
+    "address": "전북 고창군 성산로 22 1층, 명당복권",
     "province": "전북",
     "city": "고창군",
     "phone": null,
@@ -250156,15 +250230,16 @@
       "speetto"
     ],
     "latitude": 35.437944,
-    "longitude": 126.694575,
-    "updated_at": "2026-03-06T00:00:02.636098",
+    "longitude": 126.69457,
+    "updated_at": "2026-11-28T20:19:39.667995",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1183,
       1085
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "14500129": {
     "store_id": "14500129",
@@ -250737,7 +250812,7 @@
   "11140869": {
     "store_id": "11140869",
     "name": "한아름복권판매점",
-    "address": "서울 마포구  신수로 27 1층 우측호(현석동)",
+    "address": "서울 마포구 신수로 27 1층 우측호(현석동)",
     "province": "서울",
     "city": "마포구",
     "phone": null,
@@ -250746,15 +250821,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.544071,
-    "longitude": 126.933961,
-    "updated_at": "2026-03-05T23:54:44.630255",
+    "latitude": 37.544075,
+    "longitude": 126.93397,
+    "updated_at": "2026-11-28T20:19:39.654277",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1088
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "11140982": {
     "store_id": "11140982",
@@ -252444,14 +252520,15 @@
     ],
     "latitude": 37.54162,
     "longitude": 126.84098,
-    "updated_at": "2026-10-24T17:02:40.723316",
+    "updated_at": "2026-11-28T20:19:39.655606",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1247,
       1096
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "11140492": {
     "store_id": "11140492",
@@ -255020,7 +255097,7 @@
   "12640418": {
     "store_id": "12640418",
     "name": "복권판매점 범내골점",
-    "address": "부산 부산진구  신천대로65번길 32 ",
+    "address": "부산 부산진구 신천대로65번길 32",
     "province": "부산",
     "city": "부산진구",
     "phone": null,
@@ -255029,15 +255106,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 35.1488,
-    "longitude": 129.057966,
-    "updated_at": "2026-03-05T23:55:42.084347",
+    "latitude": 35.148781,
+    "longitude": 129.05795,
+    "updated_at": "2026-11-28T20:19:39.657400",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1108
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "12740170": {
     "store_id": "12740170",
@@ -261600,7 +261678,7 @@
   "12640379": {
     "store_id": "12640379",
     "name": "씨스페이스 범어사역점",
-    "address": "부산 금정구 중앙대로 2097  ",
+    "address": "부산 금정구 중앙대로 2097",
     "province": "부산",
     "city": "금정구",
     "phone": null,
@@ -261611,9 +261689,10 @@
     ],
     "latitude": 35.271634,
     "longitude": 129.09242,
-    "updated_at": "2026-05-02T14:39:19.125354",
+    "updated_at": "2026-11-28T20:19:39.658163",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1222,
       1220,
       1199,
@@ -261624,7 +261703,7 @@
       1141
     ],
     "first_prize_count": 0,
-    "second_prize_count": 8
+    "second_prize_count": 9
   },
   "12640460": {
     "store_id": "12640460",
@@ -266815,7 +266894,7 @@
   "14740399": {
     "store_id": "14740399",
     "name": "구룡포명당",
-    "address": "경북 포항시 남구 구룡포길 90-3 1층 (대로변0  ",
+    "address": "경북 포항시 남구 구룡포길 90-3 1층 (대로변0",
     "province": "경북",
     "city": "포항시",
     "phone": null,
@@ -266826,15 +266905,16 @@
     ],
     "latitude": 35.991238,
     "longitude": 129.55574,
-    "updated_at": "2026-07-04T14:55:33.593128",
+    "updated_at": "2026-11-28T20:19:39.669152",
     "first_prize_draws": [
       1231
     ],
     "second_prize_draws": [
+      1252,
       1167
     ],
     "first_prize_count": 1,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "11141712": {
     "store_id": "11141712",
@@ -267015,7 +267095,7 @@
   "14340246": {
     "store_id": "14340246",
     "name": "노란공인중개사사무소",
-    "address": "충북 청주시 흥덕구 서부로 1093 공인중개사사무실  ",
+    "address": "충북 청주시 흥덕구 서부로 1093 공인중개사사무실",
     "province": "충북",
     "city": "청주시",
     "phone": "043-233-6111",
@@ -267026,17 +267106,18 @@
     ],
     "latitude": 36.609766,
     "longitude": 127.42308,
-    "updated_at": "2026-05-30T14:56:43.860696",
+    "updated_at": "2026-11-28T20:19:39.665496",
     "first_prize_draws": [
       1222
     ],
     "second_prize_draws": [
+      1252,
       1226,
       1183,
       1168
     ],
     "first_prize_count": 1,
-    "second_prize_count": 3
+    "second_prize_count": 4
   },
   "14640202": {
     "store_id": "14640202",
@@ -267811,22 +267892,25 @@
   "14540149": {
     "store_id": "14540149",
     "name": "사자복권방",
-    "address": "전북 전주시 완산구  황강서원3길 4-6 ",
+    "address": "전북 전주시 완산구 황강서원3길 4-6",
     "province": "전북",
     "city": "전주시",
     "phone": null,
     "lottery_types": [
-      "lotto645"
+      "lotto645",
+      "pension720",
+      "speetto"
     ],
     "latitude": 35.828854,
     "longitude": 127.100845,
-    "updated_at": "2026-03-05T23:59:14.289145",
+    "updated_at": "2026-11-28T20:19:39.667046",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1171
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "14740376": {
     "store_id": "14740376",
@@ -268662,13 +268746,15 @@
     ],
     "latitude": 36.618744,
     "longitude": 127.4388,
-    "updated_at": "2026-09-26T17:26:30.864616",
-    "first_prize_draws": [],
+    "updated_at": "2026-11-28T20:19:39.665679",
+    "first_prize_draws": [
+      1252
+    ],
     "second_prize_draws": [
       1243,
       1173
     ],
-    "first_prize_count": 0,
+    "first_prize_count": 1,
     "second_prize_count": 2
   },
   "14740142": {
@@ -269628,7 +269714,7 @@
   "12640407": {
     "store_id": "12640407",
     "name": "이마트24 동래메가점",
-    "address": "부산 동래구  명륜로103번길 20 1층(명륜동)",
+    "address": "부산 동래구 명륜로103번길 20 1층(명륜동)",
     "province": "부산",
     "city": "동래구",
     "phone": null,
@@ -269636,16 +269722,17 @@
       "lotto645",
       "speetto"
     ],
-    "latitude": 35.203133,
-    "longitude": 129.082106,
-    "updated_at": "2026-03-06T00:00:34.687322",
+    "latitude": 35.203099,
+    "longitude": 129.08206,
+    "updated_at": "2026-11-28T20:19:39.657592",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1194,
       1180
     ],
     "first_prize_count": 0,
-    "second_prize_count": 2
+    "second_prize_count": 3
   },
   "12840527": {
     "store_id": "12840527",
@@ -273152,7 +273239,7 @@
   "14143158": {
     "store_id": "14143158",
     "name": "택지 복권판매점",
-    "address": "경기 화성시  역골로 23-2 102호",
+    "address": "경기 화성시 만세구 역골로 23-2 102호",
     "province": "경기",
     "city": "화성시",
     "phone": null,
@@ -273161,15 +273248,16 @@
       "pension720",
       "speetto"
     ],
-    "latitude": 37.202038,
-    "longitude": 126.827211,
-    "updated_at": "2026-03-06T00:00:37.657549",
+    "latitude": 37.202011,
+    "longitude": 126.82729,
+    "updated_at": "2026-11-28T20:19:39.660434",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1195
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "14540127": {
     "store_id": "14540127",
@@ -274636,7 +274724,7 @@
   "12940199": {
     "store_id": "12940199",
     "name": "다이아복권",
-    "address": "광주 서구  운천로 129 1층",
+    "address": "전남광주 서구 운천로 129 1층",
     "province": "광주",
     "city": "서구",
     "phone": null,
@@ -274646,13 +274734,15 @@
       "speetto"
     ],
     "latitude": 35.144034,
-    "longitude": 126.857091,
-    "updated_at": "2026-03-06T00:00:56.475797",
-    "first_prize_draws": [],
+    "longitude": 126.85709,
+    "updated_at": "2026-11-28T20:19:39.659188",
+    "first_prize_draws": [
+      1252
+    ],
     "second_prize_draws": [
       1202
     ],
-    "first_prize_count": 0,
+    "first_prize_count": 1,
     "second_prize_count": 1
   },
   "13040069": {
@@ -281414,7 +281504,7 @@
   "14140663": {
     "store_id": "14140663",
     "name": "원탑복권판매점",
-    "address": "경기 남양주시 비룡로 133 72-4 74-11 (2필지) 1층  ",
+    "address": "경기 남양주시 비룡로 133 72-4, 74-11 (2필지) 1층",
     "phone": null,
     "lottery_types": [
       "lotto645",
@@ -281423,13 +281513,14 @@
     ],
     "latitude": 37.66355,
     "longitude": 127.30166,
-    "updated_at": "2026-07-18T14:42:18.709327",
+    "updated_at": "2026-11-28T20:19:39.663760",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1233
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "14142399": {
     "store_id": "14142399",
@@ -282117,7 +282208,7 @@
   "11142217": {
     "store_id": "11142217",
     "name": "행복드림로또",
-    "address": "서울 은평구 진관3로 21 1층 120호  ",
+    "address": "서울 은평구 진관3로 21 1층 120호",
     "phone": null,
     "lottery_types": [
       "lotto645",
@@ -282126,13 +282217,14 @@
     ],
     "latitude": 37.639231,
     "longitude": 126.91935,
-    "updated_at": "2026-08-22T14:08:49.501096",
+    "updated_at": "2026-11-28T20:19:39.648639",
     "first_prize_draws": [],
     "second_prize_draws": [
+      1252,
       1238
     ],
     "first_prize_count": 0,
-    "second_prize_count": 1
+    "second_prize_count": 2
   },
   "11141745": {
     "store_id": "11141745",
@@ -284786,6 +284878,106 @@
     "first_prize_draws": [],
     "second_prize_draws": [
       1251
+    ],
+    "first_prize_count": 0,
+    "second_prize_count": 1
+  },
+  "11141858": {
+    "store_id": "11141858",
+    "name": "황금밭복권판매점",
+    "address": "서울 종로구 종로3길 44 1층",
+    "phone": null,
+    "lottery_types": [
+      "lotto645",
+      "pension720",
+      "speetto"
+    ],
+    "latitude": 37.572338,
+    "longitude": 126.97942,
+    "updated_at": "2026-11-28T20:19:39.647919",
+    "first_prize_draws": [],
+    "second_prize_draws": [
+      1252
+    ],
+    "first_prize_count": 0,
+    "second_prize_count": 1
+  },
+  "12840458": {
+    "store_id": "12840458",
+    "name": "드림복권",
+    "address": "인천 연수구 신송로118번길 6 103호",
+    "phone": null,
+    "lottery_types": [
+      "lotto645",
+      "pension720",
+      "speetto"
+    ],
+    "latitude": 37.395754,
+    "longitude": 126.6531,
+    "updated_at": "2026-11-28T20:19:39.659053",
+    "first_prize_draws": [],
+    "second_prize_draws": [
+      1252
+    ],
+    "first_prize_count": 0,
+    "second_prize_count": 1
+  },
+  "13140117": {
+    "store_id": "13140117",
+    "name": "명촌현대CU로또판매점",
+    "address": "울산 북구 명촌10길 24",
+    "phone": null,
+    "lottery_types": [
+      "lotto645",
+      "pension720",
+      "speetto"
+    ],
+    "latitude": 35.551936,
+    "longitude": 129.35741,
+    "updated_at": "2026-11-28T20:19:39.659775",
+    "first_prize_draws": [
+      1252
+    ],
+    "second_prize_draws": [],
+    "first_prize_count": 1,
+    "second_prize_count": 0
+  },
+  "14140139": {
+    "store_id": "14140139",
+    "name": "달콤 설레임",
+    "address": "경기 남양주시 먹갓로 23 2호",
+    "phone": "031-595-4460",
+    "lottery_types": [
+      "lotto645",
+      "pension720",
+      "speetto"
+    ],
+    "latitude": 37.656272,
+    "longitude": 127.27446,
+    "updated_at": "2026-11-28T20:19:39.663942",
+    "first_prize_draws": [
+      1252
+    ],
+    "second_prize_draws": [],
+    "first_prize_count": 1,
+    "second_prize_count": 0
+  },
+  "14440185": {
+    "store_id": "14440185",
+    "name": "천하제일복권명당",
+    "address": "충남 천안시 동남구 용곡2길 103 1층",
+    "phone": "041-577-1031",
+    "lottery_types": [
+      "lotto645",
+      "pension720",
+      "speetto"
+    ],
+    "latitude": 36.791073,
+    "longitude": 127.14091,
+    "updated_at": "2026-11-28T20:19:39.666051",
+    "first_prize_draws": [],
+    "second_prize_draws": [
+      1252
     ],
     "first_prize_count": 0,
     "second_prize_count": 1

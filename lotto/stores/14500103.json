@@ -1,7 +1,7 @@
 {
   "store_id": "14500103",
   "name": "G(금정)마트휴게실",
-  "address": "전북 군산시  조촌로 66 ",
+  "address": "전북 군산시 조촌로 66",
   "province": "전북",
   "city": "군산시",
   "phone": null,
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.969857,
-  "longitude": 126.738065,
-  "updated_at": "2026-03-05T23:56:39.621016",
+  "latitude": 35.969896,
+  "longitude": 126.73805,
+  "updated_at": "2026-11-28T20:19:39.667228",
   "first_prize_draws": [
     1060,
     968,
     620
   ],
   "second_prize_draws": [
+    1252,
     1127,
     1107,
     1101,
@@ -35,5 +36,5 @@
     522
   ],
   "first_prize_count": 3,
-  "second_prize_count": 14
+  "second_prize_count": 15
 }

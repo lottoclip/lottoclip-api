@@ -1,7 +1,7 @@
 {
   "store_id": "12700079",
   "name": "복권명당(서부점)",
-  "address": "대구 달서구 월배로 452  ",
+  "address": "대구 달서구 월배로 452",
   "province": "대구",
   "city": "달서구",
   "phone": "053-628-6450",
@@ -12,7 +12,7 @@
   ],
   "latitude": 35.833618,
   "longitude": 128.55478,
-  "updated_at": "2026-08-08T14:20:14.241937",
+  "updated_at": "2026-11-28T20:19:39.658833",
   "first_prize_draws": [
     1227,
     1218,
@@ -28,6 +28,7 @@
     319
   ],
   "second_prize_draws": [
+    1252,
     1236,
     1225,
     1192,
@@ -98,5 +99,5 @@
     294
   ],
   "first_prize_count": 12,
-  "second_prize_count": 68
+  "second_prize_count": 69
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "14800096",
   "name": "경남슈퍼",
-  "address": "경남 창원시 마산합포구  용마로 88-1 ",
+  "address": "경남 창원시 마산합포구 용마로 88-1",
   "province": "경남",
   "city": "창원시",
   "phone": "055-247-3188",
@@ -10,16 +10,18 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.22061,
-  "longitude": 128.583177,
-  "updated_at": "2026-03-05T23:52:08.934701",
-  "first_prize_draws": [],
+  "latitude": 35.220694,
+  "longitude": 128.58309,
+  "updated_at": "2026-11-28T20:19:39.669835",
+  "first_prize_draws": [
+    1252
+  ],
   "second_prize_draws": [
     1041,
     741,
     693,
     550
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 4
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "14500011",
   "name": "대박찬스",
-  "address": "전북 군산시 칠성로 164  ",
+  "address": "전북 군산시 칠성로 164",
   "province": "전북",
   "city": "군산시",
   "phone": "063-445-8714",
@@ -12,12 +12,13 @@
   ],
   "latitude": 35.969394,
   "longitude": 126.67932,
-  "updated_at": "2026-06-13T15:23:11.458653",
+  "updated_at": "2026-11-28T20:19:39.667437",
   "first_prize_draws": [
     1069,
     835
   ],
   "second_prize_draws": [
+    1252,
     1228,
     1217,
     1110,
@@ -35,5 +36,5 @@
     292
   ],
   "first_prize_count": 2,
-  "second_prize_count": 15
+  "second_prize_count": 16
 }

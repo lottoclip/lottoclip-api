@@ -1,7 +1,7 @@
 {
   "store_id": "11100644",
   "name": "우성슈퍼",
-  "address": "서울 강동구  구천면로 371 ",
+  "address": "서울 강동구 구천면로 371",
   "province": "서울",
   "city": "강동구",
   "phone": "02-427-6715",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.550729,
-  "longitude": 127.139707,
-  "updated_at": "2026-03-05T23:56:27.819307",
+  "latitude": 37.550795,
+  "longitude": 127.13973,
+  "updated_at": "2026-11-28T20:19:39.655981",
   "first_prize_draws": [
+    1252,
     893
   ],
   "second_prize_draws": [
@@ -22,6 +23,6 @@
     983,
     564
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 4
 }

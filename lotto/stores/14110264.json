@@ -1,7 +1,7 @@
 {
   "store_id": "14110264",
   "name": "메이",
-  "address": "경기 안양시 동안구  경수대로 715 ",
+  "address": "경기 안양시 동안구 경수대로 715",
   "province": "경기",
   "city": "안양시",
   "phone": "031-456-8312",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.385478,
-  "longitude": 126.950744,
-  "updated_at": "2026-03-05T23:53:14.164443",
+  "latitude": 37.385492,
+  "longitude": 126.95078,
+  "updated_at": "2026-11-28T20:19:39.662026",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1252,
     1057,
     931,
     838,
@@ -22,5 +23,5 @@
     347
   ],
   "first_prize_count": 0,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

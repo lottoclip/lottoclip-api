@@ -1,7 +1,7 @@
 {
   "store_id": "14190032",
   "name": "삼성복권방",
-  "address": "경기 동두천시 어수로 100-1  ",
+  "address": "경기 동두천시 어수로 100-1",
   "province": "경기",
   "city": "동두천시",
   "phone": "031-868-1210",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.902187,
-  "longitude": 127.053619,
-  "updated_at": "2026-03-06T00:01:10.984731",
+  "latitude": 37.902219,
+  "longitude": 127.05367,
+  "updated_at": "2026-11-28T20:19:39.663362",
   "first_prize_draws": [
+    1252,
     1207,
     811,
     299,
@@ -36,6 +37,6 @@
     783,
     523
   ],
-  "first_prize_count": 4,
+  "first_prize_count": 5,
   "second_prize_count": 15
 }

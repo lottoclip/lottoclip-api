@@ -1,7 +1,7 @@
 {
   "store_id": "14800011",
   "name": "복권방",
-  "address": "경남 창원시 마산합포구  어시장7길 18 중앙상가 1호",
+  "address": "경남 창원시 마산합포구 동서북7길 55 1층",
   "province": "경남",
   "city": "창원시",
   "phone": "055-224-4234",
@@ -9,12 +9,13 @@
     "lotto645"
   ],
   "latitude": 35.204,
-  "longitude": 128.575839,
-  "updated_at": "2026-03-05T23:54:34.301112",
+  "longitude": 128.57583,
+  "updated_at": "2026-11-28T20:19:39.670018",
   "first_prize_draws": [
     568
   ],
   "second_prize_draws": [
+    1252,
     1084,
     1045,
     953,
@@ -24,5 +25,5 @@
     365
   ],
   "first_prize_count": 1,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }
