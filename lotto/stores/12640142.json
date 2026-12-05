@@ -1,7 +1,7 @@
 {
   "store_id": "12640142",
-  "name": "로또",
-  "address": "부산 부산진구  엄광로 25 새학문서점내",
+  "name": "로또 새학문서점",
+  "address": "부산 부산진구 엄광로 25 새학문서점내",
   "province": "부산",
   "city": "부산진구",
   "phone": "051-892-1918",
@@ -10,17 +10,18 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.148548,
-  "longitude": 129.018869,
-  "updated_at": "2026-03-05T23:53:01.720925",
+  "latitude": 35.148328,
+  "longitude": 129.01885,
+  "updated_at": "2026-12-05T20:41:52.837287",
   "first_prize_draws": [
     962
   ],
   "second_prize_draws": [
+    1253,
     1054,
     1004,
     1000
   ],
   "first_prize_count": 1,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

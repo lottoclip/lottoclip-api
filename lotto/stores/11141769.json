@@ -1,7 +1,7 @@
 {
   "store_id": "11141769",
   "name": "일등명당로또방",
-  "address": "서울 성북구  화랑로 61 1층 2호(하월곡동)",
+  "address": "서울 성북구 화랑로 61 1층 2호(하월곡동)",
   "province": "서울",
   "city": "성북구",
   "phone": null,
@@ -12,12 +12,14 @@
   ],
   "latitude": 37.602643,
   "longitude": 127.03919,
-  "updated_at": "2026-03-05T23:59:45.834557",
-  "first_prize_draws": [],
+  "updated_at": "2026-12-05T20:41:52.830795",
+  "first_prize_draws": [
+    1253
+  ],
   "second_prize_draws": [
     1177,
     1176
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 2
 }

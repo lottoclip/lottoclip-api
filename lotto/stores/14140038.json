@@ -1,7 +1,7 @@
 {
   "store_id": "14140038",
   "name": "서현로또",
-  "address": "경기 성남시 분당구  분당로53번길 21 122호",
+  "address": "경기 성남시 분당구 분당로53번길 21 122호",
   "province": "경기",
   "city": "성남시",
   "phone": "031-706-5915",
@@ -12,11 +12,12 @@
   ],
   "latitude": 37.384684,
   "longitude": 127.122394,
-  "updated_at": "2026-03-06T00:00:59.735088",
+  "updated_at": "2026-12-05T20:41:52.847276",
   "first_prize_draws": [
     1068
   ],
   "second_prize_draws": [
+    1253,
     1203,
     1173,
     1119,
@@ -26,5 +27,5 @@
     770
   ],
   "first_prize_count": 1,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

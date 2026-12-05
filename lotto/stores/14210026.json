@@ -1,18 +1,19 @@
 {
   "store_id": "14210026",
   "name": "아성로또복권",
-  "address": "강원 강릉시  해안로 1757 아성건어물",
+  "address": "강원 강릉시 해안로 1757 1층 아성건어물",
   "province": "강원",
   "city": "강릉시",
   "phone": "033-661-6440",
   "lottery_types": [
     "lotto645"
   ],
-  "latitude": 37.892023,
-  "longitude": 128.82852,
-  "updated_at": "2026-03-05T23:59:43.501443",
+  "latitude": 37.89198,
+  "longitude": 128.82859,
+  "updated_at": "2026-12-05T20:41:52.849484",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1176,
     1151,
     1080,
@@ -20,5 +21,5 @@
     361
   ],
   "first_prize_count": 0,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

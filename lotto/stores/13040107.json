@@ -1,7 +1,7 @@
 {
   "store_id": "13040107",
   "name": "정부청사복권",
-  "address": "대전 서구  대덕대로 325 스타게이트씨네몰1층1호",
+  "address": "대전 서구 대덕대로 325 스타게이트씨네몰1층1호",
   "province": "대전",
   "city": "서구",
   "phone": null,
@@ -11,12 +11,14 @@
     "speetto"
   ],
   "latitude": 36.361916,
-  "longitude": 127.378929,
-  "updated_at": "2026-03-05T23:58:54.023552",
-  "first_prize_draws": [],
+  "longitude": 127.37892,
+  "updated_at": "2026-12-05T20:41:52.841858",
+  "first_prize_draws": [
+    1253
+  ],
   "second_prize_draws": [
     1164
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 1
 }

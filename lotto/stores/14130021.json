@@ -1,7 +1,7 @@
 {
   "store_id": "14130021",
   "name": "장원로또",
-  "address": "경기 수원시 영통구 중부대로246번길 10 1층 3호  ",
+  "address": "경기 수원시 영통구 중부대로246번길 10 1층 3호",
   "province": "경기",
   "city": "수원시",
   "phone": "070-7622-3869",
@@ -12,12 +12,13 @@
   ],
   "latitude": 37.274656,
   "longitude": 127.04236,
-  "updated_at": "2026-07-18T14:42:18.708919",
+  "updated_at": "2026-12-05T20:41:52.846603",
   "first_prize_draws": [
     1013,
     775
   ],
   "second_prize_draws": [
+    1253,
     1233,
     1200,
     1189,
@@ -30,5 +31,5 @@
     954
   ],
   "first_prize_count": 2,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }

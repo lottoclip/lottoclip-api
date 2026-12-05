@@ -1,7 +1,7 @@
 {
   "store_id": "12710017",
   "name": "로또복권",
-  "address": "대구 동구  아양로 294 1층",
+  "address": "대구 동구 아양로 294 1층",
   "province": "대구",
   "city": "동구",
   "phone": "053-981-7645",
@@ -11,14 +11,15 @@
     "speetto"
   ],
   "latitude": 35.890433,
-  "longitude": 128.642969,
-  "updated_at": "2026-03-05T23:58:01.945960",
+  "longitude": 128.64296,
+  "updated_at": "2026-12-05T20:41:52.840142",
   "first_prize_draws": [
     1151,
     572,
     300
   ],
   "second_prize_draws": [
+    1253,
     1142,
     1124,
     1103,
@@ -36,5 +37,5 @@
     554
   ],
   "first_prize_count": 3,
-  "second_prize_count": 15
+  "second_prize_count": 16
 }

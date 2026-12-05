@@ -1,7 +1,7 @@
 {
   "store_id": "14141560",
-  "name": "신둔황금복권",
-  "address": "경기 이천시  경충대로 3180 1층",
+  "name": "369복권",
+  "address": "경기 이천시 증신로 223 1층",
   "province": "경기",
   "city": "이천시",
   "phone": null,
@@ -11,12 +11,13 @@
     "speetto"
   ],
   "latitude": 37.293136,
-  "longitude": 127.445845,
-  "updated_at": "2026-03-05T23:50:45.511484",
+  "longitude": 127.44584,
+  "updated_at": "2026-12-05T20:41:52.843830",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1018
   ],
   "first_prize_count": 0,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

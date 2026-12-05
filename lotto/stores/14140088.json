@@ -1,7 +1,7 @@
 {
   "store_id": "14140088",
   "name": "로또카페",
-  "address": "경기 평택시 관광특구로 13 1층102호  ",
+  "address": "경기 평택시 관광특구로 13 1층102호",
   "province": "경기",
   "city": "평택시",
   "phone": "031-682-8013",
@@ -12,13 +12,14 @@
   ],
   "latitude": 37.067216,
   "longitude": 127.06054,
-  "updated_at": "2026-05-02T14:39:19.134383",
+  "updated_at": "2026-12-05T20:41:52.843122",
   "first_prize_draws": [
     1207,
     1121,
     832
   ],
   "second_prize_draws": [
+    1253,
     1222,
     1080,
     943,
@@ -26,5 +27,5 @@
     764
   ],
   "first_prize_count": 3,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

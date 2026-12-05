@@ -1,7 +1,7 @@
 {
   "store_id": "13240032",
   "name": "복권명당",
-  "address": "세종   보듬4로 9 카림에비뉴 1층 90호",
+  "address": "세종   당산로 338",
   "province": "세종",
   "city": "보듬4로",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.513893,
-  "longitude": 127.259589,
-  "updated_at": "2026-03-05T23:49:55.562249",
+  "latitude": 36.561713,
+  "longitude": 127.28214,
+  "updated_at": "2026-12-05T20:41:52.842737",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1000
   ],
   "first_prize_count": 0,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

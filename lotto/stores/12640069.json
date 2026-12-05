@@ -1,7 +1,7 @@
 {
   "store_id": "12640069",
   "name": "황금돼지로또",
-  "address": "부산 수영구  광남로48번길 12 남천동",
+  "address": "부산 수영구 광남로48번길 12 남천동",
   "province": "부산",
   "city": "수영구",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.146393,
-  "longitude": 129.11248,
-  "updated_at": "2026-03-06T00:00:07.864547",
+  "latitude": 35.146374,
+  "longitude": 129.11244,
+  "updated_at": "2026-12-05T20:41:52.836834",
   "first_prize_draws": [
     937
   ],
   "second_prize_draws": [
+    1253,
     1185,
     1157,
     1139,
@@ -26,5 +27,5 @@
     968
   ],
   "first_prize_count": 1,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "12910018",
   "name": "대박나라",
-  "address": "전남광주 광산구 월곡산정로 7 1층  ",
+  "address": "전남광주 광산구 월곡산정로 7 1층",
   "province": "광주",
   "city": "광산구",
   "phone": "062-952-7142",
@@ -12,8 +12,9 @@
   ],
   "latitude": 35.166792,
   "longitude": 126.80292,
-  "updated_at": "2026-08-22T14:08:49.508864",
+  "updated_at": "2026-12-05T20:41:52.841312",
   "first_prize_draws": [
+    1253,
     638
   ],
   "second_prize_draws": [
@@ -24,6 +25,6 @@
     477,
     470
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 6
 }

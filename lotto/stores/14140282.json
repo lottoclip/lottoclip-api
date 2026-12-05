@@ -1,7 +1,7 @@
 {
   "store_id": "14140282",
   "name": "로또명당양벌점",
-  "address": "경기 광주시 양벌로 76 1층  ",
+  "address": "경기 광주시 양벌로 76 1층",
   "province": "경기",
   "city": "광주시",
   "phone": null,
@@ -12,9 +12,10 @@
   ],
   "latitude": 37.389366,
   "longitude": 127.25471,
-  "updated_at": "2026-06-06T15:02:48.505117",
+  "updated_at": "2026-12-05T20:41:52.848639",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1227,
     1159,
     1135,
@@ -24,5 +25,5 @@
     800
   ],
   "first_prize_count": 0,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

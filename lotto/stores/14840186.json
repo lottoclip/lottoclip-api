@@ -1,7 +1,7 @@
 {
   "store_id": "14840186",
   "name": "금산복권방",
-  "address": "경남 진주시 금산순환로 3 102호  ",
+  "address": "경남 진주시 금산순환로 3 102호",
   "province": "경남",
   "city": "진주시",
   "phone": null,
@@ -12,14 +12,15 @@
   ],
   "latitude": 35.214766,
   "longitude": 128.14618,
-  "updated_at": "2026-05-16T14:44:53.918070",
+  "updated_at": "2026-12-05T20:41:52.854874",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1224,
     1085,
     1040,
     1030
   ],
   "first_prize_count": 0,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

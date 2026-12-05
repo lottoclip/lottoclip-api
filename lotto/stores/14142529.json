@@ -1,7 +1,7 @@
 {
   "store_id": "14142529",
   "name": "골드러시",
-  "address": "경기 성남시 중원구 도촌로7번길 4-2 102호  ",
+  "address": "경기 성남시 중원구 도촌로7번길 4-2 102호",
   "phone": null,
   "lottery_types": [
     "lotto645",
@@ -10,11 +10,13 @@
   ],
   "latitude": 37.414916,
   "longitude": 127.150207,
-  "updated_at": "2026-03-07T13:10:24.786631",
+  "updated_at": "2026-12-05T20:41:52.847008",
   "first_prize_draws": [
     1213
   ],
-  "second_prize_draws": [],
+  "second_prize_draws": [
+    1253
+  ],
   "first_prize_count": 1,
-  "second_prize_count": 0
+  "second_prize_count": 1
 }

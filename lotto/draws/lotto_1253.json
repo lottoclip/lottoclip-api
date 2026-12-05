@@ -1,0 +1,509 @@
+{
+  "draw_no": 1253,
+  "draw_date": "2026-12-05",
+  "numbers": [
+    6,
+    12,
+    16,
+    20,
+    32,
+    41
+  ],
+  "bonus_number": 18,
+  "prize_info": [
+    {
+      "rank": "1등",
+      "total_prize": "26902959760",
+      "winner_count": "16",
+      "prize_per_winner": "1681434985"
+    },
+    {
+      "rank": "2등",
+      "total_prize": "4483826675",
+      "winner_count": "89",
+      "prize_per_winner": "50380075"
+    },
+    {
+      "rank": "3등",
+      "total_prize": "4483826735",
+      "winner_count": "3799",
+      "prize_per_winner": "1180265"
+    },
+    {
+      "rank": "4등",
+      "total_prize": "8372300000",
+      "winner_count": "167446",
+      "prize_per_winner": "50000"
+    },
+    {
+      "rank": "5등",
+      "total_prize": "13322840000",
+      "winner_count": "2664568",
+      "prize_per_winner": "5000"
+    }
+  ],
+  "total_sales_amount": "115131506000",
+  "first_prize_store_info": [
+    {
+      "store_id": "11141769",
+      "type": "수동"
+    },
+    {
+      "store_id": "11100205",
+      "type": "수동"
+    },
+    {
+      "store_id": "11142077",
+      "type": "자동"
+    },
+    {
+      "store_id": "11100773",
+      "type": "자동"
+    },
+    {
+      "store_id": "12690065",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640527",
+      "type": "자동"
+    },
+    {
+      "store_id": "12910018",
+      "type": "자동"
+    },
+    {
+      "store_id": "13040107",
+      "type": "자동"
+    },
+    {
+      "store_id": "13100062",
+      "type": "수동"
+    },
+    {
+      "store_id": "14110431",
+      "type": "수동"
+    },
+    {
+      "store_id": "14100646",
+      "type": "자동"
+    },
+    {
+      "store_id": "14240023",
+      "type": "반자동"
+    },
+    {
+      "store_id": "14490001",
+      "type": "수동"
+    },
+    {
+      "store_id": "14500087",
+      "type": "자동"
+    },
+    {
+      "store_id": "14710010",
+      "type": "수동"
+    },
+    {
+      "store_id": "14890039",
+      "type": "자동"
+    }
+  ],
+  "second_prize_store_info": [
+    {
+      "store_id": "11141878",
+      "type": "자동"
+    },
+    {
+      "store_id": "11100434",
+      "type": "자동"
+    },
+    {
+      "store_id": "11101248",
+      "type": "자동"
+    },
+    {
+      "store_id": "51100000",
+      "type": "수동"
+    },
+    {
+      "store_id": "51100000",
+      "type": "수동"
+    },
+    {
+      "store_id": "51100000",
+      "type": "수동"
+    },
+    {
+      "store_id": "11190081",
+      "type": "반자동"
+    },
+    {
+      "store_id": "11140093",
+      "type": "자동"
+    },
+    {
+      "store_id": "11101010",
+      "type": "자동"
+    },
+    {
+      "store_id": "51100000",
+      "type": "자동"
+    },
+    {
+      "store_id": "11141175",
+      "type": "수동"
+    },
+    {
+      "store_id": "11140204",
+      "type": "자동"
+    },
+    {
+      "store_id": "11100328",
+      "type": "자동"
+    },
+    {
+      "store_id": "11101580",
+      "type": "자동"
+    },
+    {
+      "store_id": "11140021",
+      "type": "수동"
+    },
+    {
+      "store_id": "11190158",
+      "type": "수동"
+    },
+    {
+      "store_id": "11100182",
+      "type": "자동"
+    },
+    {
+      "store_id": "11140021",
+      "type": "수동"
+    },
+    {
+      "store_id": "11141056",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640069",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640308",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640142",
+      "type": "자동"
+    },
+    {
+      "store_id": "12600074",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640823",
+      "type": "자동"
+    },
+    {
+      "store_id": "12600054",
+      "type": "자동"
+    },
+    {
+      "store_id": "12640388",
+      "type": "수동"
+    },
+    {
+      "store_id": "12640041",
+      "type": "자동"
+    },
+    {
+      "store_id": "12610213",
+      "type": "자동"
+    },
+    {
+      "store_id": "12700270",
+      "type": "수동"
+    },
+    {
+      "store_id": "12700270",
+      "type": "수동"
+    },
+    {
+      "store_id": "12740371",
+      "type": "자동"
+    },
+    {
+      "store_id": "12790043",
+      "type": "자동"
+    },
+    {
+      "store_id": "12710017",
+      "type": "수동"
+    },
+    {
+      "store_id": "12810175",
+      "type": "수동"
+    },
+    {
+      "store_id": "12800045",
+      "type": "자동"
+    },
+    {
+      "store_id": "12810172",
+      "type": "자동"
+    },
+    {
+      "store_id": "12900150",
+      "type": "수동"
+    },
+    {
+      "store_id": "13010101",
+      "type": "자동"
+    },
+    {
+      "store_id": "13100057",
+      "type": "수동"
+    },
+    {
+      "store_id": "13110010",
+      "type": "자동"
+    },
+    {
+      "store_id": "13240032",
+      "type": "자동"
+    },
+    {
+      "store_id": "14190240",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140088",
+      "type": "수동"
+    },
+    {
+      "store_id": "14142308",
+      "type": "수동"
+    },
+    {
+      "store_id": "14142308",
+      "type": "수동"
+    },
+    {
+      "store_id": "14141580",
+      "type": "자동"
+    },
+    {
+      "store_id": "14141560",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140924",
+      "type": "자동"
+    },
+    {
+      "store_id": "14120076",
+      "type": "자동"
+    },
+    {
+      "store_id": "14120076",
+      "type": "자동"
+    },
+    {
+      "store_id": "14100591",
+      "type": "자동"
+    },
+    {
+      "store_id": "14141407",
+      "type": "자동"
+    },
+    {
+      "store_id": "14142968",
+      "type": "자동"
+    },
+    {
+      "store_id": "14110431",
+      "type": "자동"
+    },
+    {
+      "store_id": "14142149",
+      "type": "자동"
+    },
+    {
+      "store_id": "14130021",
+      "type": "자동"
+    },
+    {
+      "store_id": "14142562",
+      "type": "자동"
+    },
+    {
+      "store_id": "14142529",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140038",
+      "type": "자동"
+    },
+    {
+      "store_id": "14100524",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140658",
+      "type": "자동"
+    },
+    {
+      "store_id": "14110186",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140229",
+      "type": "자동"
+    },
+    {
+      "store_id": "14130212",
+      "type": "자동"
+    },
+    {
+      "store_id": "14140282",
+      "type": "자동"
+    },
+    {
+      "store_id": "14240108",
+      "type": "자동"
+    },
+    {
+      "store_id": "14240185",
+      "type": "자동"
+    },
+    {
+      "store_id": "14210026",
+      "type": "반자동"
+    },
+    {
+      "store_id": "14290014",
+      "type": "자동"
+    },
+    {
+      "store_id": "14390030",
+      "type": "자동"
+    },
+    {
+      "store_id": "14440247",
+      "type": "자동"
+    },
+    {
+      "store_id": "14410005",
+      "type": "자동"
+    },
+    {
+      "store_id": "14490035",
+      "type": "자동"
+    },
+    {
+      "store_id": "14490002",
+      "type": "자동"
+    },
+    {
+      "store_id": "14540156",
+      "type": "자동"
+    },
+    {
+      "store_id": "14500151",
+      "type": "자동"
+    },
+    {
+      "store_id": "14610073",
+      "type": "자동"
+    },
+    {
+      "store_id": "14640182",
+      "type": "수동"
+    },
+    {
+      "store_id": "14600076",
+      "type": "수동"
+    },
+    {
+      "store_id": "14640031",
+      "type": "반자동"
+    },
+    {
+      "store_id": "14740132",
+      "type": "자동"
+    },
+    {
+      "store_id": "14740237",
+      "type": "자동"
+    },
+    {
+      "store_id": "14890056",
+      "type": "자동"
+    },
+    {
+      "store_id": "14800096",
+      "type": "반자동"
+    },
+    {
+      "store_id": "14840099",
+      "type": "자동"
+    },
+    {
+      "store_id": "14800166",
+      "type": "자동"
+    },
+    {
+      "store_id": "14840186",
+      "type": "자동"
+    },
+    {
+      "store_id": "14820016",
+      "type": "수동"
+    },
+    {
+      "store_id": "14840441",
+      "type": "수동"
+    }
+  ],
+  "analysis_stats": {
+    "number_properties": {
+      "sum_total": 127,
+      "odd_even_pattern": "1:5",
+      "high_low_pattern": "4:2",
+      "ac_value": 9,
+      "prime_count": 1
+    },
+    "range_and_sequence": {
+      "section_counts": {
+        "unit": 1,
+        "ten": 3,
+        "twenty": 0,
+        "thirty": 1,
+        "forty": 1
+      },
+      "consecutive_sets": 0,
+      "missing_sections": [
+        "20"
+      ]
+    },
+    "last_digit_stats": {
+      "last_digit_sum": 17,
+      "duplicate_last_digits": [
+        2,
+        6
+      ]
+    },
+    "winner_insight": {
+      "total_payout_rate": 50.0,
+      "winner_method_rate": {
+        "auto": 56.2,
+        "manual": 37.5,
+        "semi": 6.2
+      },
+      "tax_adjusted_prize": 1159561775
+    }
+  },
+  "updated_at": "2026-12-05T20:41:53.283638"
+}

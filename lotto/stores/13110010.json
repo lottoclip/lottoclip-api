@@ -1,7 +1,7 @@
 {
   "store_id": "13110010",
   "name": "대박복권방",
-  "address": "울산 동구 진성8길 133  ",
+  "address": "울산 동구 진성8길 133",
   "province": "울산",
   "city": "동구",
   "phone": "052-236-3377",
@@ -12,11 +12,12 @@
   ],
   "latitude": 35.511402,
   "longitude": 129.42973,
-  "updated_at": "2026-07-11T14:42:32.903579",
+  "updated_at": "2026-12-05T20:41:52.842299",
   "first_prize_draws": [
     272
   ],
   "second_prize_draws": [
+    1253,
     1232,
     1079,
     1044,
@@ -34,5 +35,5 @@
     274
   ],
   "first_prize_count": 1,
-  "second_prize_count": 15
+  "second_prize_count": 16
 }

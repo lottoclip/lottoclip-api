@@ -1,7 +1,7 @@
 {
   "store_id": "11100205",
   "name": "한삼인 홍제역점",
-  "address": "서울 서대문구 통일로 457  ",
+  "address": "서울 서대문구 통일로 457",
   "province": "서울",
   "city": "서대문구",
   "phone": "02-3217-6698",
@@ -12,8 +12,9 @@
   ],
   "latitude": 37.589208,
   "longitude": 126.94324,
-  "updated_at": "2026-06-20T15:26:26.073625",
+  "updated_at": "2026-12-05T20:41:52.833707",
   "first_prize_draws": [
+    1253,
     407
   ],
   "second_prize_draws": [
@@ -30,6 +31,6 @@
     503,
     420
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 12
 }

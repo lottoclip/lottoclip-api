@@ -1,7 +1,7 @@
 {
   "store_id": "11100182",
   "name": "복권마을",
-  "address": "서울 강서구 화곡로 321 101호  ",
+  "address": "서울 강서구 화곡로 321 101호",
   "province": "서울",
   "city": "강서구",
   "phone": "02-2604-6555",
@@ -12,11 +12,12 @@
   ],
   "latitude": 37.552928,
   "longitude": 126.85025,
-  "updated_at": "2026-07-11T14:42:32.897666",
+  "updated_at": "2026-12-05T20:41:52.835800",
   "first_prize_draws": [
     1104
   ],
   "second_prize_draws": [
+    1253,
     1232,
     1150,
     1112,
@@ -32,5 +33,5 @@
     352
   ],
   "first_prize_count": 1,
-  "second_prize_count": 13
+  "second_prize_count": 14
 }

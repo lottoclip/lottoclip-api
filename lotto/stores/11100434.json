@@ -1,7 +1,7 @@
 {
   "store_id": "11100434",
   "name": "월드24시",
-  "address": "서울 은평구 통일로 855-15 1층  ",
+  "address": "서울 은평구 통일로 855-15 1층",
   "province": "서울",
   "city": "은평구",
   "phone": "02-385-5664",
@@ -12,7 +12,7 @@
   ],
   "latitude": 37.619245,
   "longitude": 126.91978,
-  "updated_at": "2026-05-16T14:44:53.900125",
+  "updated_at": "2026-12-05T20:41:52.830145",
   "first_prize_draws": [
     1222,
     1213,
@@ -27,6 +27,7 @@
     313
   ],
   "second_prize_draws": [
+    1253,
     1224,
     1223,
     1218,
@@ -90,5 +91,5 @@
     283
   ],
   "first_prize_count": 11,
-  "second_prize_count": 61
+  "second_prize_count": 62
 }

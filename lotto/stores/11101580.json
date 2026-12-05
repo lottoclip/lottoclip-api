@@ -1,7 +1,7 @@
 {
   "store_id": "11101580",
   "name": "헬스프라자",
-  "address": "서울 관악구  관악로 184 1층",
+  "address": "서울 관악구 관악로 184 1층",
   "province": "서울",
   "city": "관악구",
   "phone": "02-888-2799",
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.48153,
-  "longitude": 126.95316,
-  "updated_at": "2026-03-06T00:00:02.094817",
+  "latitude": 37.481523,
+  "longitude": 126.95323,
+  "updated_at": "2026-12-05T20:41:52.835111",
   "first_prize_draws": [
     1116,
     1033,
     754
   ],
   "second_prize_draws": [
+    1253,
     1183,
     1123,
     1118,
@@ -33,5 +34,5 @@
     512
   ],
   "first_prize_count": 3,
-  "second_prize_count": 12
+  "second_prize_count": 13
 }

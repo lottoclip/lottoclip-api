@@ -1,7 +1,7 @@
 {
   "store_id": "14840441",
   "name": "행복로또방",
-  "address": "경남 밀양시  백민로 94 ",
+  "address": "경남 밀양시 백민로 94",
   "province": "경남",
   "city": "밀양시",
   "phone": null,
@@ -12,14 +12,15 @@
   ],
   "latitude": 35.501003,
   "longitude": 128.746139,
-  "updated_at": "2026-03-05T23:59:54.426969",
+  "updated_at": "2026-12-05T20:41:52.855290",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1253,
     1180,
     1074,
     1047,
     1034
   ],
   "first_prize_count": 0,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

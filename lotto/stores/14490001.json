@@ -1,7 +1,7 @@
 {
   "store_id": "14490001",
   "name": "시민슈퍼",
-  "address": "충남 서산시  문화로 51 ",
+  "address": "충남 서산시 문화로 51 102호",
   "province": "충남",
   "city": "서산시",
   "phone": "041-681-5979",
@@ -12,8 +12,9 @@
   ],
   "latitude": 36.78567,
   "longitude": 126.44793,
-  "updated_at": "2026-03-06T00:00:40.659877",
+  "updated_at": "2026-12-05T20:41:52.851321",
   "first_prize_draws": [
+    1253,
     1069
   ],
   "second_prize_draws": [
@@ -26,6 +27,6 @@
     491,
     378
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 8
 }

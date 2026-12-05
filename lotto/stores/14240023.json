@@ -1,7 +1,7 @@
 {
   "store_id": "14240023",
   "name": "유천복권방",
-  "address": "강원 강릉시  선수촌로 79-29 104호",
+  "address": "강원 강릉시 선수촌로 79-29 104호",
   "province": "강원",
   "city": "강릉시",
   "phone": "033-655-1211",
@@ -10,10 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.757777,
-  "longitude": 128.866921,
-  "updated_at": "2026-03-05T23:56:36.684583",
-  "first_prize_draws": [],
+  "latitude": 37.757751,
+  "longitude": 128.86695,
+  "updated_at": "2026-12-05T20:41:52.849969",
+  "first_prize_draws": [
+    1253
+  ],
   "second_prize_draws": [
     1126,
     1094,
@@ -21,6 +23,6 @@
     1013,
     979
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 5
 }

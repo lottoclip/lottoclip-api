@@ -1,7 +1,7 @@
 {
   "store_id": "13010101",
   "name": "로또복권벽산블루밍",
-  "address": "대전 서구  갈마로 262 ",
+  "address": "대전 서구 갈마로 262",
   "province": "대전",
   "city": "서구",
   "phone": "042-535-9100",
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.33321,
-  "longitude": 127.381011,
-  "updated_at": "2026-03-06T00:00:25.350579",
+  "latitude": 36.332843,
+  "longitude": 127.38235,
+  "updated_at": "2026-12-05T20:41:52.841546",
   "first_prize_draws": [
     963,
     800,
     309
   ],
   "second_prize_draws": [
+    1253,
     1191,
     1131,
     1128,
@@ -37,5 +38,5 @@
     365
   ],
   "first_prize_count": 3,
-  "second_prize_count": 16
+  "second_prize_count": 17
 }

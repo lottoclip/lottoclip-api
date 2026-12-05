@@ -1,7 +1,7 @@
 {
   "store_id": "11190081",
   "name": "스포츠베팅샵",
-  "address": "서울 서초구 동산로 48 104호  ",
+  "address": "서울 서초구 동산로 48 104호",
   "province": "서울",
   "city": "서초구",
   "phone": "02-3462-9011",
@@ -10,9 +10,9 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.471324,
-  "longitude": 127.044343,
-  "updated_at": "2026-04-04T14:23:14.284652",
+  "latitude": 37.471355,
+  "longitude": 127.04435,
+  "updated_at": "2026-12-05T20:41:52.832601",
   "first_prize_draws": [
     894,
     660,
@@ -20,6 +20,7 @@
     494
   ],
   "second_prize_draws": [
+    1253,
     1218,
     1041,
     998,
@@ -29,5 +30,5 @@
     336
   ],
   "first_prize_count": 4,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

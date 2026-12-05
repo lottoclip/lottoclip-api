@@ -1,7 +1,7 @@
 {
   "store_id": "12810175",
   "name": "로또복권",
-  "address": "인천 서구  염곡로 343-4 ",
+  "address": "인천 서해구 염곡로 343-4",
   "province": "인천",
   "city": "서구",
   "phone": "032-571-3209",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.515398,
-  "longitude": 126.668474,
-  "updated_at": "2026-03-05T23:56:19.042312",
+  "latitude": 37.515413,
+  "longitude": 126.6685,
+  "updated_at": "2026-12-05T20:41:52.840369",
   "first_prize_draws": [
     931
   ],
   "second_prize_draws": [
+    1253,
     1120,
     1017,
     970,
@@ -32,5 +33,5 @@
     338
   ],
   "first_prize_count": 1,
-  "second_prize_count": 13
+  "second_prize_count": 14
 }

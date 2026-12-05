@@ -1,7 +1,7 @@
 {
   "store_id": "12690065",
   "name": "원바이원",
-  "address": "부산 중구 흑교로 18  ",
+  "address": "부산 중구 흑교로 18",
   "province": "부산",
   "city": "중구",
   "phone": "051-231-5558",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.101131,
-  "longitude": 129.025326,
-  "updated_at": "2026-03-06T00:01:18.973469",
+  "latitude": 35.101133,
+  "longitude": 129.02531,
+  "updated_at": "2026-12-05T20:41:52.836626",
   "first_prize_draws": [
+    1253,
     779
   ],
   "second_prize_draws": [
@@ -29,6 +30,6 @@
     331,
     288
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 11
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "12800045",
   "name": "복슈퍼",
-  "address": "인천 계양구 계산로108번길 4  ",
+  "address": "인천 계양구 계산로108번길 4",
   "province": "인천",
   "city": "계양구",
   "phone": "032-551-6829",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.537194,
-  "longitude": 126.724081,
-  "updated_at": "2026-03-21T14:15:33.592222",
+  "latitude": 37.537213,
+  "longitude": 126.72409,
+  "updated_at": "2026-12-05T20:41:52.840623",
   "first_prize_draws": [
     1063,
     909
   ],
   "second_prize_draws": [
+    1253,
     1216,
     1189,
     1105,
@@ -30,5 +31,5 @@
     435
   ],
   "first_prize_count": 2,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }
