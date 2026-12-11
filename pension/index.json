@@ -1,6 +1,11 @@
 {
   "draws": [
     {
+      "draw_no": 345,
+      "draw_date": "2026-12-10",
+      "file": "draws/pension_345.json"
+    },
+    {
       "draw_no": 344,
       "draw_date": "2026-12-03",
       "file": "draws/pension_344.json"
@@ -1721,5 +1726,5 @@
       "file": "draws/pension_1.json"
     }
   ],
-  "last_updated": "2026-12-04T13:43:57.703105"
+  "last_updated": "2026-12-11T06:44:09.228638"
 }
