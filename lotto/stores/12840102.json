@@ -1,7 +1,7 @@
 {
   "store_id": "12840102",
   "name": "일등다방 복권판매점",
-  "address": "인천 계양구 오조산로45번길 16 107호  ",
+  "address": "인천 계양구 오조산로45번길 16 107호",
   "province": "인천",
   "city": "계양구",
   "phone": null,
@@ -12,15 +12,16 @@
   ],
   "latitude": 37.535215,
   "longitude": 126.73679,
-  "updated_at": "2026-05-16T14:44:53.906711",
+  "updated_at": "2026-12-13T04:40:22.035435",
   "first_prize_draws": [
     996
   ],
   "second_prize_draws": [
+    1254,
     1224,
     1161,
     1019
   ],
   "first_prize_count": 1,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

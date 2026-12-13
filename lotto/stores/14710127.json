@@ -1,7 +1,7 @@
 {
   "store_id": "14710127",
   "name": "광포로또복권",
-  "address": "경북 울진군 죽변북로 154  ",
+  "address": "경북 울진군 죽변북로 154 1층",
   "province": "경북",
   "city": "울진군",
   "phone": "054-782-4829",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.067681,
-  "longitude": 129.410309,
-  "updated_at": "2026-03-06T00:01:05.630897",
+  "latitude": 37.067666,
+  "longitude": 129.41033,
+  "updated_at": "2026-12-13T04:40:22.044749",
   "first_prize_draws": [
     1020,
     723
   ],
   "second_prize_draws": [
+    1254,
     1205,
     1100,
     977,
@@ -29,5 +30,5 @@
     318
   ],
   "first_prize_count": 2,
-  "second_prize_count": 9
+  "second_prize_count": 10
 }

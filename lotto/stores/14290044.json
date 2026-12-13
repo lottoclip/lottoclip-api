@@ -1,7 +1,7 @@
 {
   "store_id": "14290044",
   "name": "신운복권",
-  "address": "강원 정선군  정선로 1333-1 복권방",
+  "address": "강원 정선군 정선로 1333-1 복권방",
   "province": "강원",
   "city": "정선군",
   "phone": "033-562-5085",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.379654,
-  "longitude": 128.662132,
-  "updated_at": "2026-03-05T23:55:14.487578",
+  "latitude": 37.379643,
+  "longitude": 128.6622,
+  "updated_at": "2026-12-13T04:40:22.041879",
   "first_prize_draws": [
     730,
     642
   ],
   "second_prize_draws": [
+    1254,
     1098,
     1072,
     1048,
@@ -26,5 +27,5 @@
     348
   ],
   "first_prize_count": 2,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

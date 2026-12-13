@@ -1,7 +1,7 @@
 {
   "store_id": "14630011",
   "name": "좋은사람들로또",
-  "address": "전남 보성군  현충로 85 ",
+  "address": "전남광주 보성군 현충로 85",
   "province": "전남",
   "city": "보성군",
   "phone": "061-852-0745",
@@ -10,14 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 34.767428,
-  "longitude": 127.081056,
-  "updated_at": "2026-03-05T23:58:43.126777",
+  "latitude": 34.767391,
+  "longitude": 127.08104,
+  "updated_at": "2026-12-13T04:40:22.044486",
   "first_prize_draws": [
     1160,
     1011
   ],
-  "second_prize_draws": [],
+  "second_prize_draws": [
+    1254
+  ],
   "first_prize_count": 2,
-  "second_prize_count": 0
+  "second_prize_count": 1
 }

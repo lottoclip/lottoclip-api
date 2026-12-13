@@ -1,7 +1,7 @@
 {
   "store_id": "14141325",
   "name": "미라클",
-  "address": "경기 수원시 영통구  중부대로448번길 23 101호",
+  "address": "경기 수원시 영통구 중부대로448번길 23 101호",
   "province": "경기",
   "city": "수원시",
   "phone": null,
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.26823,
-  "longitude": 127.0631,
-  "updated_at": "2026-03-06T00:00:28.650478",
+  "latitude": 37.268268,
+  "longitude": 127.06311,
+  "updated_at": "2026-12-13T04:40:22.038576",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1192,
     1139
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

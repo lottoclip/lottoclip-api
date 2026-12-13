@@ -1,23 +1,24 @@
 {
   "store_id": "14130133",
   "name": "부곡복권방",
-  "address": "경기 군포시  군포첨단산업2로8번길 9-17 102호",
+  "address": "경기 군포시 군포첨단산업2로8번길 9-17 102호",
   "province": "경기",
   "city": "군포시",
   "phone": null,
   "lottery_types": [
     "lotto645"
   ],
-  "latitude": 37.325861,
-  "longitude": 126.941318,
-  "updated_at": "2026-03-06T00:00:25.694323",
+  "latitude": 37.325884,
+  "longitude": 126.94133,
+  "updated_at": "2026-12-13T04:40:22.039245",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1191,
     1011,
     953,
     717
   ],
   "first_prize_count": 0,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "11110281",
   "name": "로또복권",
-  "address": "서울 도봉구  도봉로113길 15 ",
+  "address": "서울 도봉구 도봉로113길 15",
   "province": "서울",
   "city": "도봉구",
   "phone": "02-995-1500",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.648022,
-  "longitude": 127.033136,
-  "updated_at": "2026-03-05T23:56:18.940388",
+  "latitude": 37.648042,
+  "longitude": 127.03317,
+  "updated_at": "2026-12-13T04:40:22.034223",
   "first_prize_draws": [
+    1254,
     417
   ],
   "second_prize_draws": [
@@ -26,6 +27,6 @@
     484,
     428
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 8
 }

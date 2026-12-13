@@ -1,7 +1,7 @@
 {
   "store_id": "11190239",
   "name": "갤러리마트",
-  "address": "서울 중랑구  사가정로 387 ",
+  "address": "서울 중랑구 사가정로 387",
   "province": "서울",
   "city": "중랑구",
   "phone": "02-492-8251",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.580943,
-  "longitude": 127.087712,
-  "updated_at": "2026-03-05T23:57:07.466120",
+  "latitude": 37.580926,
+  "longitude": 127.08773,
+  "updated_at": "2026-12-13T04:40:22.029401",
   "first_prize_draws": [
     350
   ],
   "second_prize_draws": [
+    1254,
     1137,
     1129,
     1106,
@@ -39,5 +40,5 @@
     272
   ],
   "first_prize_count": 1,
-  "second_prize_count": 20
+  "second_prize_count": 21
 }

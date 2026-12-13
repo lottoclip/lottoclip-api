@@ -1,7 +1,7 @@
 {
   "store_id": "14141860",
   "name": "로또 복권방",
-  "address": "경기 양주시  칠봉산로 195-7 102호(봉양동)",
+  "address": "경기 양주시 칠봉산로 195-7 102호(봉양동)",
   "province": "경기",
   "city": "양주시",
   "phone": null,
@@ -10,14 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.851796,
-  "longitude": 127.077509,
-  "updated_at": "2026-03-06T00:00:43.301356",
+  "latitude": 37.851795,
+  "longitude": 127.0775,
+  "updated_at": "2026-12-13T04:40:22.038213",
   "first_prize_draws": [
     1197,
     1115
   ],
-  "second_prize_draws": [],
+  "second_prize_draws": [
+    1254
+  ],
   "first_prize_count": 2,
-  "second_prize_count": 0
+  "second_prize_count": 1
 }

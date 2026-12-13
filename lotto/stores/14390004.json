@@ -1,7 +1,7 @@
 {
   "store_id": "14390004",
   "name": "복권나라",
-  "address": "충북 청주시 상당구  상당로 9 ",
+  "address": "충북 청주시 상당구 상당로 9",
   "province": "충북",
   "city": "청주시",
   "phone": "043-250-5288",
@@ -12,12 +12,13 @@
   ],
   "latitude": 36.629225,
   "longitude": 127.491034,
-  "updated_at": "2026-03-05T23:56:51.327550",
+  "updated_at": "2026-12-13T04:40:22.042132",
   "first_prize_draws": [
     1131,
     654
   ],
   "second_prize_draws": [
+    1254,
     1055,
     1005,
     980,
@@ -30,5 +31,5 @@
     360
   ],
   "first_prize_count": 2,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }

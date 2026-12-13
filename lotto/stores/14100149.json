@@ -1,7 +1,7 @@
 {
   "store_id": "14100149",
   "name": "노다지복권방",
-  "address": "경기 용인시 처인구  금령로 130 ",
+  "address": "경기 용인시 처인구 금령로 130",
   "province": "경기",
   "city": "용인시",
   "phone": "031-336-5781",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.235088,
-  "longitude": 127.210504,
-  "updated_at": "2026-03-06T00:00:05.228383",
+  "latitude": 37.235192,
+  "longitude": 127.21056,
+  "updated_at": "2026-12-13T04:40:22.038020",
   "first_prize_draws": [
+    1254,
     1152,
     1121,
     1019,
@@ -73,6 +74,6 @@
     317,
     287
   ],
-  "first_prize_count": 11,
+  "first_prize_count": 12,
   "second_prize_count": 45
 }

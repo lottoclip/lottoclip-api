@@ -1,7 +1,7 @@
 {
   "store_id": "14140174",
   "name": "양지IC로또",
-  "address": "경기 용인시 처인구  죽양대로 2301 1층",
+  "address": "경기 용인시 처인구 죽양대로 2301 1층",
   "province": "경기",
   "city": "용인시",
   "phone": "031-338-7486",
@@ -12,9 +12,10 @@
   ],
   "latitude": 37.233822,
   "longitude": 127.297298,
-  "updated_at": "2026-03-05T23:59:17.083214",
+  "updated_at": "2026-12-13T04:40:22.038133",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1172,
     1133,
     1125,
@@ -24,5 +25,5 @@
     931
   ],
   "first_prize_count": 0,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

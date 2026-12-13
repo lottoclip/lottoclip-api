@@ -1,7 +1,7 @@
 {
   "store_id": "14440069",
   "name": "청룡로또판매점",
-  "address": "충남 당진시 청룡길 159 용기빌딩  ",
+  "address": "충남 당진시 청룡길 159 용기빌딩",
   "province": "충남",
   "city": "당진시",
   "phone": null,
@@ -12,15 +12,16 @@
   ],
   "latitude": 36.888592,
   "longitude": 126.63265,
-  "updated_at": "2026-08-22T14:08:49.518487",
+  "updated_at": "2026-12-13T04:40:22.042873",
   "first_prize_draws": [
     1073
   ],
   "second_prize_draws": [
+    1254,
     1238,
     1134,
     1080
   ],
   "first_prize_count": 1,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

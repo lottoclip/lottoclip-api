@@ -1,7 +1,7 @@
 {
   "store_id": "11101559",
   "name": "현대서점",
-  "address": "서울 동작구 등용로 127 103동 2호  ",
+  "address": "서울 동작구 등용로 127 103동 2호",
   "province": "서울",
   "city": "동작구",
   "phone": "02-814-9389",
@@ -12,8 +12,9 @@
   ],
   "latitude": 37.513,
   "longitude": 126.931,
-  "updated_at": "2026-08-01T14:49:57.865224",
+  "updated_at": "2026-12-13T04:40:22.034143",
   "first_prize_draws": [
+    1254,
     554,
     385
   ],
@@ -23,6 +24,6 @@
     684,
     640
   ],
-  "first_prize_count": 2,
+  "first_prize_count": 3,
   "second_prize_count": 4
 }

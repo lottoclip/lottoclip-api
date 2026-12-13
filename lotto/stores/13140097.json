@@ -1,7 +1,7 @@
 {
   "store_id": "13140097",
   "name": "씨유 울산달동점",
-  "address": "울산 남구  왕생로 65 CU울산달동점",
+  "address": "울산 남구 왕생로 65",
   "province": "울산",
   "city": "남구",
   "phone": "052-256-8874",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.53927,
-  "longitude": 129.3309,
-  "updated_at": "2026-03-05T23:59:56.966793",
+  "latitude": 35.539133,
+  "longitude": 129.33095,
+  "updated_at": "2026-12-13T04:40:22.037518",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1181,
     1166,
     1116,
@@ -22,5 +23,5 @@
     1033
   ],
   "first_prize_count": 0,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

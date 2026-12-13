@@ -1,7 +1,7 @@
 {
   "store_id": "13240045",
   "name": "로또명가",
-  "address": "세종   새내로 84 ",
+  "address": "세종   새내로 84",
   "province": "세종",
   "city": "새내로",
   "phone": "044-862-0645",
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.599396,
-  "longitude": 127.298601,
-  "updated_at": "2026-03-05T23:58:45.655135",
+  "latitude": 36.599392,
+  "longitude": 127.29859,
+  "updated_at": "2026-12-13T04:40:22.037605",
   "first_prize_draws": [
     1074
   ],
   "second_prize_draws": [
+    1254,
     1161
   ],
   "first_prize_count": 1,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

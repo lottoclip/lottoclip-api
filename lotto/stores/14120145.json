@@ -1,7 +1,7 @@
 {
   "store_id": "14120145",
   "name": "서해로또방",
-  "address": "경기 화성시 만세구 화성로 1471  ",
+  "address": "경기 화성시 만세구 화성로 1471",
   "province": "경기",
   "city": "화성시",
   "phone": "070-4274-8801",
@@ -12,7 +12,7 @@
   ],
   "latitude": 37.223207,
   "longitude": 126.84233,
-  "updated_at": "2026-08-22T14:08:49.510038",
+  "updated_at": "2026-12-13T04:40:22.037852",
   "first_prize_draws": [
     1023,
     1019,
@@ -21,6 +21,7 @@
     727
   ],
   "second_prize_draws": [
+    1254,
     1238,
     1221,
     1201,
@@ -32,5 +33,5 @@
     942
   ],
   "first_prize_count": 5,
-  "second_prize_count": 9
+  "second_prize_count": 10
 }

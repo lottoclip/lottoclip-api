@@ -1,7 +1,7 @@
 {
   "store_id": "14100719",
   "name": "ANY로또",
-  "address": "경기 수원시 장안구 정조로 966  ",
+  "address": "경기 수원시 장안구 정조로 966",
   "province": "경기",
   "city": "수원시",
   "phone": "031-257-6247",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.293498,
-  "longitude": 127.010995,
-  "updated_at": "2026-03-06T00:01:22.913755",
+  "latitude": 37.293516,
+  "longitude": 127.01102,
+  "updated_at": "2026-12-13T04:40:22.038449",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1211,
     1142,
     1032,
@@ -25,5 +26,5 @@
     446
   ],
   "first_prize_count": 0,
-  "second_prize_count": 8
+  "second_prize_count": 9
 }

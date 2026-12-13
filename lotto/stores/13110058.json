@@ -1,7 +1,7 @@
 {
   "store_id": "13110058",
   "name": "세븐일레븐 울산동진점",
-  "address": "울산 동구 동진로 4 1층 편의점  ",
+  "address": "울산 동구 동진로 4",
   "province": "울산",
   "city": "동구",
   "phone": null,
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.486737,
-  "longitude": 129.42564,
-  "updated_at": "2026-03-14T14:17:15.823839",
+  "latitude": 35.486687,
+  "longitude": 129.42559,
+  "updated_at": "2026-12-13T04:40:22.037447",
   "first_prize_draws": [
     1215,
     1084,
     375
   ],
   "second_prize_draws": [
+    1254,
     1179,
     1174,
     1142,
@@ -36,5 +37,5 @@
     450
   ],
   "first_prize_count": 3,
-  "second_prize_count": 15
+  "second_prize_count": 16
 }

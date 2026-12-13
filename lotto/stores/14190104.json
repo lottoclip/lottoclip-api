@@ -1,7 +1,7 @@
 {
   "store_id": "14190104",
   "name": "용꿈돼지꿈복권방",
-  "address": "경기 시흥시  하중로 235 법조타운103호",
+  "address": "경기 시흥시 하중로 235 법조타운103호",
   "province": "경기",
   "city": "시흥시",
   "phone": null,
@@ -10,9 +10,9 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.390877,
-  "longitude": 126.806524,
-  "updated_at": "2026-03-06T00:00:22.451516",
+  "latitude": 37.39083,
+  "longitude": 126.80657,
+  "updated_at": "2026-12-13T04:40:22.038377",
   "first_prize_draws": [
     1097,
     1036,
@@ -21,6 +21,7 @@
     829
   ],
   "second_prize_draws": [
+    1254,
     1190,
     1137,
     1125,
@@ -34,5 +35,5 @@
     298
   ],
   "first_prize_count": 5,
-  "second_prize_count": 11
+  "second_prize_count": 12
 }

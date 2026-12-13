@@ -1,7 +1,7 @@
 {
   "store_id": "14840350",
   "name": "터미널복권판매점",
-  "address": "경남 창원시 마산회원구 3·15대로 756 1층 102호(마산시외버스터미널)  ",
+  "address": "경남 창원시 마산회원구 3·15대로 756 1층 102호(마산시외버스터미널)",
   "province": "경남",
   "city": "창원시",
   "phone": null,
@@ -12,16 +12,17 @@
   ],
   "latitude": 35.239157,
   "longitude": 128.58353,
-  "updated_at": "2026-04-25T14:34:00.464175",
+  "updated_at": "2026-12-13T04:40:22.044989",
   "first_prize_draws": [
     1214,
     1201
   ],
   "second_prize_draws": [
+    1254,
     1221,
     1055,
     1016
   ],
   "first_prize_count": 2,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

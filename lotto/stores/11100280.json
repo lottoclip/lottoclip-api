@@ -1,7 +1,7 @@
 {
   "store_id": "11100280",
   "name": "강남상회",
-  "address": "서울 강남구  봉은사로 179 지층 1호 CU 편의점",
+  "address": "서울 강남구 봉은사로 179 지층 1호 CU 편의점",
   "province": "서울",
   "city": "강남구",
   "phone": "02-3448-3500",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.507473,
-  "longitude": 127.033401,
-  "updated_at": "2026-03-05T23:55:53.604019",
+  "latitude": 37.50746,
+  "longitude": 127.0334,
+  "updated_at": "2026-12-13T04:40:22.034718",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1254,
     1112,
     450
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

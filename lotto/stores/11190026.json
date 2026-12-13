@@ -1,7 +1,7 @@
 {
   "store_id": "11190026",
   "name": "NICE",
-  "address": "서울 강동구 성내로6길 40 1층  ",
+  "address": "서울 강동구 성내로6길 40 1층",
   "province": "서울",
   "city": "강동구",
   "phone": "02-483-7254",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.528204,
-  "longitude": 127.121981,
-  "updated_at": "2026-03-06T00:01:16.011324",
+  "latitude": 37.528218,
+  "longitude": 127.12199,
+  "updated_at": "2026-12-13T04:40:22.034595",
   "first_prize_draws": [
+    1254,
     1056
   ],
   "second_prize_draws": [
@@ -22,6 +23,6 @@
     1039,
     713
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 4
 }

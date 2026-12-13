@@ -1,7 +1,7 @@
 {
   "store_id": "14140510",
   "name": "신나는복권방",
-  "address": "경기 파주시  문향로 51-1 ",
+  "address": "경기 파주시 문향로 51-1",
   "province": "경기",
   "city": "파주시",
   "phone": null,
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.856717,
-  "longitude": 126.785057,
-  "updated_at": "2026-03-06T00:00:43.253807",
+  "latitude": 37.85652,
+  "longitude": 126.78517,
+  "updated_at": "2026-12-13T04:40:22.037933",
   "first_prize_draws": [
+    1254,
     1055,
     1046,
     1029,
@@ -32,6 +33,6 @@
     995,
     963
   ],
-  "first_prize_count": 4,
+  "first_prize_count": 5,
   "second_prize_count": 11
 }

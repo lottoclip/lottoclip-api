@@ -1,7 +1,7 @@
 {
   "store_id": "14790020",
   "name": "왕대박복권방",
-  "address": "경북 문경시 중앙로 15  ",
+  "address": "경북 문경시 중앙로 15",
   "province": "경북",
   "city": "문경시",
   "phone": "054-556-6404",
@@ -12,7 +12,7 @@
   ],
   "latitude": 36.588101,
   "longitude": 128.19294,
-  "updated_at": "2026-08-08T14:20:14.257262",
+  "updated_at": "2026-12-13T04:40:22.044820",
   "first_prize_draws": [
     1210,
     1153,
@@ -25,6 +25,7 @@
     425
   ],
   "second_prize_draws": [
+    1254,
     1236,
     1174,
     1143,
@@ -56,5 +57,5 @@
     313
   ],
   "first_prize_count": 9,
-  "second_prize_count": 29
+  "second_prize_count": 30
 }
