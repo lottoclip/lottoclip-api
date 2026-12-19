@@ -1,7 +1,7 @@
 {
   "store_id": "11110280",
   "name": "금정복권방",
-  "address": "서울 도봉구  해등로 168 1층",
+  "address": "서울 도봉구 해등로 168 1층",
   "province": "서울",
   "city": "도봉구",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.657394,
-  "longitude": 127.037959,
-  "updated_at": "2026-03-05T23:51:22.143162",
+  "latitude": 37.657413,
+  "longitude": 127.03804,
+  "updated_at": "2026-12-19T17:11:51.763971",
   "first_prize_draws": [
     1026
   ],
   "second_prize_draws": [
+    1255,
     1003,
     943,
     928,
@@ -27,5 +28,5 @@
     438
   ],
   "first_prize_count": 1,
-  "second_prize_count": 8
+  "second_prize_count": 9
 }

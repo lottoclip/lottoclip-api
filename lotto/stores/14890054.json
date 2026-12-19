@@ -1,7 +1,7 @@
 {
   "store_id": "14890054",
   "name": "인정상회",
-  "address": "경남 진주시 진주대로 910 1층  ",
+  "address": "경남 진주시 진주대로 910 1층",
   "province": "경남",
   "city": "진주시",
   "phone": "055-758-6694",
@@ -12,9 +12,10 @@
   ],
   "latitude": 35.181526,
   "longitude": 128.09003,
-  "updated_at": "2026-04-11T14:25:55.366535",
+  "updated_at": "2026-12-19T17:11:51.779855",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1219,
     782,
     716,
@@ -22,5 +23,5 @@
     494
   ],
   "first_prize_count": 0,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

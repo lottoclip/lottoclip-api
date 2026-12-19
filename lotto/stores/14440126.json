@@ -1,7 +1,7 @@
 {
   "store_id": "14440126",
   "name": "금손로또판매점",
-  "address": "충남 당진시 서해로 5772  ",
+  "address": "충남 당진시 서해로 5772",
   "province": "충남",
   "city": "당진시",
   "phone": null,
@@ -12,13 +12,14 @@
   ],
   "latitude": 36.898495,
   "longitude": 126.62878,
-  "updated_at": "2026-05-02T14:39:19.142963",
+  "updated_at": "2026-12-19T17:11:51.776340",
   "first_prize_draws": [
     1175,
     991,
     961
   ],
   "second_prize_draws": [
+    1255,
     1222,
     1214,
     1199,
@@ -36,5 +37,5 @@
     961
   ],
   "first_prize_count": 3,
-  "second_prize_count": 15
+  "second_prize_count": 16
 }

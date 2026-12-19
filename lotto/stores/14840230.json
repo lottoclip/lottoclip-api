@@ -1,7 +1,7 @@
 {
   "store_id": "14840230",
   "name": "로또잘되는집",
-  "address": "경남 창원시 성산구  신촌로 21 유신상가 19호",
+  "address": "경남 창원시 성산구 신촌로 21 유신상가 19호",
   "province": "경남",
   "city": "창원시",
   "phone": null,
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.207718,
-  "longitude": 128.626797,
-  "updated_at": "2026-03-05T23:52:06.266817",
+  "latitude": 35.207564,
+  "longitude": 128.62678,
+  "updated_at": "2026-12-19T17:11:51.779209",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1040,
     983
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

@@ -1,17 +1,17 @@
 {
-  "total_draws": 1253,
+  "total_draws": 1254,
   "first_draw": 1,
-  "last_draw": 1254,
+  "last_draw": 1255,
   "frequency_stats": {
     "all_numbers_frequency": [
       {
         "number": 27,
-        "frequency": 216,
+        "frequency": 217,
         "regular_frequency": 183,
-        "bonus_frequency": 33,
-        "percentage": 2.46,
+        "bonus_frequency": 34,
+        "percentage": 2.47,
         "regular_percentage": 2.43,
-        "bonus_percentage": 2.63
+        "bonus_percentage": 2.71
       },
       {
         "number": 13,
@@ -29,7 +29,7 @@
         "bonus_frequency": 24,
         "percentage": 2.42,
         "regular_percentage": 2.5,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 12,
@@ -72,25 +72,43 @@
         "frequency": 204,
         "regular_frequency": 172,
         "bonus_frequency": 32,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.29,
         "bonus_percentage": 2.55
+      },
+      {
+        "number": 16,
+        "frequency": 204,
+        "regular_frequency": 174,
+        "bonus_frequency": 30,
+        "percentage": 2.32,
+        "regular_percentage": 2.31,
+        "bonus_percentage": 2.39
       },
       {
         "number": 17,
         "frequency": 204,
         "regular_frequency": 171,
         "bonus_frequency": 33,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.27,
         "bonus_percentage": 2.63
+      },
+      {
+        "number": 31,
+        "frequency": 204,
+        "regular_frequency": 172,
+        "bonus_frequency": 32,
+        "percentage": 2.32,
+        "regular_percentage": 2.29,
+        "bonus_percentage": 2.55
       },
       {
         "number": 43,
         "frequency": 204,
         "regular_frequency": 168,
         "bonus_frequency": 36,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.23,
         "bonus_percentage": 2.87
       },
@@ -104,22 +122,13 @@
         "bonus_percentage": 2.55
       },
       {
-        "number": 16,
-        "frequency": 203,
-        "regular_frequency": 173,
-        "bonus_frequency": 30,
-        "percentage": 2.31,
-        "regular_percentage": 2.3,
-        "bonus_percentage": 2.39
-      },
-      {
         "number": 18,
         "frequency": 203,
         "regular_frequency": 183,
         "bonus_frequency": 20,
         "percentage": 2.31,
         "regular_percentage": 2.43,
-        "bonus_percentage": 1.6
+        "bonus_percentage": 1.59
       },
       {
         "number": 20,
@@ -140,15 +149,6 @@
         "bonus_percentage": 2.71
       },
       {
-        "number": 31,
-        "frequency": 203,
-        "regular_frequency": 171,
-        "bonus_frequency": 32,
-        "percentage": 2.31,
-        "regular_percentage": 2.27,
-        "bonus_percentage": 2.55
-      },
-      {
         "number": 6,
         "frequency": 201,
         "regular_frequency": 167,
@@ -158,40 +158,40 @@
         "bonus_percentage": 2.71
       },
       {
+        "number": 4,
+        "frequency": 200,
+        "regular_frequency": 165,
+        "bonus_frequency": 35,
+        "percentage": 2.28,
+        "regular_percentage": 2.19,
+        "bonus_percentage": 2.79
+      },
+      {
         "number": 37,
         "frequency": 200,
         "regular_frequency": 174,
         "bonus_frequency": 26,
         "percentage": 2.28,
         "regular_percentage": 2.31,
-        "bonus_percentage": 2.08
-      },
-      {
-        "number": 4,
-        "frequency": 199,
-        "regular_frequency": 164,
-        "bonus_frequency": 35,
-        "percentage": 2.27,
-        "regular_percentage": 2.18,
-        "bonus_percentage": 2.79
+        "bonus_percentage": 2.07
       },
       {
         "number": 45,
-        "frequency": 199,
-        "regular_frequency": 177,
+        "frequency": 200,
+        "regular_frequency": 178,
         "bonus_frequency": 22,
-        "percentage": 2.27,
-        "regular_percentage": 2.35,
-        "bonus_percentage": 1.76
+        "percentage": 2.28,
+        "regular_percentage": 2.37,
+        "bonus_percentage": 1.75
       },
       {
         "number": 14,
-        "frequency": 198,
-        "regular_frequency": 174,
+        "frequency": 199,
+        "regular_frequency": 175,
         "bonus_frequency": 24,
-        "percentage": 2.26,
-        "regular_percentage": 2.31,
-        "bonus_percentage": 1.92
+        "percentage": 2.27,
+        "regular_percentage": 2.33,
+        "bonus_percentage": 1.91
       },
       {
         "number": 26,
@@ -207,9 +207,9 @@
         "frequency": 197,
         "regular_frequency": 175,
         "bonus_frequency": 22,
-        "percentage": 2.25,
+        "percentage": 2.24,
         "regular_percentage": 2.33,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
       },
       {
         "number": 15,
@@ -218,7 +218,7 @@
         "bonus_frequency": 26,
         "percentage": 2.23,
         "regular_percentage": 2.26,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 11,
@@ -227,7 +227,7 @@
         "bonus_frequency": 26,
         "percentage": 2.22,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 19,
@@ -236,7 +236,7 @@
         "bonus_frequency": 22,
         "percentage": 2.22,
         "regular_percentage": 2.3,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
       },
       {
         "number": 35,
@@ -263,7 +263,7 @@
         "bonus_frequency": 25,
         "percentage": 2.21,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 21,
@@ -272,7 +272,7 @@
         "bonus_frequency": 25,
         "percentage": 2.2,
         "regular_percentage": 2.23,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 10,
@@ -290,7 +290,7 @@
         "bonus_frequency": 25,
         "percentage": 2.19,
         "regular_percentage": 2.22,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 44,
@@ -299,14 +299,14 @@
         "bonus_frequency": 24,
         "percentage": 2.18,
         "regular_percentage": 2.22,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 30,
         "frequency": 190,
         "regular_frequency": 158,
         "bonus_frequency": 32,
-        "percentage": 2.17,
+        "percentage": 2.16,
         "regular_percentage": 2.1,
         "bonus_percentage": 2.55
       },
@@ -317,7 +317,7 @@
         "bonus_frequency": 26,
         "percentage": 2.12,
         "regular_percentage": 2.13,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 42,
@@ -326,7 +326,7 @@
         "bonus_frequency": 25,
         "percentage": 2.12,
         "regular_percentage": 2.14,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 8,
@@ -335,14 +335,14 @@
         "bonus_frequency": 26,
         "percentage": 2.11,
         "regular_percentage": 2.11,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 32,
         "frequency": 182,
         "regular_frequency": 148,
         "bonus_frequency": 34,
-        "percentage": 2.08,
+        "percentage": 2.07,
         "regular_percentage": 1.97,
         "bonus_percentage": 2.71
       },
@@ -353,7 +353,7 @@
         "bonus_frequency": 25,
         "percentage": 2.05,
         "regular_percentage": 2.06,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 25,
@@ -362,25 +362,25 @@
         "bonus_frequency": 24,
         "percentage": 2.04,
         "regular_percentage": 2.06,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 29,
         "frequency": 175,
         "regular_frequency": 157,
         "bonus_frequency": 18,
-        "percentage": 2.0,
+        "percentage": 1.99,
         "regular_percentage": 2.09,
         "bonus_percentage": 1.44
       },
       {
         "number": 23,
-        "frequency": 173,
-        "regular_frequency": 151,
+        "frequency": 174,
+        "regular_frequency": 152,
         "bonus_frequency": 22,
-        "percentage": 1.97,
-        "regular_percentage": 2.01,
-        "bonus_percentage": 1.76
+        "percentage": 1.98,
+        "regular_percentage": 2.02,
+        "bonus_percentage": 1.75
       },
       {
         "number": 41,
@@ -388,7 +388,7 @@
         "regular_frequency": 153,
         "bonus_frequency": 19,
         "percentage": 1.96,
-        "regular_percentage": 2.04,
+        "regular_percentage": 2.03,
         "bonus_percentage": 1.52
       },
       {
@@ -397,8 +397,8 @@
         "regular_frequency": 147,
         "bonus_frequency": 22,
         "percentage": 1.93,
-        "regular_percentage": 1.96,
-        "bonus_percentage": 1.76
+        "regular_percentage": 1.95,
+        "bonus_percentage": 1.75
       },
       {
         "number": 9,
@@ -406,7 +406,7 @@
         "regular_frequency": 138,
         "bonus_frequency": 28,
         "percentage": 1.89,
-        "regular_percentage": 1.84,
+        "regular_percentage": 1.83,
         "bonus_percentage": 2.23
       }
     ],
@@ -418,7 +418,7 @@
         "bonus_frequency": 24,
         "percentage": 2.42,
         "regular_percentage": 2.5,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 13,
@@ -431,12 +431,12 @@
       },
       {
         "number": 27,
-        "frequency": 216,
+        "frequency": 217,
         "regular_frequency": 183,
-        "bonus_frequency": 33,
-        "percentage": 2.46,
+        "bonus_frequency": 34,
+        "percentage": 2.47,
         "regular_percentage": 2.43,
-        "bonus_percentage": 2.63
+        "bonus_percentage": 2.71
       },
       {
         "number": 18,
@@ -445,7 +445,7 @@
         "bonus_frequency": 20,
         "percentage": 2.31,
         "regular_percentage": 2.43,
-        "bonus_percentage": 1.6
+        "bonus_percentage": 1.59
       },
       {
         "number": 12,
@@ -457,6 +457,15 @@
         "bonus_percentage": 2.23
       },
       {
+        "number": 45,
+        "frequency": 200,
+        "regular_frequency": 178,
+        "bonus_frequency": 22,
+        "percentage": 2.28,
+        "regular_percentage": 2.37,
+        "bonus_percentage": 1.75
+      },
+      {
         "number": 33,
         "frequency": 209,
         "regular_frequency": 177,
@@ -464,15 +473,6 @@
         "percentage": 2.38,
         "regular_percentage": 2.35,
         "bonus_percentage": 2.55
-      },
-      {
-        "number": 45,
-        "frequency": 199,
-        "regular_frequency": 177,
-        "bonus_frequency": 22,
-        "percentage": 2.27,
-        "regular_percentage": 2.35,
-        "bonus_percentage": 1.76
       },
       {
         "number": 38,
@@ -484,13 +484,31 @@
         "bonus_percentage": 2.39
       },
       {
+        "number": 14,
+        "frequency": 199,
+        "regular_frequency": 175,
+        "bonus_frequency": 24,
+        "percentage": 2.27,
+        "regular_percentage": 2.33,
+        "bonus_percentage": 1.91
+      },
+      {
         "number": 40,
         "frequency": 197,
         "regular_frequency": 175,
         "bonus_frequency": 22,
-        "percentage": 2.25,
+        "percentage": 2.24,
         "regular_percentage": 2.33,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
+      },
+      {
+        "number": 16,
+        "frequency": 204,
+        "regular_frequency": 174,
+        "bonus_frequency": 30,
+        "percentage": 2.32,
+        "regular_percentage": 2.31,
+        "bonus_percentage": 2.39
       },
       {
         "number": 37,
@@ -499,25 +517,7 @@
         "bonus_frequency": 26,
         "percentage": 2.28,
         "regular_percentage": 2.31,
-        "bonus_percentage": 2.08
-      },
-      {
-        "number": 14,
-        "frequency": 198,
-        "regular_frequency": 174,
-        "bonus_frequency": 24,
-        "percentage": 2.26,
-        "regular_percentage": 2.31,
-        "bonus_percentage": 1.92
-      },
-      {
-        "number": 16,
-        "frequency": 203,
-        "regular_frequency": 173,
-        "bonus_frequency": 30,
-        "percentage": 2.31,
-        "regular_percentage": 2.3,
-        "bonus_percentage": 2.39
+        "bonus_percentage": 2.07
       },
       {
         "number": 20,
@@ -535,7 +535,7 @@
         "bonus_frequency": 22,
         "percentage": 2.22,
         "regular_percentage": 2.3,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
       },
       {
         "number": 1,
@@ -551,7 +551,16 @@
         "frequency": 204,
         "regular_frequency": 172,
         "bonus_frequency": 32,
-        "percentage": 2.33,
+        "percentage": 2.32,
+        "regular_percentage": 2.29,
+        "bonus_percentage": 2.55
+      },
+      {
+        "number": 31,
+        "frequency": 204,
+        "regular_frequency": 172,
+        "bonus_frequency": 32,
+        "percentage": 2.32,
         "regular_percentage": 2.29,
         "bonus_percentage": 2.55
       },
@@ -560,21 +569,12 @@
         "frequency": 204,
         "regular_frequency": 171,
         "bonus_frequency": 33,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.27,
         "bonus_percentage": 2.63
       },
       {
         "number": 7,
-        "frequency": 203,
-        "regular_frequency": 171,
-        "bonus_frequency": 32,
-        "percentage": 2.31,
-        "regular_percentage": 2.27,
-        "bonus_percentage": 2.55
-      },
-      {
-        "number": 31,
         "frequency": 203,
         "regular_frequency": 171,
         "bonus_frequency": 32,
@@ -589,7 +589,7 @@
         "bonus_frequency": 26,
         "percentage": 2.23,
         "regular_percentage": 2.26,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 24,
@@ -607,7 +607,7 @@
         "bonus_frequency": 26,
         "percentage": 2.22,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 39,
@@ -616,14 +616,14 @@
         "bonus_frequency": 25,
         "percentage": 2.21,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 43,
         "frequency": 204,
         "regular_frequency": 168,
         "bonus_frequency": 36,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.23,
         "bonus_percentage": 2.87
       },
@@ -634,7 +634,7 @@
         "bonus_frequency": 25,
         "percentage": 2.2,
         "regular_percentage": 2.23,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 6,
@@ -652,7 +652,7 @@
         "bonus_frequency": 25,
         "percentage": 2.19,
         "regular_percentage": 2.22,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 44,
@@ -661,7 +661,7 @@
         "bonus_frequency": 24,
         "percentage": 2.18,
         "regular_percentage": 2.22,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 26,
@@ -674,11 +674,11 @@
       },
       {
         "number": 4,
-        "frequency": 199,
-        "regular_frequency": 164,
+        "frequency": 200,
+        "regular_frequency": 165,
         "bonus_frequency": 35,
-        "percentage": 2.27,
-        "regular_percentage": 2.18,
+        "percentage": 2.28,
+        "regular_percentage": 2.19,
         "bonus_percentage": 2.79
       },
       {
@@ -706,7 +706,7 @@
         "bonus_frequency": 25,
         "percentage": 2.12,
         "regular_percentage": 2.14,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 28,
@@ -715,7 +715,7 @@
         "bonus_frequency": 26,
         "percentage": 2.12,
         "regular_percentage": 2.13,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 8,
@@ -724,7 +724,7 @@
         "bonus_frequency": 26,
         "percentage": 2.11,
         "regular_percentage": 2.11,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 2,
@@ -740,7 +740,7 @@
         "frequency": 190,
         "regular_frequency": 158,
         "bonus_frequency": 32,
-        "percentage": 2.17,
+        "percentage": 2.16,
         "regular_percentage": 2.1,
         "bonus_percentage": 2.55
       },
@@ -749,7 +749,7 @@
         "frequency": 175,
         "regular_frequency": 157,
         "bonus_frequency": 18,
-        "percentage": 2.0,
+        "percentage": 1.99,
         "regular_percentage": 2.09,
         "bonus_percentage": 1.44
       },
@@ -760,7 +760,7 @@
         "bonus_frequency": 25,
         "percentage": 2.05,
         "regular_percentage": 2.06,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 25,
@@ -769,7 +769,7 @@
         "bonus_frequency": 24,
         "percentage": 2.04,
         "regular_percentage": 2.06,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 41,
@@ -777,24 +777,24 @@
         "regular_frequency": 153,
         "bonus_frequency": 19,
         "percentage": 1.96,
-        "regular_percentage": 2.04,
+        "regular_percentage": 2.03,
         "bonus_percentage": 1.52
       },
       {
         "number": 23,
-        "frequency": 173,
-        "regular_frequency": 151,
+        "frequency": 174,
+        "regular_frequency": 152,
         "bonus_frequency": 22,
-        "percentage": 1.97,
-        "regular_percentage": 2.01,
-        "bonus_percentage": 1.76
+        "percentage": 1.98,
+        "regular_percentage": 2.02,
+        "bonus_percentage": 1.75
       },
       {
         "number": 32,
         "frequency": 182,
         "regular_frequency": 148,
         "bonus_frequency": 34,
-        "percentage": 2.08,
+        "percentage": 2.07,
         "regular_percentage": 1.97,
         "bonus_percentage": 2.71
       },
@@ -804,8 +804,8 @@
         "regular_frequency": 147,
         "bonus_frequency": 22,
         "percentage": 1.93,
-        "regular_percentage": 1.96,
-        "bonus_percentage": 1.76
+        "regular_percentage": 1.95,
+        "bonus_percentage": 1.75
       },
       {
         "number": 9,
@@ -813,7 +813,7 @@
         "regular_frequency": 138,
         "bonus_frequency": 28,
         "percentage": 1.89,
-        "regular_percentage": 1.84,
+        "regular_percentage": 1.83,
         "bonus_percentage": 2.23
       }
     ],
@@ -823,7 +823,7 @@
         "frequency": 204,
         "regular_frequency": 168,
         "bonus_frequency": 36,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.23,
         "bonus_percentage": 2.87
       },
@@ -838,12 +838,21 @@
       },
       {
         "number": 4,
-        "frequency": 199,
-        "regular_frequency": 164,
+        "frequency": 200,
+        "regular_frequency": 165,
         "bonus_frequency": 35,
-        "percentage": 2.27,
-        "regular_percentage": 2.18,
+        "percentage": 2.28,
+        "regular_percentage": 2.19,
         "bonus_percentage": 2.79
+      },
+      {
+        "number": 27,
+        "frequency": 217,
+        "regular_frequency": 183,
+        "bonus_frequency": 34,
+        "percentage": 2.47,
+        "regular_percentage": 2.43,
+        "bonus_percentage": 2.71
       },
       {
         "number": 1,
@@ -877,25 +886,16 @@
         "frequency": 182,
         "regular_frequency": 148,
         "bonus_frequency": 34,
-        "percentage": 2.08,
+        "percentage": 2.07,
         "regular_percentage": 1.97,
         "bonus_percentage": 2.71
-      },
-      {
-        "number": 27,
-        "frequency": 216,
-        "regular_frequency": 183,
-        "bonus_frequency": 33,
-        "percentage": 2.46,
-        "regular_percentage": 2.43,
-        "bonus_percentage": 2.63
       },
       {
         "number": 17,
         "frequency": 204,
         "regular_frequency": 171,
         "bonus_frequency": 33,
-        "percentage": 2.33,
+        "percentage": 2.32,
         "regular_percentage": 2.27,
         "bonus_percentage": 2.63
       },
@@ -913,21 +913,21 @@
         "frequency": 204,
         "regular_frequency": 172,
         "bonus_frequency": 32,
-        "percentage": 2.33,
+        "percentage": 2.32,
+        "regular_percentage": 2.29,
+        "bonus_percentage": 2.55
+      },
+      {
+        "number": 31,
+        "frequency": 204,
+        "regular_frequency": 172,
+        "bonus_frequency": 32,
+        "percentage": 2.32,
         "regular_percentage": 2.29,
         "bonus_percentage": 2.55
       },
       {
         "number": 7,
-        "frequency": 203,
-        "regular_frequency": 171,
-        "bonus_frequency": 32,
-        "percentage": 2.31,
-        "regular_percentage": 2.27,
-        "bonus_percentage": 2.55
-      },
-      {
-        "number": 31,
         "frequency": 203,
         "regular_frequency": 171,
         "bonus_frequency": 32,
@@ -949,7 +949,7 @@
         "frequency": 190,
         "regular_frequency": 158,
         "bonus_frequency": 32,
-        "percentage": 2.17,
+        "percentage": 2.16,
         "regular_percentage": 2.1,
         "bonus_percentage": 2.55
       },
@@ -973,11 +973,11 @@
       },
       {
         "number": 16,
-        "frequency": 203,
-        "regular_frequency": 173,
+        "frequency": 204,
+        "regular_frequency": 174,
         "bonus_frequency": 30,
-        "percentage": 2.31,
-        "regular_percentage": 2.3,
+        "percentage": 2.32,
+        "regular_percentage": 2.31,
         "bonus_percentage": 2.39
       },
       {
@@ -1022,7 +1022,7 @@
         "regular_frequency": 138,
         "bonus_frequency": 28,
         "percentage": 1.89,
-        "regular_percentage": 1.84,
+        "regular_percentage": 1.83,
         "bonus_percentage": 2.23
       },
       {
@@ -1032,7 +1032,7 @@
         "bonus_frequency": 26,
         "percentage": 2.28,
         "regular_percentage": 2.31,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 15,
@@ -1041,7 +1041,7 @@
         "bonus_frequency": 26,
         "percentage": 2.23,
         "regular_percentage": 2.26,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 11,
@@ -1050,7 +1050,7 @@
         "bonus_frequency": 26,
         "percentage": 2.22,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 28,
@@ -1059,7 +1059,7 @@
         "bonus_frequency": 26,
         "percentage": 2.12,
         "regular_percentage": 2.13,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 8,
@@ -1068,7 +1068,7 @@
         "bonus_frequency": 26,
         "percentage": 2.11,
         "regular_percentage": 2.11,
-        "bonus_percentage": 2.08
+        "bonus_percentage": 2.07
       },
       {
         "number": 39,
@@ -1077,7 +1077,7 @@
         "bonus_frequency": 25,
         "percentage": 2.21,
         "regular_percentage": 2.25,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 21,
@@ -1086,7 +1086,7 @@
         "bonus_frequency": 25,
         "percentage": 2.2,
         "regular_percentage": 2.23,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 36,
@@ -1095,7 +1095,7 @@
         "bonus_frequency": 25,
         "percentage": 2.19,
         "regular_percentage": 2.22,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 42,
@@ -1104,7 +1104,7 @@
         "bonus_frequency": 25,
         "percentage": 2.12,
         "regular_percentage": 2.14,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 5,
@@ -1113,7 +1113,7 @@
         "bonus_frequency": 25,
         "percentage": 2.05,
         "regular_percentage": 2.06,
-        "bonus_percentage": 2.0
+        "bonus_percentage": 1.99
       },
       {
         "number": 34,
@@ -1122,16 +1122,16 @@
         "bonus_frequency": 24,
         "percentage": 2.42,
         "regular_percentage": 2.5,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 14,
-        "frequency": 198,
-        "regular_frequency": 174,
+        "frequency": 199,
+        "regular_frequency": 175,
         "bonus_frequency": 24,
-        "percentage": 2.26,
-        "regular_percentage": 2.31,
-        "bonus_percentage": 1.92
+        "percentage": 2.27,
+        "regular_percentage": 2.33,
+        "bonus_percentage": 1.91
       },
       {
         "number": 44,
@@ -1140,7 +1140,7 @@
         "bonus_frequency": 24,
         "percentage": 2.18,
         "regular_percentage": 2.22,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 25,
@@ -1149,25 +1149,25 @@
         "bonus_frequency": 24,
         "percentage": 2.04,
         "regular_percentage": 2.06,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 45,
-        "frequency": 199,
-        "regular_frequency": 177,
+        "frequency": 200,
+        "regular_frequency": 178,
         "bonus_frequency": 22,
-        "percentage": 2.27,
-        "regular_percentage": 2.35,
-        "bonus_percentage": 1.76
+        "percentage": 2.28,
+        "regular_percentage": 2.37,
+        "bonus_percentage": 1.75
       },
       {
         "number": 40,
         "frequency": 197,
         "regular_frequency": 175,
         "bonus_frequency": 22,
-        "percentage": 2.25,
+        "percentage": 2.24,
         "regular_percentage": 2.33,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
       },
       {
         "number": 19,
@@ -1176,16 +1176,16 @@
         "bonus_frequency": 22,
         "percentage": 2.22,
         "regular_percentage": 2.3,
-        "bonus_percentage": 1.76
+        "bonus_percentage": 1.75
       },
       {
         "number": 23,
-        "frequency": 173,
-        "regular_frequency": 151,
+        "frequency": 174,
+        "regular_frequency": 152,
         "bonus_frequency": 22,
-        "percentage": 1.97,
-        "regular_percentage": 2.01,
-        "bonus_percentage": 1.76
+        "percentage": 1.98,
+        "regular_percentage": 2.02,
+        "bonus_percentage": 1.75
       },
       {
         "number": 22,
@@ -1193,8 +1193,8 @@
         "regular_frequency": 147,
         "bonus_frequency": 22,
         "percentage": 1.93,
-        "regular_percentage": 1.96,
-        "bonus_percentage": 1.76
+        "regular_percentage": 1.95,
+        "bonus_percentage": 1.75
       },
       {
         "number": 18,
@@ -1203,7 +1203,7 @@
         "bonus_frequency": 20,
         "percentage": 2.31,
         "regular_percentage": 2.43,
-        "bonus_percentage": 1.6
+        "bonus_percentage": 1.59
       },
       {
         "number": 41,
@@ -1211,7 +1211,7 @@
         "regular_frequency": 153,
         "bonus_frequency": 19,
         "percentage": 1.96,
-        "regular_percentage": 2.04,
+        "regular_percentage": 2.03,
         "bonus_percentage": 1.52
       },
       {
@@ -1219,7 +1219,7 @@
         "frequency": 175,
         "regular_frequency": 157,
         "bonus_frequency": 18,
-        "percentage": 2.0,
+        "percentage": 1.99,
         "regular_percentage": 2.09,
         "bonus_percentage": 1.44
       }
@@ -1227,12 +1227,12 @@
     "most_frequent_numbers": [
       {
         "number": 27,
-        "frequency": 216,
+        "frequency": 217,
         "regular_frequency": 183,
-        "bonus_frequency": 33,
-        "percentage": 2.46,
+        "bonus_frequency": 34,
+        "percentage": 2.47,
         "regular_percentage": 2.43,
-        "bonus_percentage": 2.63
+        "bonus_percentage": 2.71
       },
       {
         "number": 13,
@@ -1250,7 +1250,7 @@
         "bonus_frequency": 24,
         "percentage": 2.42,
         "regular_percentage": 2.5,
-        "bonus_percentage": 1.92
+        "bonus_percentage": 1.91
       },
       {
         "number": 12,
@@ -1277,18 +1277,18 @@
         "frequency": 175,
         "regular_frequency": 157,
         "bonus_frequency": 18,
-        "percentage": 2.0,
+        "percentage": 1.99,
         "regular_percentage": 2.09,
         "bonus_percentage": 1.44
       },
       {
         "number": 23,
-        "frequency": 173,
-        "regular_frequency": 151,
+        "frequency": 174,
+        "regular_frequency": 152,
         "bonus_frequency": 22,
-        "percentage": 1.97,
-        "regular_percentage": 2.01,
-        "bonus_percentage": 1.76
+        "percentage": 1.98,
+        "regular_percentage": 2.02,
+        "bonus_percentage": 1.75
       },
       {
         "number": 41,
@@ -1296,7 +1296,7 @@
         "regular_frequency": 153,
         "bonus_frequency": 19,
         "percentage": 1.96,
-        "regular_percentage": 2.04,
+        "regular_percentage": 2.03,
         "bonus_percentage": 1.52
       },
       {
@@ -1305,8 +1305,8 @@
         "regular_frequency": 147,
         "bonus_frequency": 22,
         "percentage": 1.93,
-        "regular_percentage": 1.96,
-        "bonus_percentage": 1.76
+        "regular_percentage": 1.95,
+        "bonus_percentage": 1.75
       },
       {
         "number": 9,
@@ -1314,34 +1314,34 @@
         "regular_frequency": 138,
         "bonus_frequency": 28,
         "percentage": 1.89,
-        "regular_percentage": 1.84,
+        "regular_percentage": 1.83,
         "bonus_percentage": 2.23
       }
     ]
   },
   "pattern_stats": {
     "odd_even_stats": {
-      "total": 1253,
+      "total": 1254,
       "stats": [
         {
           "pattern": "3:3",
-          "count": 416,
-          "percentage": 33.2
+          "count": 417,
+          "percentage": 33.25
         },
         {
           "pattern": "4:2",
           "count": 333,
-          "percentage": 26.58
+          "percentage": 26.56
         },
         {
           "pattern": "2:4",
           "count": 284,
-          "percentage": 22.67
+          "percentage": 22.65
         },
         {
           "pattern": "5:1",
           "count": 99,
-          "percentage": 7.9
+          "percentage": 7.89
         },
         {
           "pattern": "1:5",
@@ -1361,12 +1361,12 @@
       ]
     },
     "range_stats": {
-      "total": 1253,
+      "total": 1254,
       "stats": [
         {
           "pattern": "1-2-1-1-1",
-          "count": 41,
-          "percentage": 3.27
+          "count": 42,
+          "percentage": 3.35
         },
         {
           "pattern": "1-1-1-2-1",
@@ -1401,52 +1401,52 @@
         {
           "pattern": "0-1-2-2-1",
           "count": 26,
-          "percentage": 2.08
+          "percentage": 2.07
         },
         {
           "pattern": "0-2-1-2-1",
           "count": 26,
-          "percentage": 2.08
+          "percentage": 2.07
         },
         {
           "pattern": "2-1-2-0-1",
           "count": 23,
-          "percentage": 1.84
+          "percentage": 1.83
         },
         {
           "pattern": "2-2-1-0-1",
           "count": 23,
-          "percentage": 1.84
+          "percentage": 1.83
         },
         {
           "pattern": "1-1-1-1-2",
           "count": 22,
-          "percentage": 1.76
+          "percentage": 1.75
         },
         {
           "pattern": "1-2-2-1-0",
           "count": 22,
-          "percentage": 1.76
+          "percentage": 1.75
         },
         {
           "pattern": "2-2-0-1-1",
           "count": 21,
-          "percentage": 1.68
+          "percentage": 1.67
         },
         {
           "pattern": "2-2-1-1-0",
           "count": 21,
-          "percentage": 1.68
+          "percentage": 1.67
         },
         {
           "pattern": "2-1-1-2-0",
           "count": 21,
-          "percentage": 1.68
+          "percentage": 1.67
         },
         {
           "pattern": "1-2-0-2-1",
           "count": 20,
-          "percentage": 1.6
+          "percentage": 1.59
         },
         {
           "pattern": "1-2-2-0-1",
@@ -7203,9 +7203,13 @@
         {
           "draw_no": 1254,
           "consecutive_count": 0
+        },
+        {
+          "draw_no": 1255,
+          "consecutive_count": 0
         }
       ],
-      "average": 0.659217877094972,
+      "average": 0.6586921850079744,
       "max": 4,
       "min": 0
     }
@@ -7214,28 +7218,28 @@
     "region_stats": [
       {
         "region": "경기",
-        "count": 2364,
-        "percentage": 25.08
+        "count": 2368,
+        "percentage": 25.09
       },
       {
         "region": "서울",
-        "count": 1833,
-        "percentage": 19.45
+        "count": 1835,
+        "percentage": 19.44
       },
       {
         "region": "부산",
-        "count": 669,
-        "percentage": 7.1
+        "count": 671,
+        "percentage": 7.11
       },
       {
         "region": "경남",
         "count": 557,
-        "percentage": 5.91
+        "percentage": 5.9
       },
       {
         "region": "인천",
-        "count": 547,
-        "percentage": 5.8
+        "count": 548,
+        "percentage": 5.81
       },
       {
         "region": "충남",
@@ -7244,7 +7248,7 @@
       },
       {
         "region": "경북",
-        "count": 402,
+        "count": 403,
         "percentage": 4.27
       },
       {
@@ -7255,12 +7259,12 @@
       {
         "region": "충북",
         "count": 304,
-        "percentage": 3.23
+        "percentage": 3.22
       },
       {
         "region": "전북",
-        "count": 298,
-        "percentage": 3.16
+        "count": 300,
+        "percentage": 3.18
       },
       {
         "region": "강원",
@@ -7269,23 +7273,23 @@
       },
       {
         "region": "대전",
-        "count": 269,
-        "percentage": 2.85
+        "count": 270,
+        "percentage": 2.86
       },
       {
         "region": "울산",
-        "count": 221,
+        "count": 222,
         "percentage": 2.35
       },
       {
         "region": "전남광주",
-        "count": 213,
-        "percentage": 2.26
+        "count": 220,
+        "percentage": 2.33
       },
       {
         "region": "전남",
-        "count": 194,
-        "percentage": 2.06
+        "count": 187,
+        "percentage": 1.98
       },
       {
         "region": "광주",
@@ -7353,12 +7357,12 @@
     "type_stats": [
       {
         "type": "자동",
-        "count": 6239,
-        "percentage": 66.2
+        "count": 6249,
+        "percentage": 66.21
       },
       {
         "type": "수동",
-        "count": 2918,
+        "count": 2922,
         "percentage": 30.96
       },
       {
@@ -7369,11 +7373,11 @@
     ]
   },
   "consecutive_stats": {
-    "total_draws": 1253,
+    "total_draws": 1254,
     "draws_with_consecutive": 648,
-    "draws_with_consecutive_percentage": 51.72,
+    "draws_with_consecutive_percentage": 51.67,
     "draws_with_multiple_consecutive": 155,
-    "draws_with_multiple_consecutive_percentage": 12.37,
+    "draws_with_multiple_consecutive_percentage": 12.36,
     "top_consecutive_pairs": [
       {
         "pair": "14-15",
@@ -7383,47 +7387,47 @@
       {
         "pair": "26-27",
         "count": 26,
-        "percentage": 2.08
+        "percentage": 2.07
       },
       {
         "pair": "37-38",
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "pair": "6-7",
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "pair": "17-18",
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "pair": "31-32",
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "pair": "1-2",
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "pair": "30-31",
         "count": 23,
-        "percentage": 1.84
+        "percentage": 1.83
       },
       {
         "pair": "32-33",
         "count": 23,
-        "percentage": 1.84
+        "percentage": 1.83
       },
       {
         "pair": "40-41",
         "count": 22,
-        "percentage": 1.76
+        "percentage": 1.75
       }
     ]
   },
@@ -7432,17 +7436,17 @@
       {
         "gap": 1,
         "count": 826,
-        "percentage": 13.18
+        "percentage": 13.17
       },
       {
         "gap": 2,
-        "count": 725,
-        "percentage": 11.57
+        "count": 726,
+        "percentage": 11.58
       },
       {
         "gap": 3,
         "count": 668,
-        "percentage": 10.66
+        "percentage": 10.65
       },
       {
         "gap": 4,
@@ -7452,7 +7456,7 @@
       {
         "gap": 5,
         "count": 500,
-        "percentage": 7.98
+        "percentage": 7.97
       },
       {
         "gap": 6,
@@ -7461,13 +7465,13 @@
       },
       {
         "gap": 7,
-        "count": 366,
-        "percentage": 5.84
+        "count": 367,
+        "percentage": 5.85
       },
       {
         "gap": 8,
-        "count": 369,
-        "percentage": 5.89
+        "count": 370,
+        "percentage": 5.9
       },
       {
         "gap": 9,
@@ -7476,8 +7480,8 @@
       },
       {
         "gap": 10,
-        "count": 234,
-        "percentage": 3.74
+        "count": 235,
+        "percentage": 3.75
       },
       {
         "gap": 11,
@@ -7496,8 +7500,8 @@
       },
       {
         "gap": 14,
-        "count": 105,
-        "percentage": 1.68
+        "count": 106,
+        "percentage": 1.69
       },
       {
         "gap": 15,
@@ -7594,17 +7598,17 @@
       {
         "gap": 1,
         "count": 826,
-        "percentage": 13.18
+        "percentage": 13.17
       },
       {
         "gap": 2,
-        "count": 725,
-        "percentage": 11.57
+        "count": 726,
+        "percentage": 11.58
       },
       {
         "gap": 3,
         "count": 668,
-        "percentage": 10.66
+        "percentage": 10.65
       },
       {
         "gap": 4,
@@ -7614,15 +7618,11 @@
       {
         "gap": 5,
         "count": 500,
-        "percentage": 7.98
+        "percentage": 7.97
       }
     ],
     "overall_avg_gap": 6.54,
     "recent_avg_gaps": [
-      {
-        "draw_no": 1244,
-        "avg_gap": 7.4
-      },
       {
         "draw_no": 1245,
         "avg_gap": 7.6
@@ -7658,6 +7658,10 @@
       {
         "draw_no": 1254,
         "avg_gap": 3.8
+      },
+      {
+        "draw_no": 1255,
+        "avg_gap": 8.2
       }
     ]
   },
@@ -7666,27 +7670,27 @@
       {
         "range": "70-90",
         "count": 65,
-        "percentage": 5.19
+        "percentage": 5.18
       },
       {
         "range": "91-110",
         "count": 151,
-        "percentage": 12.05
+        "percentage": 12.04
       },
       {
         "range": "111-130",
         "count": 278,
-        "percentage": 22.19
+        "percentage": 22.17
       },
       {
         "range": "131-150",
-        "count": 311,
-        "percentage": 24.82
+        "count": 312,
+        "percentage": 24.88
       },
       {
         "range": "151-170",
         "count": 241,
-        "percentage": 19.23
+        "percentage": 19.22
       },
       {
         "range": "171-190",
@@ -7713,27 +7717,27 @@
       {
         "sum": 144,
         "count": 25,
-        "percentage": 2.0
+        "percentage": 1.99
       },
       {
         "sum": 128,
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "sum": 116,
         "count": 21,
-        "percentage": 1.68
+        "percentage": 1.67
       },
       {
         "sum": 130,
         "count": 21,
-        "percentage": 1.68
+        "percentage": 1.67
       },
       {
         "sum": 134,
         "count": 20,
-        "percentage": 1.6
+        "percentage": 1.59
       },
       {
         "sum": 165,
@@ -7765,27 +7769,27 @@
       {
         "avg": 24.0,
         "count": 25,
-        "percentage": 2.0
+        "percentage": 1.99
       },
       {
         "avg": 21.3,
         "count": 24,
-        "percentage": 1.92
+        "percentage": 1.91
       },
       {
         "avg": 19.3,
         "count": 21,
-        "percentage": 1.68
+        "percentage": 1.67
       },
       {
         "avg": 21.7,
         "count": 21,
-        "percentage": 1.68
+        "percentage": 1.67
       },
       {
         "avg": 22.3,
         "count": 20,
-        "percentage": 1.6
+        "percentage": 1.59
       },
       {
         "avg": 27.5,
@@ -7813,7 +7817,7 @@
         "percentage": 1.44
       }
     ],
-    "overall_avg_sum": 138.37,
+    "overall_avg_sum": 138.36,
     "min_sum": 48,
     "max_sum": 238
   },
@@ -7821,142 +7825,142 @@
     "top_dormant_current": [
       {
         "number": 17,
-        "current_dormant": 28,
+        "current_dormant": 29,
         "avg_dormant": 6.16,
         "max_dormant": 39,
         "appearance_count": 171
       },
       {
         "number": 30,
-        "current_dormant": 26,
+        "current_dormant": 27,
         "avg_dormant": 6.8,
         "max_dormant": 41,
         "appearance_count": 158
       },
       {
         "number": 3,
-        "current_dormant": 24,
+        "current_dormant": 25,
         "avg_dormant": 6.11,
         "max_dormant": 28,
         "appearance_count": 172
       },
       {
         "number": 15,
-        "current_dormant": 19,
+        "current_dormant": 20,
         "avg_dormant": 6.27,
         "max_dormant": 37,
         "appearance_count": 170
       },
       {
         "number": 37,
-        "current_dormant": 17,
+        "current_dormant": 18,
         "avg_dormant": 6.14,
         "max_dormant": 35,
         "appearance_count": 174
       },
       {
         "number": 7,
-        "current_dormant": 13,
+        "current_dormant": 14,
         "avg_dormant": 6.24,
         "max_dormant": 38,
         "appearance_count": 171
       },
       {
         "number": 10,
-        "current_dormant": 12,
+        "current_dormant": 13,
         "avg_dormant": 6.66,
         "max_dormant": 46,
         "appearance_count": 163
       },
       {
-        "number": 31,
-        "current_dormant": 12,
-        "avg_dormant": 6.29,
-        "max_dormant": 29,
-        "appearance_count": 171
-      },
-      {
         "number": 13,
-        "current_dormant": 10,
+        "current_dormant": 11,
         "avg_dormant": 5.79,
         "max_dormant": 33,
         "appearance_count": 184
       },
       {
         "number": 26,
-        "current_dormant": 10,
+        "current_dormant": 11,
         "avg_dormant": 6.5,
         "max_dormant": 33,
         "appearance_count": 166
+      },
+      {
+        "number": 8,
+        "current_dormant": 8,
+        "avg_dormant": 6.84,
+        "max_dormant": 28,
+        "appearance_count": 159
       }
     ],
     "top_dormant_avg": [
       {
         "number": 9,
-        "current_dormant": 2,
+        "current_dormant": 3,
         "avg_dormant": 8.12,
         "max_dormant": 49,
         "appearance_count": 138
       },
       {
         "number": 32,
-        "current_dormant": 1,
+        "current_dormant": 2,
         "avg_dormant": 7.51,
         "max_dormant": 41,
         "appearance_count": 148
       },
       {
         "number": 22,
-        "current_dormant": 7,
+        "current_dormant": 8,
         "avg_dormant": 7.45,
         "max_dormant": 50,
         "appearance_count": 147
       },
       {
         "number": 23,
-        "current_dormant": 2,
-        "avg_dormant": 7.34,
+        "current_dormant": 0,
+        "avg_dormant": 7.3,
         "max_dormant": 48,
-        "appearance_count": 151
+        "appearance_count": 152
       },
       {
         "number": 41,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 7.22,
         "max_dormant": 31,
         "appearance_count": 153
       },
       {
         "number": 25,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 7.1,
         "max_dormant": 53,
         "appearance_count": 155
       },
       {
         "number": 29,
-        "current_dormant": 3,
+        "current_dormant": 4,
         "avg_dormant": 7.01,
         "max_dormant": 34,
         "appearance_count": 157
       },
       {
         "number": 5,
-        "current_dormant": 4,
+        "current_dormant": 5,
         "avg_dormant": 6.97,
         "max_dormant": 73,
         "appearance_count": 155
       },
       {
         "number": 2,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 6.91,
         "max_dormant": 48,
         "appearance_count": 158
       },
       {
         "number": 8,
-        "current_dormant": 7,
+        "current_dormant": 8,
         "avg_dormant": 6.84,
         "max_dormant": 28,
         "appearance_count": 159
@@ -7966,340 +7970,349 @@
       3,
       7,
       10,
+      13,
       15,
       17,
+      26,
       30,
-      31,
       37
     ],
     "overall_stats": [
       {
         "number": 1,
-        "current_dormant": 4,
+        "current_dormant": 5,
         "avg_dormant": 6.25,
         "max_dormant": 36,
         "appearance_count": 172
       },
       {
         "number": 2,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 6.91,
         "max_dormant": 48,
         "appearance_count": 158
       },
       {
         "number": 3,
-        "current_dormant": 24,
+        "current_dormant": 25,
         "avg_dormant": 6.11,
         "max_dormant": 28,
         "appearance_count": 172
       },
       {
         "number": 4,
-        "current_dormant": 9,
-        "avg_dormant": 6.58,
+        "current_dormant": 0,
+        "avg_dormant": 6.6,
         "max_dormant": 35,
-        "appearance_count": 164
+        "appearance_count": 165
       },
       {
         "number": 5,
-        "current_dormant": 4,
+        "current_dormant": 5,
         "avg_dormant": 6.97,
         "max_dormant": 73,
         "appearance_count": 155
       },
       {
         "number": 6,
-        "current_dormant": 1,
+        "current_dormant": 2,
         "avg_dormant": 6.46,
         "max_dormant": 37,
         "appearance_count": 167
       },
       {
         "number": 7,
-        "current_dormant": 13,
+        "current_dormant": 14,
         "avg_dormant": 6.24,
         "max_dormant": 38,
         "appearance_count": 171
       },
       {
         "number": 8,
-        "current_dormant": 7,
+        "current_dormant": 8,
         "avg_dormant": 6.84,
         "max_dormant": 28,
         "appearance_count": 159
       },
       {
         "number": 9,
-        "current_dormant": 2,
+        "current_dormant": 3,
         "avg_dormant": 8.12,
         "max_dormant": 49,
         "appearance_count": 138
       },
       {
         "number": 10,
-        "current_dormant": 12,
+        "current_dormant": 13,
         "avg_dormant": 6.66,
         "max_dormant": 46,
         "appearance_count": 163
       },
       {
         "number": 11,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 6.42,
         "max_dormant": 40,
         "appearance_count": 169
       },
       {
         "number": 12,
-        "current_dormant": 1,
+        "current_dormant": 2,
         "avg_dormant": 5.88,
         "max_dormant": 30,
         "appearance_count": 181
       },
       {
         "number": 13,
-        "current_dormant": 10,
+        "current_dormant": 11,
         "avg_dormant": 5.79,
         "max_dormant": 33,
         "appearance_count": 184
       },
       {
         "number": 14,
-        "current_dormant": 3,
-        "avg_dormant": 6.21,
+        "current_dormant": 0,
+        "avg_dormant": 6.19,
         "max_dormant": 38,
-        "appearance_count": 174
+        "appearance_count": 175
       },
       {
         "number": 15,
-        "current_dormant": 19,
+        "current_dormant": 20,
         "avg_dormant": 6.27,
         "max_dormant": 37,
         "appearance_count": 170
       },
       {
         "number": 16,
-        "current_dormant": 1,
-        "avg_dormant": 6.27,
+        "current_dormant": 0,
+        "avg_dormant": 6.24,
         "max_dormant": 39,
-        "appearance_count": 173
+        "appearance_count": 174
       },
       {
         "number": 17,
-        "current_dormant": 28,
+        "current_dormant": 29,
         "avg_dormant": 6.16,
         "max_dormant": 39,
         "appearance_count": 171
       },
       {
         "number": 18,
-        "current_dormant": 3,
+        "current_dormant": 4,
         "avg_dormant": 5.76,
         "max_dormant": 57,
         "appearance_count": 183
       },
       {
         "number": 19,
-        "current_dormant": 2,
+        "current_dormant": 3,
         "avg_dormant": 6.26,
         "max_dormant": 41,
         "appearance_count": 173
       },
       {
         "number": 20,
-        "current_dormant": 1,
+        "current_dormant": 2,
         "avg_dormant": 6.17,
         "max_dormant": 27,
         "appearance_count": 173
       },
       {
         "number": 21,
-        "current_dormant": 7,
+        "current_dormant": 8,
         "avg_dormant": 6.46,
         "max_dormant": 37,
         "appearance_count": 168
       },
       {
         "number": 22,
-        "current_dormant": 7,
+        "current_dormant": 8,
         "avg_dormant": 7.45,
         "max_dormant": 50,
         "appearance_count": 147
       },
       {
         "number": 23,
-        "current_dormant": 2,
-        "avg_dormant": 7.34,
+        "current_dormant": 0,
+        "avg_dormant": 7.3,
         "max_dormant": 48,
-        "appearance_count": 151
+        "appearance_count": 152
       },
       {
         "number": 24,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 6.43,
         "max_dormant": 41,
         "appearance_count": 169
       },
       {
         "number": 25,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 7.1,
         "max_dormant": 53,
         "appearance_count": 155
       },
       {
         "number": 26,
-        "current_dormant": 10,
+        "current_dormant": 11,
         "avg_dormant": 6.5,
         "max_dormant": 33,
         "appearance_count": 166
       },
       {
         "number": 27,
-        "current_dormant": 4,
+        "current_dormant": 5,
         "avg_dormant": 5.85,
         "max_dormant": 43,
         "appearance_count": 183
       },
       {
         "number": 28,
-        "current_dormant": 2,
+        "current_dormant": 3,
         "avg_dormant": 6.7,
         "max_dormant": 38,
         "appearance_count": 160
       },
       {
         "number": 29,
-        "current_dormant": 3,
+        "current_dormant": 4,
         "avg_dormant": 7.01,
         "max_dormant": 34,
         "appearance_count": 157
       },
       {
         "number": 30,
-        "current_dormant": 26,
+        "current_dormant": 27,
         "avg_dormant": 6.8,
         "max_dormant": 41,
         "appearance_count": 158
       },
       {
         "number": 31,
-        "current_dormant": 12,
-        "avg_dormant": 6.29,
+        "current_dormant": 0,
+        "avg_dormant": 6.32,
         "max_dormant": 29,
-        "appearance_count": 171
+        "appearance_count": 172
       },
       {
         "number": 32,
-        "current_dormant": 1,
+        "current_dormant": 2,
         "avg_dormant": 7.51,
         "max_dormant": 41,
         "appearance_count": 148
       },
       {
         "number": 33,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 6.12,
         "max_dormant": 45,
         "appearance_count": 177
       },
       {
         "number": 34,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 5.64,
         "max_dormant": 42,
         "appearance_count": 188
       },
       {
         "number": 35,
-        "current_dormant": 5,
+        "current_dormant": 6,
         "avg_dormant": 6.55,
         "max_dormant": 30,
         "appearance_count": 164
       },
       {
         "number": 36,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 6.5,
         "max_dormant": 34,
         "appearance_count": 167
       },
       {
         "number": 37,
-        "current_dormant": 17,
+        "current_dormant": 18,
         "avg_dormant": 6.14,
         "max_dormant": 35,
         "appearance_count": 174
       },
       {
         "number": 38,
-        "current_dormant": 6,
+        "current_dormant": 7,
         "avg_dormant": 6.1,
         "max_dormant": 32,
         "appearance_count": 175
       },
       {
         "number": 39,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 6.42,
         "max_dormant": 48,
         "appearance_count": 169
       },
       {
         "number": 40,
-        "current_dormant": 3,
+        "current_dormant": 4,
         "avg_dormant": 6.18,
         "max_dormant": 59,
         "appearance_count": 175
       },
       {
         "number": 41,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 7.22,
         "max_dormant": 31,
         "appearance_count": 153
       },
       {
         "number": 42,
-        "current_dormant": 6,
+        "current_dormant": 7,
         "avg_dormant": 6.79,
         "max_dormant": 36,
         "appearance_count": 161
       },
       {
         "number": 43,
-        "current_dormant": 0,
+        "current_dormant": 1,
         "avg_dormant": 6.4,
         "max_dormant": 38,
         "appearance_count": 168
       },
       {
         "number": 44,
-        "current_dormant": 2,
+        "current_dormant": 3,
         "avg_dormant": 6.48,
         "max_dormant": 38,
         "appearance_count": 167
       },
       {
         "number": 45,
-        "current_dormant": 3,
-        "avg_dormant": 6.04,
+        "current_dormant": 0,
+        "avg_dormant": 6.02,
         "max_dormant": 38,
-        "appearance_count": 177
+        "appearance_count": 178
       }
     ]
   },
   "auto_manual_ratio_stats": {
     "total_stats": {
-      "auto_count": 6248,
-      "manual_count": 2910,
-      "auto_percentage": 68.22,
-      "manual_percentage": 31.78,
-      "total_winners": 9158
+      "auto_count": 6258,
+      "manual_count": 2914,
+      "auto_percentage": 68.23,
+      "manual_percentage": 31.77,
+      "total_winners": 9172
     },
-    "draws_with_type_info": 1253,
+    "draws_with_type_info": 1254,
     "recent_ratios": [
+      {
+        "draw_no": 1255,
+        "draw_date": "2026-12-19",
+        "auto_count": 10,
+        "manual_count": 4,
+        "auto_percentage": 71.43,
+        "manual_percentage": 28.57
+      },
       {
         "draw_no": 1254,
         "draw_date": "2026-12-12",
@@ -8371,14 +8384,6 @@
         "manual_count": 0,
         "auto_percentage": 100.0,
         "manual_percentage": 0.0
-      },
-      {
-        "draw_no": 1244,
-        "draw_date": "2026-10-03",
-        "auto_count": 11,
-        "manual_count": 7,
-        "auto_percentage": 61.11,
-        "manual_percentage": 38.89
       }
     ],
     "highest_auto_ratio": [
@@ -8467,32 +8472,32 @@
     ]
   },
   "regional_stats": {
-    "total_wins": 9424,
+    "total_wins": 9438,
     "region_stats": [
       {
         "region": "경기",
-        "wins": 2364,
-        "percentage": 25.08
+        "wins": 2368,
+        "percentage": 25.09
       },
       {
         "region": "서울",
-        "wins": 1833,
-        "percentage": 19.45
+        "wins": 1835,
+        "percentage": 19.44
       },
       {
         "region": "부산",
-        "wins": 669,
-        "percentage": 7.1
+        "wins": 671,
+        "percentage": 7.11
       },
       {
         "region": "경남",
         "wins": 557,
-        "percentage": 5.91
+        "percentage": 5.9
       },
       {
         "region": "인천",
-        "wins": 547,
-        "percentage": 5.8
+        "wins": 548,
+        "percentage": 5.81
       },
       {
         "region": "충남",
@@ -8502,11 +8507,11 @@
       {
         "region": "전남",
         "wins": 407,
-        "percentage": 4.32
+        "percentage": 4.31
       },
       {
         "region": "경북",
-        "wins": 402,
+        "wins": 403,
         "percentage": 4.27
       },
       {
@@ -8517,12 +8522,12 @@
       {
         "region": "충북",
         "wins": 304,
-        "percentage": 3.23
+        "percentage": 3.22
       },
       {
         "region": "전북",
-        "wins": 298,
-        "percentage": 3.16
+        "wins": 300,
+        "percentage": 3.18
       },
       {
         "region": "강원",
@@ -8531,12 +8536,12 @@
       },
       {
         "region": "대전",
-        "wins": 269,
-        "percentage": 2.85
+        "wins": 270,
+        "percentage": 2.86
       },
       {
         "region": "울산",
-        "wins": 221,
+        "wins": 222,
         "percentage": 2.35
       },
       {
@@ -8563,28 +8568,28 @@
     "top_regions": [
       {
         "region": "경기",
-        "wins": 2364,
-        "percentage": 25.08
+        "wins": 2368,
+        "percentage": 25.09
       },
       {
         "region": "서울",
-        "wins": 1833,
-        "percentage": 19.45
+        "wins": 1835,
+        "percentage": 19.44
       },
       {
         "region": "부산",
-        "wins": 669,
-        "percentage": 7.1
+        "wins": 671,
+        "percentage": 7.11
       },
       {
         "region": "경남",
         "wins": 557,
-        "percentage": 5.91
+        "percentage": 5.9
       },
       {
         "region": "인천",
-        "wins": 547,
-        "percentage": 5.8
+        "wins": 548,
+        "percentage": 5.81
       }
     ],
     "top_stores_by_region": {
@@ -8646,7 +8651,7 @@
         {
           "store_id": "12890025",
           "name": "대박천하마트",
-          "wins": 13
+          "wins": 14
         },
         {
           "store_id": "12890069",
@@ -8916,7 +8921,7 @@
         {
           "store_id": "12600054",
           "name": "부일카서비스",
-          "wins": 42
+          "wins": 43
         },
         {
           "store_id": "12600128",
@@ -8956,14 +8961,14 @@
           "wins": 11
         },
         {
-          "store_id": "14590006",
-          "name": "또또복권방",
+          "store_id": "14500034",
+          "name": "팡팡복권마트.잡화슈퍼",
           "wins": 10
         },
         {
-          "store_id": "14500034",
-          "name": "팡팡복권마트.잡화슈퍼",
-          "wins": 9
+          "store_id": "14590006",
+          "name": "또또복권방",
+          "wins": 10
         }
       ],
       "전남": [
@@ -9056,5 +9061,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T05:24:30.260295"
+  "updated_at": "2026-12-19T17:11:52.193221"
 }

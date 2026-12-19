@@ -1,7 +1,7 @@
 {
   "store_id": "11190071",
   "name": "현대복권방",
-  "address": "서울 동대문구  답십리로 9 1층",
+  "address": "서울 동대문구 답십리로 9 1층",
   "province": "서울",
   "city": "동대문구",
   "phone": "02-967-4441",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.578469,
-  "longitude": 127.043528,
-  "updated_at": "2026-03-06T00:00:45.612430",
+  "latitude": 37.57857,
+  "longitude": 127.04323,
+  "updated_at": "2026-12-19T17:11:51.763515",
   "first_prize_draws": [
     1198
   ],
   "second_prize_draws": [
+    1255,
     1172,
     1159,
     1013,
@@ -31,5 +32,5 @@
     318
   ],
   "first_prize_count": 1,
-  "second_prize_count": 12
+  "second_prize_count": 13
 }

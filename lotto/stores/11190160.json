@@ -1,7 +1,7 @@
 {
   "store_id": "11190160",
   "name": "우리식품",
-  "address": "서울 광진구  아차산로 589 ",
+  "address": "서울 광진구 아차산로 589",
   "province": "서울",
   "city": "광진구",
   "phone": "02-453-7760",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.54599,
-  "longitude": 127.104729,
-  "updated_at": "2026-03-05T23:53:12.499755",
+  "latitude": 37.54598,
+  "longitude": 127.10474,
+  "updated_at": "2026-12-19T17:11:51.765607",
   "first_prize_draws": [
     748
   ],
   "second_prize_draws": [
+    1255,
     1057,
     1028,
     1012,
@@ -31,5 +32,5 @@
     296
   ],
   "first_prize_count": 1,
-  "second_prize_count": 12
+  "second_prize_count": 13
 }

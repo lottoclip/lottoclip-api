@@ -1,7 +1,7 @@
 {
   "store_id": "14100170",
   "name": "행운복권",
-  "address": "경기 하남시 조정대로 45 R110호  ",
+  "address": "경기 하남시 조정대로 45 R110호",
   "province": "경기",
   "city": "하남시",
   "phone": "031-795-5536",
@@ -12,9 +12,10 @@
   ],
   "latitude": 37.550685,
   "longitude": 127.18447,
-  "updated_at": "2026-08-22T14:08:49.510427",
+  "updated_at": "2026-12-19T17:11:51.770160",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1238,
     1220,
     1199,
@@ -26,5 +27,5 @@
     631
   ],
   "first_prize_count": 0,
-  "second_prize_count": 9
+  "second_prize_count": 10
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "14640136",
   "name": "미래 복권",
-  "address": "전남 영광군 물무로 214 1층 103호  ",
+  "address": "전남광주 영광군 물무로 214 1층 103호",
   "province": "전남",
   "city": "영광군",
   "phone": null,
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.27177,
-  "longitude": 126.51498,
-  "updated_at": "2026-03-07T14:13:23.504388",
+  "latitude": 35.271839,
+  "longitude": 126.51475,
+  "updated_at": "2026-12-19T17:11:51.777717",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1214,
     1089
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

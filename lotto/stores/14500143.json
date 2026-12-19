@@ -1,7 +1,7 @@
 {
   "store_id": "14500143",
   "name": "혜성프라자",
-  "address": "전북 익산시 함열중앙로 10  ",
+  "address": "전북 익산시 함열중앙로 10",
   "province": "전북",
   "city": "익산시",
   "phone": "063-862-1900",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.078931,
-  "longitude": 126.9585,
-  "updated_at": "2026-03-14T14:17:15.833122",
+  "latitude": 36.078975,
+  "longitude": 126.95851,
+  "updated_at": "2026-12-19T17:11:51.777508",
   "first_prize_draws": [
     430
   ],
   "second_prize_draws": [
+    1255,
     1215,
     1167,
     1163,
@@ -30,5 +31,5 @@
     466
   ],
   "first_prize_count": 1,
-  "second_prize_count": 11
+  "second_prize_count": 12
 }

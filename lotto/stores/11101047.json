@@ -1,7 +1,7 @@
 {
   "store_id": "11101047",
   "name": "신문가판점",
-  "address": "서울 용산구  한강대로 277-3 가판",
+  "address": "서울 용산구 한강대로 277-3 가판",
   "province": "서울",
   "city": "용산구",
   "phone": "02-796-3001",
@@ -11,9 +11,10 @@
     "speetto"
   ],
   "latitude": 37.543007,
-  "longitude": 126.972376,
-  "updated_at": "2026-03-05T23:58:59.320491",
+  "longitude": 126.97237,
+  "updated_at": "2026-12-19T17:11:51.760955",
   "first_prize_draws": [
+    1255,
     1166,
     746,
     337
@@ -28,6 +29,6 @@
     524,
     337
   ],
-  "first_prize_count": 3,
+  "first_prize_count": 4,
   "second_prize_count": 8
 }

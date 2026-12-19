@@ -1,7 +1,7 @@
 {
   "store_id": "14830020",
   "name": "화수분복권",
-  "address": "경남 진주시  정촌로 102 1층",
+  "address": "경남 진주시 정촌로 102 1층",
   "province": "경남",
   "city": "진주시",
   "phone": "055-761-3373",
@@ -10,16 +10,17 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.128271,
-  "longitude": 128.105235,
-  "updated_at": "2026-03-05T23:55:45.414891",
+  "latitude": 35.128247,
+  "longitude": 128.10501,
+  "updated_at": "2026-12-19T17:11:51.779651",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1109,
     1077,
     1002,
     813
   ],
   "first_prize_count": 0,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

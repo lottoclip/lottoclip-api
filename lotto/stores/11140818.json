@@ -1,7 +1,7 @@
 {
   "store_id": "11140818",
   "name": "나비복권",
-  "address": "서울 금천구  금하로24길 28 1층",
+  "address": "서울 금천구 금하로 686",
   "province": "서울",
   "city": "금천구",
   "phone": null,
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.449803,
-  "longitude": 126.908347,
-  "updated_at": "2026-03-06T00:00:48.207472",
+  "latitude": 37.451899,
+  "longitude": 126.90636,
+  "updated_at": "2026-12-19T17:11:51.765172",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1199,
     1182
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

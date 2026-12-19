@@ -1,7 +1,7 @@
 {
   "store_id": "14141743",
   "name": "프라임로또",
-  "address": "경기 부천시  부일로 698 105호",
+  "address": "경기 부천시 원미구 조마루로285번길 34 1층 105호(중동, 이스트타워 원)",
   "province": "경기",
   "city": "부천시",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.484404,
-  "longitude": 126.807516,
-  "updated_at": "2026-03-05T23:55:17.173017",
+  "latitude": 37.49904,
+  "longitude": 126.77547,
+  "updated_at": "2026-12-19T17:11:51.772584",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1099
   ],
   "first_prize_count": 0,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "11100765",
   "name": "로또행운마트",
-  "address": "서울 양천구  남부순환로 327 1층",
+  "address": "서울 양천구 남부순환로 327 1층",
   "province": "서울",
   "city": "양천구",
   "phone": "02-2696-1907",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.537713,
-  "longitude": 126.827483,
-  "updated_at": "2026-03-05T23:59:10.424857",
+  "latitude": 37.537743,
+  "longitude": 126.82747,
+  "updated_at": "2026-12-19T17:11:51.761447",
   "first_prize_draws": [
     821
   ],
   "second_prize_draws": [
+    1255,
     1170,
     1146,
     1057,
@@ -28,5 +29,5 @@
     383
   ],
   "first_prize_count": 1,
-  "second_prize_count": 9
+  "second_prize_count": 10
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "14510017",
   "name": "월드복권방",
-  "address": "전북 익산시 서동로 59  ",
+  "address": "전북 익산시 서동로 59",
   "province": "전북",
   "city": "익산시",
   "phone": null,
@@ -12,8 +12,10 @@
   ],
   "latitude": 35.932415,
   "longitude": 126.95849,
-  "updated_at": "2026-06-13T15:23:11.458007",
-  "first_prize_draws": [],
+  "updated_at": "2026-12-19T17:11:51.777297",
+  "first_prize_draws": [
+    1255
+  ],
   "second_prize_draws": [
     1228,
     1201,
@@ -35,6 +37,6 @@
     405,
     402
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 19
 }

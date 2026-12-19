@@ -1,7 +1,7 @@
 {
   "store_id": "11101519",
   "name": "태원정보통신",
-  "address": "서울 중랑구  봉우재로33길 80 ",
+  "address": "서울 중랑구 봉우재로33길 80",
   "province": "서울",
   "city": "중랑구",
   "phone": null,
@@ -10,15 +10,16 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.595443,
-  "longitude": 127.089684,
-  "updated_at": "2026-03-05T23:56:53.582679",
+  "latitude": 37.595434,
+  "longitude": 127.08967,
+  "updated_at": "2026-12-19T17:11:51.759644",
   "first_prize_draws": [
     600,
     560,
     486
   ],
   "second_prize_draws": [
+    1255,
     1132,
     1130,
     1013,
@@ -34,5 +35,5 @@
     264
   ],
   "first_prize_count": 3,
-  "second_prize_count": 13
+  "second_prize_count": 14
 }

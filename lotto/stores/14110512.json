@@ -1,7 +1,7 @@
 {
   "store_id": "14110512",
   "name": "로또대박",
-  "address": "경기 부천시 석천로177번길 11 1층 105호  ",
+  "address": "경기 부천시 석천로177번길 11 1층 105호",
   "province": "경기",
   "city": "부천시",
   "phone": null,
@@ -12,7 +12,7 @@
   ],
   "latitude": 37.503047,
   "longitude": 126.76206,
-  "updated_at": "2026-06-27T15:05:55.186388",
+  "updated_at": "2026-12-19T17:11:51.772788",
   "first_prize_draws": [
     1150,
     1083,
@@ -20,6 +20,7 @@
     1039
   ],
   "second_prize_draws": [
+    1255,
     1230,
     1185,
     1156,
@@ -36,5 +37,5 @@
     577
   ],
   "first_prize_count": 4,
-  "second_prize_count": 14
+  "second_prize_count": 15
 }

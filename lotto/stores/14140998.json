@@ -1,7 +1,7 @@
 {
   "store_id": "14140998",
   "name": "미사복권방",
-  "address": "경기 하남시  미사강변동로 85 105호 CU편의점",
+  "address": "경기 하남시 미사강변동로 85 105호 CU편의점",
   "province": "경기",
   "city": "하남시",
   "phone": null,
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.562485,
-  "longitude": 127.191915,
-  "updated_at": "2026-03-05T23:58:19.881254",
+  "latitude": 37.562583,
+  "longitude": 127.19215,
+  "updated_at": "2026-12-19T17:11:51.769921",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1152,
     1143,
     1054,
@@ -22,5 +23,5 @@
     987
   ],
   "first_prize_count": 0,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

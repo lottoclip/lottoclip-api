@@ -1,7 +1,7 @@
 {
   "store_id": "14440167",
   "name": "행운로또마트",
-  "address": "충남 천안시 서북구  성진로 729 ",
+  "address": "충남 천안시 서북구 성진로 729",
   "province": "충남",
   "city": "천안시",
   "phone": null,
@@ -10,17 +10,18 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.913005,
-  "longitude": 127.212189,
-  "updated_at": "2026-03-06T00:00:57.002937",
+  "latitude": 36.913096,
+  "longitude": 127.21214,
+  "updated_at": "2026-12-19T17:11:51.774950",
   "first_prize_draws": [
     1128
   ],
   "second_prize_draws": [
+    1255,
     1202,
     1111,
     1100
   ],
   "first_prize_count": 1,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

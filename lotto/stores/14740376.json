@@ -1,7 +1,7 @@
 {
   "store_id": "14740376",
   "name": "복권판매 하양시장점",
-  "address": "경북 경산시 대학로 1536  ",
+  "address": "경북 경산시 대학로 1536",
   "province": "경북",
   "city": "경산시",
   "phone": null,
@@ -11,13 +11,15 @@
     "speetto"
   ],
   "latitude": 35.914891,
-  "longitude": 128.820479,
-  "updated_at": "2026-03-28T14:21:12.087219",
-  "first_prize_draws": [],
+  "longitude": 128.82047,
+  "updated_at": "2026-12-19T17:11:51.778772",
+  "first_prize_draws": [
+    1255
+  ],
   "second_prize_draws": [
     1217,
     1171
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 2
 }

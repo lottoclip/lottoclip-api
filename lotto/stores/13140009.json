@@ -1,7 +1,7 @@
 {
   "store_id": "13140009",
   "name": "동성슈퍼",
-  "address": "울산 울주군 북문1길 7 101호  ",
+  "address": "울산 울주군 북문1길 7 101호",
   "province": "울산",
   "city": "울주군",
   "phone": null,
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.570964,
-  "longitude": 129.120394,
-  "updated_at": "2026-03-06T00:01:05.327760",
+  "latitude": 35.570948,
+  "longitude": 129.12039,
+  "updated_at": "2026-12-19T17:11:51.769285",
   "first_prize_draws": [
+    1255,
     1203,
     929
   ],
@@ -31,6 +32,6 @@
     886,
     860
   ],
-  "first_prize_count": 2,
+  "first_prize_count": 3,
   "second_prize_count": 12
 }

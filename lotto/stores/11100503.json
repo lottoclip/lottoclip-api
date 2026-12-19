@@ -1,7 +1,7 @@
 {
   "store_id": "11100503",
   "name": "강서스포츠",
-  "address": "서울 강서구  곰달래로 156-1 ",
+  "address": "서울 강서구 곰달래로 156-1",
   "province": "서울",
   "city": "강서구",
   "phone": "02-2693-8510",
@@ -10,10 +10,11 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.550502,
-  "longitude": 126.848167,
-  "updated_at": "2026-03-05T23:56:53.680968",
+  "latitude": 37.530691,
+  "longitude": 126.85026,
+  "updated_at": "2026-12-19T17:11:51.765820",
   "first_prize_draws": [
+    1255,
     1081
   ],
   "second_prize_draws": [
@@ -23,6 +24,6 @@
     576,
     365
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 5
 }

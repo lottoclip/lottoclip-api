@@ -1,6 +1,28 @@
 {
   "draws": [
     {
+      "draw_no": 1255,
+      "draw_date": "2026-12-19",
+      "file": "draws/lotto_1255.json",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus_number": 27,
+      "prize_info": [
+        {
+          "rank": "1등",
+          "total_prize": "28541251886",
+          "winner_count": "14",
+          "prize_per_winner": "2038660849"
+        }
+      ]
+    },
+    {
       "draw_no": 1254,
       "draw_date": "2026-12-12",
       "file": "draws/lotto_1254.json",
@@ -27567,5 +27589,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-13T05:24:30.341301"
+  "last_updated": "2026-12-19T17:11:52.307210"
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "13140169",
   "name": "행운로또 굴화점",
-  "address": "울산 울주군  굴화2길 26 1층",
+  "address": "울산 울주군 굴화2길 26 1층",
   "province": "울산",
   "city": "울주군",
   "phone": null,
@@ -10,13 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.554587,
-  "longitude": 129.260514,
-  "updated_at": "2026-03-06T00:00:25.376267",
+  "latitude": 35.554612,
+  "longitude": 129.2605,
+  "updated_at": "2026-12-19T17:11:51.769081",
   "first_prize_draws": [
     1191
   ],
-  "second_prize_draws": [],
+  "second_prize_draws": [
+    1255
+  ],
   "first_prize_count": 1,
-  "second_prize_count": 0
+  "second_prize_count": 1
 }

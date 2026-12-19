@@ -1,7 +1,7 @@
 {
   "store_id": "11101062",
   "name": "복권세상",
-  "address": "서울 양천구  신월로 187 1층",
+  "address": "서울 양천구 신월로 187 1층",
   "province": "서울",
   "city": "양천구",
   "phone": "02-2644-7598",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.519693,
-  "longitude": 126.843644,
-  "updated_at": "2026-03-06T00:00:59.293053",
+  "latitude": 37.519685,
+  "longitude": 126.84367,
+  "updated_at": "2026-12-19T17:11:51.761672",
   "first_prize_draws": [
     796,
     532
   ],
   "second_prize_draws": [
+    1255,
     1203,
     1172,
     899,
@@ -30,5 +31,5 @@
     704
   ],
   "first_prize_count": 2,
-  "second_prize_count": 10
+  "second_prize_count": 11
 }

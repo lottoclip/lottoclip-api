@@ -1,7 +1,7 @@
 {
   "store_id": "14840590",
   "name": "황금두꺼비복권방",
-  "address": "경남 창원시 의창구 도계로60번길 9-19  ",
+  "address": "경남 창원시 의창구 도계로60번길 9-19",
   "province": "경남",
   "city": "창원시",
   "phone": null,
@@ -12,12 +12,13 @@
   ],
   "latitude": 35.257976,
   "longitude": 128.63785,
-  "updated_at": "2026-07-18T14:42:18.715625",
+  "updated_at": "2026-12-19T17:11:51.779003",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1233,
     1200
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

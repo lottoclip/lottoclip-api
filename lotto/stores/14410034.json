@@ -1,18 +1,16 @@
 {
   "store_id": "14410034",
   "name": "신천하명당",
-  "address": "충남 예산군 발연로 1 이마트 24 내  ",
+  "address": "충남 예산군 발연로 1 이마트 24 내",
   "province": "충남",
   "city": "예산군",
   "phone": "041-334-3332",
   "lottery_types": [
-    "lotto645",
-    "pension720",
-    "speetto"
+    "lotto645"
   ],
   "latitude": 36.698784,
   "longitude": 126.829594,
-  "updated_at": "2026-05-23T14:52:06.055743",
+  "updated_at": "2026-12-19T17:11:51.775582",
   "first_prize_draws": [
     1225,
     1133,
@@ -23,6 +21,7 @@
     544
   ],
   "second_prize_draws": [
+    1255,
     1188,
     1174,
     1170,
@@ -36,5 +35,5 @@
     806
   ],
   "first_prize_count": 7,
-  "second_prize_count": 11
+  "second_prize_count": 12
 }

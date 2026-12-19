@@ -1,7 +1,7 @@
 {
   "store_id": "14142022",
   "name": "골드복권",
-  "address": "경기 군포시  산본천로199번길 69 1층 102호(산본동)",
+  "address": "경기 군포시 산본천로199번길 69 1층 102호(산본동)",
   "province": "경기",
   "city": "군포시",
   "phone": null,
@@ -11,12 +11,13 @@
     "speetto"
   ],
   "latitude": 37.372752,
-  "longitude": 126.936833,
-  "updated_at": "2026-03-05T23:58:39.814617",
+  "longitude": 126.93683,
+  "updated_at": "2026-12-19T17:11:51.773430",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1159
   ],
   "first_prize_count": 0,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

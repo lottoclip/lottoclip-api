@@ -1,7 +1,7 @@
 {
   "store_id": "13040091",
   "name": "대박로또방",
-  "address": "대전 중구  보문산로161번길 56 삼성푸른아파트 상가 105호",
+  "address": "대전 중구 보문산로161번길 56 삼성푸른아파트 상가 105호",
   "province": "대전",
   "city": "중구",
   "phone": "042-581-0777",
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.308166,
-  "longitude": 127.397688,
-  "updated_at": "2026-03-05T23:56:16.232640",
+  "latitude": 36.308035,
+  "longitude": 127.39754,
+  "updated_at": "2026-12-19T17:11:51.768508",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     1119,
     993
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "14410076",
   "name": "돈방석복권방",
-  "address": "충남 논산시 내동(취암동) 297-13 ",
+  "address": "충남 논산시 시민로 304",
   "province": "충남",
   "city": "논산시",
   "phone": "041-736-6456",
@@ -10,11 +10,12 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 36.192529,
-  "longitude": 127.092028,
-  "updated_at": "2026-03-05T23:39:01.850299",
+  "latitude": 36.192531,
+  "longitude": 127.09201,
+  "updated_at": "2026-12-19T17:11:51.776760",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1255,
     793,
     776,
     746,
@@ -25,5 +26,5 @@
     403
   ],
   "first_prize_count": 0,
-  "second_prize_count": 8
+  "second_prize_count": 9
 }
