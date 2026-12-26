@@ -1,7 +1,7 @@
 {
   "store_id": "11110118",
   "name": "주아킹 목동점",
-  "address": "서울 양천구  목동로 213 1층",
+  "address": "서울 양천구 목동로 213 1층",
   "province": "서울",
   "city": "양천구",
   "phone": null,
@@ -10,18 +10,19 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.527399,
-  "longitude": 126.863794,
-  "updated_at": "2026-03-06T00:00:56.295560",
+  "latitude": 37.527492,
+  "longitude": 126.8638,
+  "updated_at": "2026-12-26T17:44:47.892849",
   "first_prize_draws": [
     1090
   ],
   "second_prize_draws": [
+    1256,
     1202,
     1165,
     1019,
     662
   ],
   "first_prize_count": 1,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

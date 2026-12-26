@@ -1,7 +1,7 @@
 {
   "store_id": "14840191",
   "name": "행운로또복권",
-  "address": "경남 진주시  범골로54번길 11 102호",
+  "address": "경남 진주시 범골로54번길 11 102호",
   "province": "경남",
   "city": "진주시",
   "phone": null,
@@ -10,14 +10,15 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 35.169094,
-  "longitude": 128.131669,
-  "updated_at": "2026-03-05T23:58:23.212474",
+  "latitude": 35.169139,
+  "longitude": 128.13179,
+  "updated_at": "2026-12-26T17:44:47.901377",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1256,
     1153,
     996
   ],
   "first_prize_count": 0,
-  "second_prize_count": 2
+  "second_prize_count": 3
 }

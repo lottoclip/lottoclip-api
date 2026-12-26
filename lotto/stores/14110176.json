@@ -1,7 +1,7 @@
 {
   "store_id": "14110176",
   "name": "관문로또",
-  "address": "경기 과천시 별양상가2로 20 새서울프라자 1호  ",
+  "address": "경기 과천시 별양상가2로 20 새서울프라자 1호",
   "province": "경기",
   "city": "과천시",
   "phone": null,
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.426817,
-  "longitude": 126.992536,
-  "updated_at": "2026-03-06T00:01:19.394239",
+  "latitude": 37.426827,
+  "longitude": 126.99255,
+  "updated_at": "2026-12-26T17:44:47.899365",
   "first_prize_draws": [
     762
   ],
   "second_prize_draws": [
+    1256,
     1210,
     1207,
     1156,
@@ -27,5 +28,5 @@
     650
   ],
   "first_prize_count": 1,
-  "second_prize_count": 8
+  "second_prize_count": 9
 }

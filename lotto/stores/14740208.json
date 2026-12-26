@@ -1,7 +1,7 @@
 {
   "store_id": "14740208",
   "name": "로또명당",
-  "address": "경북 의성군 중앙길 10-1 1층  ",
+  "address": "경북 의성군 중앙길 10-1 1층",
   "province": "경북",
   "city": "의성군",
   "phone": null,
@@ -12,16 +12,17 @@
   ],
   "latitude": 36.345303,
   "longitude": 128.69848,
-  "updated_at": "2026-08-01T14:49:57.880026",
+  "updated_at": "2026-12-26T17:44:47.900895",
   "first_prize_draws": [
     1220,
     1199
   ],
   "second_prize_draws": [
+    1256,
     1235,
     1146,
     1008
   ],
   "first_prize_count": 2,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

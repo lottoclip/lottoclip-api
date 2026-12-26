@@ -1,7 +1,7 @@
 {
   "store_id": "14740104",
   "name": "패밀리로또",
-  "address": "경북 안동시 제비원로 112  ",
+  "address": "경북 안동시 제비원로 112",
   "province": "경북",
   "city": "안동시",
   "phone": null,
@@ -12,13 +12,14 @@
   ],
   "latitude": 36.562186,
   "longitude": 128.72095,
-  "updated_at": "2026-05-09T14:41:00.381805",
+  "updated_at": "2026-12-26T17:44:47.901208",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1256,
     1223,
     1080,
     979
   ],
   "first_prize_count": 0,
-  "second_prize_count": 3
+  "second_prize_count": 4
 }

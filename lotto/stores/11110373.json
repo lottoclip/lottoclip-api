@@ -1,7 +1,7 @@
 {
   "store_id": "11110373",
   "name": "로또판매점",
-  "address": "서울 영등포구  시흥대로 671 1층 8호(대림동)",
+  "address": "서울 영등포구 시흥대로 671 1층 8호(대림동)",
   "province": "서울",
   "city": "영등포구",
   "phone": "02-783-5467",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.491614,
-  "longitude": 126.908174,
-  "updated_at": "2026-03-05T23:57:01.974354",
+  "latitude": 37.491628,
+  "longitude": 126.90815,
+  "updated_at": "2026-12-26T17:44:47.892760",
   "first_prize_draws": [
     1135
   ],
   "second_prize_draws": [
+    1256,
     991,
     983,
     840,
@@ -24,5 +25,5 @@
     311
   ],
   "first_prize_count": 1,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "11110528",
   "name": "씨스페이스 역촌점",
-  "address": "서울 은평구 갈현로 88 1층 우측 두번째 점포  ",
+  "address": "서울 은평구 갈현로 88 1층 우측 두번째 점포",
   "province": "서울",
   "city": "은평구",
   "phone": "02-351-9810",
@@ -12,12 +12,13 @@
   ],
   "latitude": 37.605619,
   "longitude": 126.91074,
-  "updated_at": "2026-08-01T14:49:57.862400",
+  "updated_at": "2026-12-26T17:44:47.892438",
   "first_prize_draws": [
     831,
     474
   ],
   "second_prize_draws": [
+    1256,
     1235,
     1193,
     1058,
@@ -27,5 +28,5 @@
     387
   ],
   "first_prize_count": 2,
-  "second_prize_count": 7
+  "second_prize_count": 8
 }

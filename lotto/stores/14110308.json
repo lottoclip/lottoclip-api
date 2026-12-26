@@ -1,7 +1,7 @@
 {
   "store_id": "14110308",
   "name": "서울로또",
-  "address": "경기 의정부시 신흥로 93  ",
+  "address": "경기 의정부시 신흥로 93 1층",
   "province": "경기",
   "city": "의정부시",
   "phone": "031-871-9371",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.724427,
-  "longitude": 127.043527,
-  "updated_at": "2026-03-21T14:15:33.597174",
+  "latitude": 37.724429,
+  "longitude": 127.04356,
+  "updated_at": "2026-12-26T17:44:47.897822",
   "first_prize_draws": [
     1216
   ],
   "second_prize_draws": [
+    1256,
     1028,
     999,
     865,
@@ -24,5 +25,5 @@
     659
   ],
   "first_prize_count": 1,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

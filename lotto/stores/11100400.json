@@ -1,7 +1,7 @@
 {
   "store_id": "11100400",
   "name": "G마트",
-  "address": "서울 영등포구 디지털로 387  ",
+  "address": "서울 영등포구 디지털로 387",
   "province": "서울",
   "city": "영등포구",
   "phone": "02-849-8249",
@@ -12,8 +12,9 @@
   ],
   "latitude": 37.491651,
   "longitude": 126.90217,
-  "updated_at": "2026-07-25T14:53:15.424668",
+  "updated_at": "2026-12-26T17:44:47.892654",
   "first_prize_draws": [
+    1256,
     1133,
     1107,
     1021,
@@ -47,6 +48,6 @@
     631,
     278
   ],
-  "first_prize_count": 7,
+  "first_prize_count": 8,
   "second_prize_count": 23
 }

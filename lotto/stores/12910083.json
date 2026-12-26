@@ -1,7 +1,7 @@
 {
   "store_id": "12910083",
   "name": "이마트24로또주월점",
-  "address": "광주 남구  서문대로749번길 11 ",
+  "address": "전남광주 남구 서문대로749번길 11",
   "province": "광주",
   "city": "남구",
   "phone": "062-675-1319",
@@ -12,9 +12,10 @@
   ],
   "latitude": 35.126012,
   "longitude": 126.896434,
-  "updated_at": "2026-03-05T23:50:23.867965",
+  "updated_at": "2026-12-26T17:44:47.896655",
   "first_prize_draws": [],
   "second_prize_draws": [
+    1256,
     1010,
     955,
     927,
@@ -23,5 +24,5 @@
     332
   ],
   "first_prize_count": 0,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

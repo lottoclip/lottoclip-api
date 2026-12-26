@@ -1,7 +1,7 @@
 {
   "store_id": "14140173",
   "name": "유방매표소",
-  "address": "경기 용인시 처인구  백옥대로 1388 ",
+  "address": "경기 용인시 처인구 백옥대로 1388",
   "province": "경기",
   "city": "용인시",
   "phone": "031-338-2510",
@@ -10,9 +10,9 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.25881,
-  "longitude": 127.212921,
-  "updated_at": "2026-03-05T23:57:18.884361",
+  "latitude": 37.258839,
+  "longitude": 127.21295,
+  "updated_at": "2026-12-26T17:44:47.897909",
   "first_prize_draws": [
     1120,
     896,
@@ -20,6 +20,7 @@
     774
   ],
   "second_prize_draws": [
+    1256,
     1141,
     1120,
     1119,
@@ -31,5 +32,5 @@
     811
   ],
   "first_prize_count": 4,
-  "second_prize_count": 9
+  "second_prize_count": 10
 }

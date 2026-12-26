@@ -1,7 +1,7 @@
 {
   "store_id": "12800155",
   "name": "경기상회",
-  "address": "인천 남동구  장승남로 42 104호",
+  "address": "인천 남동구 장승남로 42 104호",
   "province": "인천",
   "city": "남동구",
   "phone": "032-461-1074",
@@ -10,9 +10,9 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.443143,
-  "longitude": 126.736796,
-  "updated_at": "2026-03-06T00:00:02.170833",
+  "latitude": 37.443163,
+  "longitude": 126.7368,
+  "updated_at": "2026-12-26T17:44:47.896377",
   "first_prize_draws": [
     914,
     869,
@@ -20,6 +20,7 @@
     372
   ],
   "second_prize_draws": [
+    1256,
     1183,
     1181,
     1159,
@@ -42,5 +43,5 @@
     271
   ],
   "first_prize_count": 4,
-  "second_prize_count": 20
+  "second_prize_count": 21
 }

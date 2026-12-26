@@ -1,7 +1,7 @@
 {
   "store_id": "14290050",
   "name": "돈벼락복권",
-  "address": "강원 태백시 번영로 356  ",
+  "address": "강원 태백시 번영로 356",
   "province": "강원",
   "city": "태백시",
   "phone": "033-552-2252",
@@ -12,12 +12,13 @@
   ],
   "latitude": 37.171537,
   "longitude": 128.99211,
-  "updated_at": "2026-05-30T14:56:43.859856",
+  "updated_at": "2026-12-26T17:44:47.899469",
   "first_prize_draws": [
     1030,
     893
   ],
   "second_prize_draws": [
+    1256,
     1226,
     1200,
     1162,
@@ -40,5 +41,5 @@
     287
   ],
   "first_prize_count": 2,
-  "second_prize_count": 20
+  "second_prize_count": 21
 }

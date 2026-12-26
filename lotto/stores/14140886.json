@@ -1,7 +1,7 @@
 {
   "store_id": "14140886",
   "name": "1등로또",
-  "address": "경기 오산시 수청로 30 108호  ",
+  "address": "경기 오산시 수청로 30 108호",
   "province": "경기",
   "city": "오산시",
   "phone": null,
@@ -10,18 +10,19 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.17262,
+  "latitude": 37.172654,
   "longitude": 127.05862,
-  "updated_at": "2026-03-06T00:01:19.239322",
+  "updated_at": "2026-12-26T17:44:47.897989",
   "first_prize_draws": [
     1079
   ],
   "second_prize_draws": [
+    1256,
     1210,
     1176,
     1161,
     988
   ],
   "first_prize_count": 1,
-  "second_prize_count": 4
+  "second_prize_count": 5
 }

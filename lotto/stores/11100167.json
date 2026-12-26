@@ -1,7 +1,7 @@
 {
   "store_id": "11100167",
   "name": "행운복권방",
-  "address": "서울 은평구 연서로 258 상가102호  ",
+  "address": "서울 은평구 연서로 258 상가102호",
   "province": "서울",
   "city": "은평구",
   "phone": "02-386-6867",
@@ -12,12 +12,13 @@
   ],
   "latitude": 37.619809,
   "longitude": 126.92333,
-  "updated_at": "2026-06-13T15:23:11.441504",
+  "updated_at": "2026-12-26T17:44:47.892554",
   "first_prize_draws": [
     761,
     268
   ],
   "second_prize_draws": [
+    1256,
     1228,
     1210,
     1184,
@@ -40,5 +41,5 @@
     353
   ],
   "first_prize_count": 2,
-  "second_prize_count": 20
+  "second_prize_count": 21
 }

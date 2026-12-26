@@ -1,7 +1,7 @@
 {
   "store_id": "14840195",
   "name": "로또 복권방",
-  "address": "경남 창녕군 남지중앙로 42  ",
+  "address": "경남 창녕군 남지중앙로 42",
   "province": "경남",
   "city": "창녕군",
   "phone": null,
@@ -12,13 +12,15 @@
   ],
   "latitude": 35.390563,
   "longitude": 128.47429,
-  "updated_at": "2026-07-11T14:42:32.915870",
-  "first_prize_draws": [],
+  "updated_at": "2026-12-26T17:44:47.901300",
+  "first_prize_draws": [
+    1256
+  ],
   "second_prize_draws": [
     1232,
     1142,
     1057
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 3
 }

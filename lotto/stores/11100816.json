@@ -1,23 +1,24 @@
 {
   "store_id": "11100816",
   "name": "가로판매점117호",
-  "address": "서울 중구 을지로6가  18-88",
+  "address": "서울 중구 장충단로 253-1 가판대",
   "province": "서울",
   "city": "중구",
   "phone": "02-2273-6671",
   "lottery_types": [
     "lotto645",
-    "pension720",
     "speetto"
   ],
-  "latitude": 37.567609,
-  "longitude": 127.008478,
-  "updated_at": "2026-03-05T23:26:30.885232",
+  "latitude": 37.567502,
+  "longitude": 127.00848,
+  "updated_at": "2026-12-26T17:44:47.891494",
   "first_prize_draws": [
     530,
     314
   ],
-  "second_prize_draws": [],
+  "second_prize_draws": [
+    1256
+  ],
   "first_prize_count": 2,
-  "second_prize_count": 0
+  "second_prize_count": 1
 }

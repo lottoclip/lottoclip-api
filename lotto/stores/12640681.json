@@ -1,7 +1,7 @@
 {
   "store_id": "12640681",
   "name": "동행복권",
-  "address": "부산 남구  용호로 219 ",
+  "address": "부산 남구 용호로 219",
   "province": "부산",
   "city": "남구",
   "phone": null,
@@ -11,12 +11,14 @@
     "speetto"
   ],
   "latitude": 35.112792,
-  "longitude": 129.111166,
-  "updated_at": "2026-03-06T00:00:25.214913",
-  "first_prize_draws": [],
+  "longitude": 129.11116,
+  "updated_at": "2026-12-26T17:44:47.896005",
+  "first_prize_draws": [
+    1256
+  ],
   "second_prize_draws": [
     1191
   ],
-  "first_prize_count": 0,
+  "first_prize_count": 1,
   "second_prize_count": 1
 }

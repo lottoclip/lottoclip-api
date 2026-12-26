@@ -1,7 +1,7 @@
 {
   "store_id": "14130181",
   "name": "새희망복권",
-  "address": "경기 화성시  동화새터길 98 106호",
+  "address": "경기 화성시 효행구 동화새터길 98 106호",
   "province": "경기",
   "city": "화성시",
   "phone": "031-305-7670",
@@ -10,13 +10,14 @@
     "pension720",
     "speetto"
   ],
-  "latitude": 37.21728,
-  "longitude": 126.959713,
-  "updated_at": "2026-03-06T00:00:07.996158",
+  "latitude": 37.217337,
+  "longitude": 126.95972,
+  "updated_at": "2026-12-26T17:44:47.897315",
   "first_prize_draws": [
     1185
   ],
   "second_prize_draws": [
+    1256,
     1103,
     1069,
     979,
@@ -25,5 +26,5 @@
     721
   ],
   "first_prize_count": 1,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

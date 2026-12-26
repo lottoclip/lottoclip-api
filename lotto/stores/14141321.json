@@ -1,7 +1,7 @@
 {
   "store_id": "14141321",
   "name": "수원역로또맛집",
-  "address": "경기 수원시 팔달구 덕영대로 907 1층 6호(매산로1가)  ",
+  "address": "경기 수원시 팔달구 덕영대로 907 1층 6호(매산로1가)",
   "province": "경기",
   "city": "수원시",
   "phone": null,
@@ -11,14 +11,15 @@
     "speetto"
   ],
   "latitude": 37.267674,
-  "longitude": 127.000509,
-  "updated_at": "2026-03-07T14:13:23.499061",
+  "longitude": 127.0005,
+  "updated_at": "2026-12-26T17:44:47.898320",
   "first_prize_draws": [
+    1256,
     1214
   ],
   "second_prize_draws": [
     1137
   ],
-  "first_prize_count": 1,
+  "first_prize_count": 2,
   "second_prize_count": 1
 }

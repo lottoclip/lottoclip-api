@@ -1,7 +1,7 @@
 {
   "store_id": "11100550",
   "name": "신영슈퍼",
-  "address": "서울 강남구  광평로51길 27 삼익아파트상가101호",
+  "address": "서울 강남구 광평로51길 27 삼익아파트상가101호",
   "province": "서울",
   "city": "강남구",
   "phone": "02-459-7870",
@@ -12,7 +12,7 @@
   ],
   "latitude": 37.489152,
   "longitude": 127.100922,
-  "updated_at": "2026-03-05T23:59:37.543640",
+  "updated_at": "2026-12-26T17:44:47.895164",
   "first_prize_draws": [
     1174,
     1079,
@@ -20,6 +20,7 @@
     963
   ],
   "second_prize_draws": [
+    1256,
     1049,
     1023,
     1004,
@@ -28,5 +29,5 @@
     736
   ],
   "first_prize_count": 4,
-  "second_prize_count": 6
+  "second_prize_count": 7
 }

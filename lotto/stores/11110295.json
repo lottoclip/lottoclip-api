@@ -1,7 +1,7 @@
 {
   "store_id": "11110295",
   "name": "명당복권방",
-  "address": "서울 동작구  상도로 281 1층",
+  "address": "서울 동작구 상도로 281 1층",
   "province": "서울",
   "city": "동작구",
   "phone": "02-812-4209",
@@ -12,13 +12,14 @@
   ],
   "latitude": 37.502379,
   "longitude": 126.948593,
-  "updated_at": "2026-03-05T23:53:43.955178",
+  "updated_at": "2026-12-26T17:44:47.894614",
   "first_prize_draws": [
     1030,
     985,
     886
   ],
   "second_prize_draws": [
+    1256,
     1067,
     1002,
     993,
@@ -26,5 +27,5 @@
     463
   ],
   "first_prize_count": 3,
-  "second_prize_count": 5
+  "second_prize_count": 6
 }

@@ -1,23 +1,25 @@
 {
   "store_id": "14310050",
   "name": "대소원로또",
-  "address": "충북 충주시 중원대로 4373 휴게소내 컨테이너  ",
+  "address": "충북 충주시 중원대로 4373 휴게소내 컨테이너",
   "province": "충북",
   "city": "충주시",
   "phone": "043-851-9534",
   "lottery_types": [
     "lotto645",
-    "pension720"
+    "pension720",
+    "speetto"
   ],
-  "latitude": 36.973255,
-  "longitude": 127.823596,
-  "updated_at": "2026-03-14T14:17:15.829770",
+  "latitude": 36.973249,
+  "longitude": 127.82358,
+  "updated_at": "2026-12-26T17:44:47.899874",
   "first_prize_draws": [
     1174,
     611,
     450
   ],
   "second_prize_draws": [
+    1256,
     1215,
     1210,
     1178,
@@ -43,5 +45,5 @@
     373
   ],
   "first_prize_count": 3,
-  "second_prize_count": 23
+  "second_prize_count": 24
 }

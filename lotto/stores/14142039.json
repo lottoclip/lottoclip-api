@@ -1,7 +1,7 @@
 {
   "store_id": "14142039",
   "name": "행운",
-  "address": "경기 남양주시  비룡로 793 ",
+  "address": "경기 남양주시 비룡로 793",
   "province": "경기",
   "city": "남양주시",
   "phone": null,
@@ -11,14 +11,15 @@
     "speetto"
   ],
   "latitude": 37.708478,
-  "longitude": 127.322608,
-  "updated_at": "2026-03-06T00:00:13.486078",
+  "longitude": 127.3226,
+  "updated_at": "2026-12-26T17:44:47.898641",
   "first_prize_draws": [
     1138
   ],
   "second_prize_draws": [
+    1256,
     1187
   ],
   "first_prize_count": 1,
-  "second_prize_count": 1
+  "second_prize_count": 2
 }

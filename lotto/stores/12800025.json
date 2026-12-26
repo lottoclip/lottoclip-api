@@ -1,7 +1,7 @@
 {
   "store_id": "12800025",
   "name": "행운 마트",
-  "address": "인천 중구 운중로 39-2 1층 1호  ",
+  "address": "인천 영종구 운중로 39-2 1층 1호",
   "province": "인천",
   "city": "중구",
   "phone": "032-888-0812",
@@ -12,11 +12,12 @@
   ],
   "latitude": 37.493903,
   "longitude": 126.53798,
-  "updated_at": "2026-07-04T14:55:33.580134",
+  "updated_at": "2026-12-26T17:44:47.896090",
   "first_prize_draws": [
     690
   ],
   "second_prize_draws": [
+    1256,
     1231,
     1227,
     1171,
@@ -38,5 +39,5 @@
     631
   ],
   "first_prize_count": 1,
-  "second_prize_count": 19
+  "second_prize_count": 20
 }
